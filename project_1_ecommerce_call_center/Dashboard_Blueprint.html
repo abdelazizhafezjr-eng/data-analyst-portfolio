@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call Center Portfolio Dashboard — Target Blueprint</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+    body { background: #E2E8F0; padding: 24px; color: #0F172A; }
+    .canvas {
+      max-width: 1440px; margin: 0 auto; background: #F4F6F9;
+      border-radius: 14px; padding: 20px; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+    }
+    .banner {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 16px; gap: 16px; flex-wrap: wrap;
+    }
+    .title h1 { font-size: 22px; font-weight: 700; color: #0F172A; }
+    .title p { font-size: 12px; color: #64748B; margin-top: 2px; }
+    .slicers { display: flex; gap: 10px; }
+    .slicer {
+      background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px;
+      padding: 8px 14px; font-size: 12px; color: #334155; min-width: 150px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 16px;
+    }
+    .card {
+      background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 16px;
+    }
+    .kpi-label { font-size: 12px; color: #64748B; font-weight: 600; }
+    .kpi-value { font-size: 28px; font-weight: 700; color: #0F172A; margin: 6px 0; }
+    .kpi-ref { font-size: 11px; color: #0F766E; font-weight: 600; }
+    .kpi-ref.warn { color: #D97706; }
+    .row { display: grid; grid-template-columns: 1.45fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .row.equal { grid-template-columns: 1fr 1fr; margin-bottom: 0; }
+    .chart-title { font-size: 14px; font-weight: 700; color: #0F172A; }
+    .chart-sub { font-size: 11px; color: #64748B; margin: 2px 0 14px; }
+    .bars { display: flex; flex-direction: column; gap: 10px; }
+    .bar-row { display: grid; grid-template-columns: 110px 1fr 48px; align-items: center; gap: 10px; font-size: 12px; }
+    .bar-track { background: #F1F5F9; border-radius: 6px; height: 14px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; background: #0F4C81; }
+    .bar-fill.warn { background: #D97706; }
+    .donut-wrap { display: flex; align-items: center; justify-content: space-around; padding: 14px 0; }
+    .donut {
+      width: 150px; height: 150px; border-radius: 50%;
+      background: conic-gradient(#0F766E 0% 72%, #D97706 72% 90%, #94A3B8 90% 100%);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .donut-hole {
+      width: 96px; height: 96px; border-radius: 50%; background: #FFFFFF;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-size: 11px; color: #64748B;
+    }
+    .donut-hole strong { font-size: 18px; color: #0F172A; }
+    .legend { display: flex; flex-direction: column; gap: 10px; font-size: 12px; }
+    .legend-item { display: flex; align-items: center; gap: 8px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; }
+    svg { width: 100%; height: 185px; display: block; }
+    .note {
+      margin-top: 14px; font-size: 11px; color: #64748B; text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="banner">
+      <div class="title">
+        <h1>Customer Support &amp; Call Center Performance</h1>
+        <p>Layout Blueprint (Illustrative Sample Numbers Only — Mirror This Structure in Power BI)</p>
+      </div>
+      <div class="slicers">
+        <div class="slicer"><span>Month: All</span><span>&#9662;</span></div>
+        <div class="slicer"><span>Status: All</span><span>&#9662;</span></div>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="card">
+        <div class="kpi-label">Total Calls</div>
+        <div class="kpi-value">12,480</div>
+        <div class="kpi-ref">&#9650; +4.2% vs Prev Month</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">SLA Compliance %</div>
+        <div class="kpi-value">88.4%</div>
+        <div class="kpi-ref warn">Target: 90.0% (-1.6 pts)</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Avg Handle Time (AHT)</div>
+        <div class="kpi-value">5.4 min</div>
+        <div class="kpi-ref warn">Target: 5.0 min</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Avg CSAT</div>
+        <div class="kpi-value">4.32 / 5</div>
+        <div class="kpi-ref">Resolution Rate: 84.1%</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Escalation Rate %</div>
+        <div class="kpi-value">11.6%</div>
+        <div class="kpi-ref">18 Agents | 4,920 Customers</div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <div class="chart-title">Monthly Call Volume (Chronological Order)</div>
+        <div class="chart-sub">Line Chart sorted by Month Ascending (Jan &rarr; Dec) — fixes value-sorted stacked area</div>
+        <svg viewBox="0 0 620 185">
+          <line x1="35" y1="30" x2="600" y2="30" stroke="#E2E8F0" stroke-dasharray="3 3" />
+          <line x1="35" y1="85" x2="600" y2="85" stroke="#E2E8F0" stroke-dasharray="3 3" />
+          <line x1="35" y1="140" x2="600" y2="140" stroke="#E2E8F0" />
+          <polyline fill="none" stroke="#0F4C81" stroke-width="3"
+            points="45,115 95,105 145,88 195,96 245,70 295,62 345,76 395,55 445,48 495,60 545,42 590,50" />
+          <g fill="#0F4C81">
+            <circle cx="45" cy="115" r="4" /><circle cx="95" cy="105" r="4" /><circle cx="145" cy="88" r="4" />
+            <circle cx="195" cy="96" r="4" /><circle cx="245" cy="70" r="4" /><circle cx="295" cy="62" r="4" />
+            <circle cx="345" cy="76" r="4" /><circle cx="395" cy="55" r="4" /><circle cx="445" cy="48" r="4" />
+            <circle cx="495" cy="60" r="4" /><circle cx="545" cy="42" r="4" /><circle cx="590" cy="50" r="4" />
+          </g>
+          <g fill="#64748B" font-size="11" text-anchor="middle">
+            <text x="45" y="165">Jan</text><text x="95" y="165">Feb</text><text x="145" y="165">Mar</text>
+            <text x="195" y="165">Apr</text><text x="245" y="165">May</text><text x="295" y="165">Jun</text>
+            <text x="345" y="165">Jul</text><text x="395" y="165">Aug</text><text x="445" y="165">Sep</text>
+            <text x="495" y="165">Oct</text><text x="545" y="165">Nov</text><text x="590" y="165">Dec</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="card">
+        <div class="chart-title">Tickets by Resolution Status</div>
+        <div class="chart-sub">Donut Chart with % of total &amp; semantic colors</div>
+        <div class="donut-wrap">
+          <div class="donut">
+            <div class="donut-hole"><strong>12.5K</strong>Total Calls</div>
+          </div>
+          <div class="legend">
+            <div class="legend-item"><span class="dot" style="background:#0F766E"></span>Resolved (72%)</div>
+            <div class="legend-item"><span class="dot" style="background:#D97706"></span>Escalated (18%)</div>
+            <div class="legend-item"><span class="dot" style="background:#94A3B8"></span>Pending (10%)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row equal">
+      <div class="card">
+        <div class="chart-title">Avg Handle Time (AHT) by Agent</div>
+        <div class="chart-sub">Horizontal Clustered Bar Chart — replaces discrete-category Area Chart</div>
+        <div class="bars">
+          <div class="bar-row"><span>Agent A</span><div class="bar-track"><div class="bar-fill warn" style="width:86%"></div></div><span>6.8m</span></div>
+          <div class="bar-row"><span>Agent B</span><div class="bar-track"><div class="bar-fill warn" style="width:74%"></div></div><span>5.9m</span></div>
+          <div class="bar-row"><span>Agent C</span><div class="bar-track"><div class="bar-fill" style="width:62%"></div></div><span>4.9m</span></div>
+          <div class="bar-row"><span>Agent D</span><div class="bar-track"><div class="bar-fill" style="width:55%"></div></div><span>4.4m</span></div>
+          <div class="bar-row"><span>Agent E</span><div class="bar-track"><div class="bar-fill" style="width:48%"></div></div><span>3.8m</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="chart-title">Escalation Rate % by Agent</div>
+        <div class="chart-sub">Horizontal Bar Chart with explicit DAX Rate % — replaces Agent Pie Chart</div>
+        <div class="bars">
+          <div class="bar-row"><span>Agent A</span><div class="bar-track"><div class="bar-fill warn" style="width:78%"></div></div><span>19.5%</span></div>
+          <div class="bar-row"><span>Agent D</span><div class="bar-track"><div class="bar-fill warn" style="width:60%"></div></div><span>15.0%</span></div>
+          <div class="bar-row"><span>Agent B</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div><span>11.0%</span></div>
+          <div class="bar-row"><span>Agent C</span><div class="bar-track"><div class="bar-fill" style="width:32%"></div></div><span>8.0%</span></div>
+          <div class="bar-row"><span>Agent E</span><div class="bar-track"><div class="bar-fill" style="width:24%"></div></div><span>6.0%</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">Blueprint created for portfolio redesign of New.pbix — use CallCenter_Portfolio_Theme.json in Power BI Desktop.</div>
+  </div>
+</body>
+</html>

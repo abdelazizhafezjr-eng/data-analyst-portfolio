@@ -1,0 +1,117 @@
+{
+  "name": "Call Center Portfolio Theme",
+  "dataColors": [
+    "#0F4C81",
+    "#0F766E",
+    "#D97706",
+    "#DC2626",
+    "#475569",
+    "#2563EB",
+    "#0891B2",
+    "#64748B"
+  ],
+  "foreground": "#0F172A",
+  "foregroundNeutralSecondary": "#475569",
+  "foregroundNeutralTertiary": "#94A3B8",
+  "foregroundNeutralLight": "#64748B",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F1F5F9",
+  "backgroundNeutral": "#E2E8F0",
+  "backgroundDark": "#CBD5E1",
+  "tableAccent": "#0F4C81",
+  "shapeStroke": "#E2E8F0",
+  "disabledText": "#94A3B8",
+  "good": "#0F766E",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "maximum": "#0F4C81",
+  "center": "#F8FAFC",
+  "minimum": "#FEE2E2",
+  "null": "#CBD5E1",
+  "hyperlink": "#0F4C81",
+  "visitedHyperlink": "#1E3A8A",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F172A"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F172A"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1E293B"
+    },
+    "label": {
+      "fontSize": 10.5,
+      "fontFace": "Segoe UI",
+      "color": "#475569"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "*": [{ "wordWrap": true }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "width": 1, "radius": 10, "color": { "solid": { "color": "#E2E8F0" } } }],
+        "dropShadow": [{ "show": false }],
+        "padding": [{ "left": 16, "top": 14, "right": 16, "bottom": 16 }],
+        "title": [{ "show": true, "fontSize": 14, "fontFamily": "Segoe UI Semibold", "fontColor": { "solid": { "color": "#0F172A" } }, "titleWrap": true }],
+        "subTitle": [{ "show": true, "fontSize": 10.5, "fontColor": { "solid": { "color": "#64748B" } } }],
+        "categoryAxis": [{ "showAxisTitle": false, "gridlineShow": false, "fontSize": 10.5, "labelColor": { "solid": { "color": "#475569" } } }],
+        "valueAxis": [{ "showAxisTitle": false, "gridlineStyle": "dotted", "gridlineColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 10.5, "labelColor": { "solid": { "color": "#475569" } } }],
+        "legend": [{ "show": true, "position": "Top", "showTitle": false, "fontSize": 10.5, "labelColor": { "solid": { "color": "#475569" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "pageSize": [{ "pageSizeTypes": "Custom", "pageSizeWidth": 1920, "pageSizeHeight": 1080 }],
+        "background": [{ "color": { "solid": { "color": "#F4F6F9" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#E2E8F0" } } }]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "shapeCustomRectangle": [{ "$id": "default", "tileShape": "rectangleRoundedByPixel", "rectangleRoundedCurve": 10 }],
+        "borderCustom": [{ "$id": "default", "show": true, "borderWeight": 1, "borderColor": "#E2E8F0" }],
+        "fillCustom": [{ "$id": "default", "fillColor": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "label": [{ "$id": "default", "position": "aboveValue", "fontSize": 11, "fontColor": { "solid": { "color": "#64748B" } } }],
+        "value": [{ "$id": "default", "fontSize": 24, "fontFamily": "Segoe UI Semibold", "fontColor": { "solid": { "color": "#0F172A" } } }],
+        "title": [{ "show": false }],
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [{ "lineChartType": "smooth", "strokeWidth": 3, "showMarker": true, "markerShape": "circle", "markerSize": 5 }],
+        "categoryAxis": [{ "gridlineShow": false }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "categoryAxis": [{ "gridlineShow": false, "innerPadding": 35 }],
+        "labels": [{ "show": true, "labelOverflow": true }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "slices": [{ "innerRadiusRatio": 68 }],
+        "legend": [{ "show": true, "position": "RightCenter" }],
+        "labels": [{ "labelStyle": "Data value, percent of total" }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "title": [{ "show": false }],
+        "dropdown": [{ "borderColor": { "solid": { "color": "#CBD5E1" } }, "borderRadius": 6 }]
+      }
+    }
+  }
+}

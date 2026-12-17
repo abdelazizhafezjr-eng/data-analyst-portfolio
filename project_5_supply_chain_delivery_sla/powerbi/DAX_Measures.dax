@@ -1,0 +1,36 @@
+// Project 5: Power BI DAX Measures for Supply Chain & Delivery SLA Model
+
+Total Shipments = COUNTROWS(clean_shipments)
+
+On-Time Shipments =
+CALCULATE(
+    [Total Shipments],
+    clean_shipments[on_time] = 1
+)
+
+OTD % =
+DIVIDE([On-Time Shipments], [Total Shipments], 0)
+
+OTIF % =
+DIVIDE(
+    CALCULATE(
+        [Total Shipments],
+        clean_shipments[on_time] = 1,
+        clean_shipments[is_damaged] = 0
+    ),
+    [Total Shipments],
+    0
+)
+
+Avg Transit Days = AVERAGE(clean_shipments[actual_transit_days])
+
+Total Freight Spend = SUM(clean_shipments[shipping_cost_usd])
+
+Avg Cost per Shipment = DIVIDE([Total Freight Spend], [Total Shipments], 0)
+
+Damage Rate % =
+DIVIDE(
+    CALCULATE([Total Shipments], clean_shipments[is_damaged] = 1),
+    [Total Shipments],
+    0
+)

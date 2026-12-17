@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retail RFM Segmentation &amp; Margin Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+    body { background: #E2E8F0; padding: 24px; color: #0F172A; }
+    .canvas { max-width: 1400px; margin: 0 auto; background: #F4F6F9; border-radius: 14px; padding: 22px; box-shadow: 0 12px 32px rgba(15,23,42,.1); }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; }
+    .header h1 { font-size: 22px; font-weight: 700; }
+    .header p { font-size: 12px; color: #64748B; margin-top: 2px; }
+    .badge { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 600; color: #0F4C81; }
+    .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 16px; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 16px; }
+    .k-lbl { font-size: 12px; color: #64748B; font-weight: 600; }
+    .k-val { font-size: 26px; font-weight: 700; margin: 6px 0; }
+    .k-sub { font-size: 11px; color: #0F766E; font-weight: 600; }
+    .k-sub.warn { color: #D97706; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .c-title { font-size: 14px; font-weight: 700; }
+    .c-sub { font-size: 11px; color: #64748B; margin: 2px 0 12px; }
+    .bars { display: flex; flex-direction: column; gap: 12px; }
+    .bar-row { display: grid; grid-template-columns: 140px 1fr 110px; align-items: center; gap: 10px; font-size: 12px; }
+    .track { background: #F1F5F9; height: 15px; border-radius: 6px; overflow: hidden; }
+    .fill { height: 100%; border-radius: 6px; background: #0F4C81; }
+    .fill.teal { background: #0F766E; }
+    .fill.amber { background: #D97706; }
+    .fill.muted { background: #94A3B8; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th { text-align: left; color: #475569; padding: 8px; border-bottom: 1px solid #E2E8F0; background: #F8FAFC; }
+    td { padding: 8px; border-bottom: 1px solid #F1F5F9; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="header">
+      <div>
+        <h1>Retail E-Commerce RFM Segmentation &amp; Margin Analysis</h1>
+        <p>Verified output across 4,110 completed orders and 850 customers (2025)</p>
+      </div>
+      <div class="badge">SQL + Excel Power Query Portfolio Case Study</div>
+    </div>
+
+    <div class="kpis">
+      <div class="card">
+        <div class="k-lbl">Net Revenue</div>
+        <div class="k-val">$584,772</div>
+        <div class="k-sub">4,110 clean orders</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Gross Profit</div>
+        <div class="k-val">$175,497</div>
+        <div class="k-sub">30.0% overall margin</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Avg Order Value</div>
+        <div class="k-val">$142.28</div>
+        <div class="k-sub">850 unique buyers</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Champions Share</div>
+        <div class="k-val">61.6%</div>
+        <div class="k-sub">28.6% of buyers ($360.3K)</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">At-Risk Revenue</div>
+        <div class="k-val">$25,041</div>
+        <div class="k-sub warn">48 high-value buyers (92d avg)</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="c-title">Revenue Contribution by RFM Segment</div>
+        <div class="c-sub">Top 28.6% (Champions) generate 61.6% of total revenue; Loyal adds another 18.5%</div>
+        <div class="bars">
+          <div class="bar-row"><span>Champions (243)</span><div class="track"><div class="fill teal" style="width:95%"></div></div><span>$360,309 (61.6%)</span></div>
+          <div class="bar-row"><span>Loyal Customers (180)</span><div class="track"><div class="fill" style="width:30%"></div></div><span>$108,101 (18.5%)</span></div>
+          <div class="bar-row"><span>Hibernating / Lost (361)</span><div class="track"><div class="fill muted" style="width:24%"></div></div><span>$85,633 (14.6%)</span></div>
+          <div class="bar-row"><span>At Risk (48)</span><div class="track"><div class="fill amber" style="width:10%"></div></div><span>$25,041 (4.3%)</span></div>
+          <div class="bar-row"><span>Recent / Potential (18)</span><div class="track"><div class="fill" style="width:4%"></div></div><span>$5,689 (1.0%)</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="c-title">Category Revenue vs. Gross Margin %</div>
+        <div class="c-sub">Electronics leads sales ($220K) at just 18.2% margin; Beauty &amp; Apparel deliver 42%–51% margins</div>
+        <table>
+          <thead>
+            <tr><th>Category</th><th class="num">Orders</th><th class="num">Net Revenue</th><th class="num">Gross Profit</th><th class="num">Margin %</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Electronics</td><td class="num">803</td><td class="num">$220,042</td><td class="num">$40,146</td><td class="num" style="color:#D97706;font-weight:700">18.2%</td></tr>
+            <tr><td>Fitness Gear</td><td class="num">829</td><td class="num">$128,271</td><td class="num">$39,353</td><td class="num">30.7%</td></tr>
+            <tr><td>Home &amp; Kitchen</td><td class="num">822</td><td class="num">$104,882</td><td class="num">$35,555</td><td class="num">33.9%</td></tr>
+            <tr><td>Apparel</td><td class="num">819</td><td class="num">$76,981</td><td class="num">$32,612</td><td class="num" style="color:#0F766E;font-weight:700">42.4%</td></tr>
+            <tr><td>Beauty &amp; Care</td><td class="num">837</td><td class="num">$54,597</td><td class="num">$27,830</td><td class="num" style="color:#0F766E;font-weight:700">51.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="c-title">Recommended Lifecycle Campaigns by RFM Segment</div>
+      <div class="c-sub">Action plan linking SQL segmentation directly to CRM marketing execution</div>
+      <table>
+        <thead>
+          <tr><th>Segment</th><th class="num">Buyers</th><th class="num">Avg Recency</th><th>Recommended Marketing Action</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Champions</strong></td><td class="num">243</td><td class="num">10 days</td><td>No heavy discounting needed—offer early product access &amp; referral perks to protect margin.</td></tr>
+          <tr><td><strong>Loyal Customers</strong></td><td class="num">180</td><td class="num">31 days</td><td>Cross-sell high-margin Beauty &amp; Apparel bundles on Electronics checkouts.</td></tr>
+          <tr><td><strong>At Risk</strong></td><td class="num">48</td><td class="num">92 days</td><td>Trigger automated 15% win-back offer + personalized restock reminder before hitting 120d lapse.</td></tr>
+          <tr><td><strong>Recent / Potential</strong></td><td class="num">18</td><td class="num">17 days</td><td>Post-purchase 2nd-order nurture sequence within 30 days to convert into Loyal tier.</td></tr>
+          <tr><td><strong>Hibernating / Lost</strong></td><td class="num">361</td><td class="num">165 days</td><td>Suppress from expensive paid retargeting; run low-cost seasonal clearance email only.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

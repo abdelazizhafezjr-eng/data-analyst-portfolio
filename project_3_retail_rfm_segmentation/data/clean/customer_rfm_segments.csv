@@ -1,0 +1,851 @@
+customer_id,recency_days,frequency,monetary,r_score,f_score,m_score,rfm_segment
+CUST-1,1,12,2464.9,5,5,5,Champions
+CUST-2,25,6,503.07,4,4,3,Loyal Customers
+CUST-3,303,1,169.05,1,1,1,Hibernating / Lost
+CUST-4,14,6,418.02,4,4,3,Loyal Customers
+CUST-5,14,5,400.52,4,3,3,Loyal Customers
+CUST-6,288,2,470.44,1,2,3,Hibernating / Lost
+CUST-7,208,2,193.96,1,1,1,Hibernating / Lost
+CUST-8,53,4,578.01,3,3,4,Loyal Customers
+CUST-9,39,4,236.92,3,2,2,Hibernating / Lost
+CUST-10,56,2,209.18,3,1,1,Hibernating / Lost
+CUST-11,8,10,1446.85,5,5,5,Champions
+CUST-12,45,6,962.9,3,4,4,Loyal Customers
+CUST-13,24,4,417.35,4,3,3,Loyal Customers
+CUST-14,250,2,179.59,1,1,1,Hibernating / Lost
+CUST-15,78,6,876.07,2,4,4,At Risk
+CUST-16,8,9,2144.58,5,5,5,Champions
+CUST-17,67,2,203.86,2,1,1,Hibernating / Lost
+CUST-18,22,5,600.05,4,4,4,Champions
+CUST-19,24,5,687.51,4,4,4,Champions
+CUST-20,181,2,313.69,2,2,2,Hibernating / Lost
+CUST-21,33,4,362.36,3,3,2,Hibernating / Lost
+CUST-22,182,2,111.78,2,1,1,Hibernating / Lost
+CUST-23,264,1,150.06,1,1,1,Hibernating / Lost
+CUST-24,4,13,2930.81,5,5,5,Champions
+CUST-25,74,4,486.87,2,3,3,At Risk
+CUST-26,202,1,321.72,1,1,2,Hibernating / Lost
+CUST-27,2,13,2052.26,5,5,5,Champions
+CUST-28,217,1,31.59,1,1,1,Hibernating / Lost
+CUST-29,28,7,841.13,3,4,4,Loyal Customers
+CUST-30,11,5,383.38,5,3,2,Recent / Potential
+CUST-31,13,10,1939.47,4,5,5,Champions
+CUST-32,54,5,342.67,3,3,2,Hibernating / Lost
+CUST-33,9,13,2629.1,5,5,5,Champions
+CUST-34,1,10,1971.47,5,5,5,Champions
+CUST-35,28,5,763.62,3,4,4,Loyal Customers
+CUST-36,228,1,129.63,1,1,1,Hibernating / Lost
+CUST-37,10,13,1791.18,5,5,5,Champions
+CUST-38,69,4,413.87,2,3,3,At Risk
+CUST-39,19,7,622.05,4,4,4,Champions
+CUST-40,304,1,91.6,1,1,1,Hibernating / Lost
+CUST-41,328,1,60.21,1,1,1,Hibernating / Lost
+CUST-42,347,1,58.68,1,1,1,Hibernating / Lost
+CUST-43,2,13,1496.92,5,5,5,Champions
+CUST-44,288,1,118.24,1,1,1,Hibernating / Lost
+CUST-45,186,2,241.78,1,2,2,Hibernating / Lost
+CUST-46,36,5,937.58,3,4,4,Loyal Customers
+CUST-47,79,2,271.07,2,2,2,Hibernating / Lost
+CUST-48,1,11,2402.94,5,5,5,Champions
+CUST-49,32,4,391.17,3,3,3,Loyal Customers
+CUST-50,26,5,516.85,4,3,3,Loyal Customers
+CUST-51,183,1,82.76,1,1,1,Hibernating / Lost
+CUST-52,352,2,385.59,1,2,2,Hibernating / Lost
+CUST-53,41,6,889.56,3,4,4,Loyal Customers
+CUST-54,42,4,246.72,3,2,2,Hibernating / Lost
+CUST-55,48,3,459.75,3,2,3,Hibernating / Lost
+CUST-56,41,4,424.16,3,3,3,Loyal Customers
+CUST-57,106,4,420.44,2,3,3,At Risk
+CUST-58,10,7,1261.14,5,5,5,Champions
+CUST-59,275,2,372.8,1,2,2,Hibernating / Lost
+CUST-60,3,8,1475.79,5,5,5,Champions
+CUST-61,19,8,2073.34,4,5,5,Champions
+CUST-62,29,5,747.24,3,4,4,Loyal Customers
+CUST-63,274,2,501.16,1,2,3,Hibernating / Lost
+CUST-64,83,3,527.13,2,2,3,Hibernating / Lost
+CUST-65,21,4,524.39,4,3,3,Loyal Customers
+CUST-66,198,1,85.98,1,1,1,Hibernating / Lost
+CUST-67,28,4,413.52,3,3,3,Loyal Customers
+CUST-68,169,2,112.61,2,1,1,Hibernating / Lost
+CUST-69,220,1,212.62,1,1,2,Hibernating / Lost
+CUST-70,17,7,771.99,4,4,4,Champions
+CUST-71,32,4,693.33,3,3,4,Loyal Customers
+CUST-72,41,5,481.72,3,3,3,Loyal Customers
+CUST-73,21,7,941.09,4,5,4,Champions
+CUST-74,10,7,569.44,5,4,3,Loyal Customers
+CUST-75,223,1,326.65,1,1,2,Hibernating / Lost
+CUST-76,245,2,211.12,1,2,1,Hibernating / Lost
+CUST-77,10,7,854.91,5,4,4,Champions
+CUST-78,72,3,632.02,2,2,4,Hibernating / Lost
+CUST-79,64,2,407.4,2,2,3,Hibernating / Lost
+CUST-80,119,3,139.64,2,2,1,Hibernating / Lost
+CUST-81,3,10,2122.6,5,5,5,Champions
+CUST-82,106,2,219.65,2,2,2,Hibernating / Lost
+CUST-83,16,7,708.49,4,4,4,Champions
+CUST-84,18,4,521.67,4,3,3,Loyal Customers
+CUST-85,38,5,695.4,3,4,4,Loyal Customers
+CUST-86,52,4,445.22,3,3,3,Loyal Customers
+CUST-87,228,1,253.62,1,1,2,Hibernating / Lost
+CUST-88,322,1,186.32,1,1,1,Hibernating / Lost
+CUST-89,15,7,972.16,4,5,4,Champions
+CUST-90,58,3,257.84,3,2,2,Hibernating / Lost
+CUST-91,111,2,206.4,2,1,1,Hibernating / Lost
+CUST-92,23,7,862.8,4,4,4,Champions
+CUST-93,12,12,1961.59,4,5,5,Champions
+CUST-94,10,6,531.69,5,4,3,Loyal Customers
+CUST-95,30,7,590.93,3,4,4,Loyal Customers
+CUST-96,35,5,361.05,3,3,2,Hibernating / Lost
+CUST-97,111,3,291.51,2,2,2,Hibernating / Lost
+CUST-98,16,6,757.94,4,4,4,Champions
+CUST-99,11,5,447.58,5,3,3,Loyal Customers
+CUST-100,2,10,2524.63,5,5,5,Champions
+CUST-101,17,5,630.5,4,4,4,Champions
+CUST-102,17,7,1182.17,4,5,5,Champions
+CUST-103,344,1,67.3,1,1,1,Hibernating / Lost
+CUST-104,5,13,2711.56,5,5,5,Champions
+CUST-105,1,7,926.32,5,4,4,Champions
+CUST-106,63,2,485.96,3,2,3,Hibernating / Lost
+CUST-107,74,2,254.76,2,2,2,Hibernating / Lost
+CUST-108,272,1,233.22,1,1,2,Hibernating / Lost
+CUST-109,66,2,297.81,2,2,2,Hibernating / Lost
+CUST-110,139,2,151.52,2,1,1,Hibernating / Lost
+CUST-111,13,7,1576.18,4,5,5,Champions
+CUST-112,24,4,381.81,4,3,2,Recent / Potential
+CUST-113,96,4,539.86,2,3,3,At Risk
+CUST-114,62,4,258.21,3,2,2,Hibernating / Lost
+CUST-115,10,7,752.57,5,4,4,Champions
+CUST-116,116,3,403.78,2,2,3,Hibernating / Lost
+CUST-117,102,2,263.39,2,2,2,Hibernating / Lost
+CUST-118,341,1,54.76,1,1,1,Hibernating / Lost
+CUST-119,47,3,287.72,3,2,2,Hibernating / Lost
+CUST-120,112,2,124.79,2,1,1,Hibernating / Lost
+CUST-121,112,4,307.12,2,3,2,At Risk
+CUST-122,8,9,1806.01,5,5,5,Champions
+CUST-123,258,2,167.96,1,1,1,Hibernating / Lost
+CUST-124,3,11,3123.79,5,5,5,Champions
+CUST-125,340,1,30.39,1,1,1,Hibernating / Lost
+CUST-126,340,2,121.62,1,1,1,Hibernating / Lost
+CUST-127,180,2,313.62,2,2,2,Hibernating / Lost
+CUST-128,28,7,861.89,3,4,4,Loyal Customers
+CUST-129,49,3,488.53,3,2,3,Hibernating / Lost
+CUST-130,6,11,2178.47,5,5,5,Champions
+CUST-131,218,2,285.81,1,2,2,Hibernating / Lost
+CUST-132,51,5,446.04,3,3,3,Loyal Customers
+CUST-133,207,1,43.02,1,1,1,Hibernating / Lost
+CUST-134,4,12,2480.78,5,5,5,Champions
+CUST-135,30,7,692.41,3,4,4,Loyal Customers
+CUST-136,109,3,420.84,2,2,3,Hibernating / Lost
+CUST-137,13,4,419.55,4,3,3,Loyal Customers
+CUST-138,181,1,72.69,2,1,1,Hibernating / Lost
+CUST-139,272,1,83.82,1,1,1,Hibernating / Lost
+CUST-140,4,8,1591.3,5,5,5,Champions
+CUST-141,214,1,144.82,1,1,1,Hibernating / Lost
+CUST-142,11,7,695.68,4,4,4,Champions
+CUST-143,240,1,280.89,1,1,2,Hibernating / Lost
+CUST-144,50,4,475.22,3,3,3,Loyal Customers
+CUST-145,114,4,248.2,2,2,2,Hibernating / Lost
+CUST-146,4,12,2207.11,5,5,5,Champions
+CUST-147,60,3,244.81,3,2,2,Hibernating / Lost
+CUST-148,169,3,488.88,2,2,3,Hibernating / Lost
+CUST-149,23,5,411.55,4,3,3,Loyal Customers
+CUST-150,212,1,41.76,1,1,1,Hibernating / Lost
+CUST-151,73,3,211.21,2,2,2,Hibernating / Lost
+CUST-152,224,1,129.73,1,1,1,Hibernating / Lost
+CUST-153,78,3,385.46,2,2,2,Hibernating / Lost
+CUST-154,1,7,1602.49,5,5,5,Champions
+CUST-155,46,3,411.74,3,2,3,Hibernating / Lost
+CUST-156,56,2,298.36,3,2,2,Hibernating / Lost
+CUST-157,17,5,721.61,4,4,4,Champions
+CUST-158,2,13,2329.97,5,5,5,Champions
+CUST-159,82,3,344.6,2,2,2,Hibernating / Lost
+CUST-160,164,3,382.13,2,2,2,Hibernating / Lost
+CUST-161,22,4,571.09,4,3,4,Loyal Customers
+CUST-162,201,1,150.38,1,1,1,Hibernating / Lost
+CUST-163,7,11,1579.13,5,5,5,Champions
+CUST-164,20,6,986.37,4,4,4,Champions
+CUST-165,12,6,507.09,4,4,3,Loyal Customers
+CUST-166,39,4,606.56,3,3,4,Loyal Customers
+CUST-167,81,2,202.57,2,1,1,Hibernating / Lost
+CUST-168,11,6,831.93,5,4,4,Champions
+CUST-169,11,7,935.07,5,4,4,Champions
+CUST-170,94,4,316.08,2,3,2,At Risk
+CUST-171,19,4,409.86,4,3,3,Loyal Customers
+CUST-172,20,6,752.32,4,4,4,Champions
+CUST-173,329,1,211.32,1,1,2,Hibernating / Lost
+CUST-174,318,1,174.1,1,1,1,Hibernating / Lost
+CUST-175,57,4,379.32,3,3,2,Hibernating / Lost
+CUST-176,334,1,55.43,1,1,1,Hibernating / Lost
+CUST-177,4,8,1200.31,5,5,5,Champions
+CUST-178,53,2,248.68,3,2,2,Hibernating / Lost
+CUST-179,77,4,243.41,2,2,2,Hibernating / Lost
+CUST-180,90,2,274.28,2,2,2,Hibernating / Lost
+CUST-181,134,4,381.39,2,3,2,At Risk
+CUST-182,11,4,228.06,5,2,2,Recent / Potential
+CUST-183,62,2,195.62,3,1,1,Hibernating / Lost
+CUST-184,11,5,630.19,5,4,4,Champions
+CUST-185,116,4,719,2,3,4,At Risk
+CUST-186,8,8,1187.41,5,5,5,Champions
+CUST-187,68,2,452.32,2,2,3,Hibernating / Lost
+CUST-188,19,9,1550.84,4,5,5,Champions
+CUST-189,64,2,207.22,2,1,1,Hibernating / Lost
+CUST-190,26,5,627.71,4,4,4,Champions
+CUST-191,14,4,298.24,4,2,2,Recent / Potential
+CUST-192,220,1,85.06,1,1,1,Hibernating / Lost
+CUST-193,1,12,1537.3,5,5,5,Champions
+CUST-194,15,7,1725.3,4,5,5,Champions
+CUST-195,51,3,466.72,3,2,3,Hibernating / Lost
+CUST-196,93,4,270.68,2,2,2,Hibernating / Lost
+CUST-197,188,1,70.72,1,1,1,Hibernating / Lost
+CUST-198,4,8,1329.83,5,5,5,Champions
+CUST-199,56,3,276.05,3,2,2,Hibernating / Lost
+CUST-200,23,6,484.33,4,4,3,Loyal Customers
+CUST-201,57,2,264.14,3,2,2,Hibernating / Lost
+CUST-202,342,1,265.2,1,1,2,Hibernating / Lost
+CUST-203,12,13,1855.73,4,5,5,Champions
+CUST-204,65,4,570.79,2,3,3,At Risk
+CUST-205,29,4,324.71,3,3,2,Hibernating / Lost
+CUST-206,5,12,1964.31,5,5,5,Champions
+CUST-207,73,3,201.9,2,2,1,Hibernating / Lost
+CUST-208,212,2,82.81,1,1,1,Hibernating / Lost
+CUST-209,70,3,241.76,2,2,2,Hibernating / Lost
+CUST-210,134,3,277.59,2,2,2,Hibernating / Lost
+CUST-211,23,6,863,4,4,4,Champions
+CUST-212,60,3,300.41,3,2,2,Hibernating / Lost
+CUST-213,57,4,386.96,3,3,2,Hibernating / Lost
+CUST-214,41,7,1036.23,3,5,5,Loyal Customers
+CUST-215,62,3,453.8,3,2,3,Hibernating / Lost
+CUST-216,138,2,146.98,2,1,1,Hibernating / Lost
+CUST-217,2,7,1093.02,5,5,5,Champions
+CUST-218,48,7,760.16,3,4,4,Loyal Customers
+CUST-219,115,2,510.84,2,2,3,Hibernating / Lost
+CUST-220,2,12,2481.42,5,5,5,Champions
+CUST-221,36,6,1056.19,3,4,5,Loyal Customers
+CUST-222,79,4,427.86,2,3,3,At Risk
+CUST-223,343,1,110.09,1,1,1,Hibernating / Lost
+CUST-224,312,1,52.67,1,1,1,Hibernating / Lost
+CUST-225,17,6,372.63,4,4,2,Hibernating / Lost
+CUST-226,10,5,545.83,5,4,3,Loyal Customers
+CUST-227,2,11,2285.95,5,5,5,Champions
+CUST-228,10,5,526.04,5,4,3,Loyal Customers
+CUST-229,4,8,1465.08,5,5,5,Champions
+CUST-230,142,2,188.32,2,1,1,Hibernating / Lost
+CUST-231,11,5,557.77,5,4,3,Loyal Customers
+CUST-232,89,3,202.72,2,2,1,Hibernating / Lost
+CUST-233,68,4,544.15,2,3,3,At Risk
+CUST-234,25,5,668.13,4,4,4,Champions
+CUST-235,19,7,464.06,4,4,3,Loyal Customers
+CUST-236,10,7,994.7,5,5,5,Champions
+CUST-237,290,2,205.77,1,1,1,Hibernating / Lost
+CUST-238,8,8,1971.23,5,5,5,Champions
+CUST-239,69,3,355.19,2,2,2,Hibernating / Lost
+CUST-240,79,2,224.56,2,2,2,Hibernating / Lost
+CUST-241,57,4,576.96,3,3,4,Loyal Customers
+CUST-242,12,11,1952.62,4,5,5,Champions
+CUST-243,2,8,2436.66,5,5,5,Champions
+CUST-244,260,1,37.01,1,1,1,Hibernating / Lost
+CUST-245,62,2,248.93,3,2,2,Hibernating / Lost
+CUST-246,45,4,396.2,3,3,3,Loyal Customers
+CUST-247,22,7,818.99,4,4,4,Champions
+CUST-248,224,1,20.29,1,1,1,Hibernating / Lost
+CUST-249,17,4,604.39,4,3,4,Loyal Customers
+CUST-250,19,4,190.9,4,2,1,Recent / Potential
+CUST-251,286,1,73.22,1,1,1,Hibernating / Lost
+CUST-252,316,2,233.56,1,2,2,Hibernating / Lost
+CUST-253,14,6,557.8,4,4,3,Loyal Customers
+CUST-254,48,4,432,3,3,3,Loyal Customers
+CUST-255,98,3,158.57,2,2,1,Hibernating / Lost
+CUST-256,178,2,378.32,2,2,2,Hibernating / Lost
+CUST-257,64,3,407.36,2,2,3,Hibernating / Lost
+CUST-258,127,2,357.91,2,2,2,Hibernating / Lost
+CUST-259,225,2,420.88,1,2,3,Hibernating / Lost
+CUST-260,14,10,2017.38,4,5,5,Champions
+CUST-261,31,4,512.98,3,3,3,Loyal Customers
+CUST-262,7,12,2474.71,5,5,5,Champions
+CUST-263,14,5,603.22,4,4,4,Champions
+CUST-264,51,2,147.19,3,1,1,Hibernating / Lost
+CUST-265,10,7,663.76,5,4,4,Champions
+CUST-266,317,1,132.03,1,1,1,Hibernating / Lost
+CUST-267,301,1,172.43,1,1,1,Hibernating / Lost
+CUST-268,11,6,703.6,5,4,4,Champions
+CUST-269,81,5,734.36,2,4,4,At Risk
+CUST-270,41,6,846.03,3,4,4,Loyal Customers
+CUST-271,15,7,841.36,4,4,4,Champions
+CUST-272,105,2,165.25,2,1,1,Hibernating / Lost
+CUST-273,113,3,295.68,2,2,2,Hibernating / Lost
+CUST-274,105,2,414.65,2,2,3,Hibernating / Lost
+CUST-275,181,2,624.7,2,2,4,Hibernating / Lost
+CUST-276,18,5,510.88,4,3,3,Loyal Customers
+CUST-277,67,5,782,2,4,4,At Risk
+CUST-278,58,4,530.24,3,3,3,Loyal Customers
+CUST-279,28,4,526.69,3,3,3,Loyal Customers
+CUST-280,192,1,43.84,1,1,1,Hibernating / Lost
+CUST-281,145,2,236.91,2,2,2,Hibernating / Lost
+CUST-282,18,7,663.61,4,4,4,Champions
+CUST-283,5,11,1764.85,5,5,5,Champions
+CUST-284,192,2,130.17,1,1,1,Hibernating / Lost
+CUST-285,27,5,495.37,4,3,3,Loyal Customers
+CUST-286,2,9,1968.62,5,5,5,Champions
+CUST-287,87,3,356.23,2,2,2,Hibernating / Lost
+CUST-288,19,7,1309.44,4,5,5,Champions
+CUST-289,68,6,765.11,2,4,4,At Risk
+CUST-290,126,2,93.29,2,1,1,Hibernating / Lost
+CUST-291,10,5,783.02,5,4,4,Champions
+CUST-292,11,5,460.02,5,3,3,Loyal Customers
+CUST-293,4,11,1617.52,5,5,5,Champions
+CUST-294,344,1,135.83,1,1,1,Hibernating / Lost
+CUST-295,31,6,601.83,3,4,4,Loyal Customers
+CUST-296,9,12,1747.19,5,5,5,Champions
+CUST-297,336,2,265.26,1,2,2,Hibernating / Lost
+CUST-298,203,1,198.58,1,1,1,Hibernating / Lost
+CUST-299,1,9,1757.2,5,5,5,Champions
+CUST-300,17,5,680.64,4,4,4,Champions
+CUST-301,7,8,1326.25,5,5,5,Champions
+CUST-302,31,7,394.92,3,4,3,Loyal Customers
+CUST-303,142,3,642.1,2,2,4,Hibernating / Lost
+CUST-304,226,1,162.13,1,1,1,Hibernating / Lost
+CUST-305,53,6,681.66,3,4,4,Loyal Customers
+CUST-306,37,6,531.13,3,4,3,Loyal Customers
+CUST-307,37,7,740.39,3,4,4,Loyal Customers
+CUST-308,328,1,135,1,1,1,Hibernating / Lost
+CUST-309,31,7,675.7,3,4,4,Loyal Customers
+CUST-310,242,2,126.8,1,1,1,Hibernating / Lost
+CUST-311,21,5,419.24,4,3,3,Loyal Customers
+CUST-312,15,11,1495.5,4,5,5,Champions
+CUST-313,27,4,439.23,4,3,3,Loyal Customers
+CUST-314,36,4,408.8,3,3,3,Loyal Customers
+CUST-315,126,4,990.08,2,3,5,At Risk
+CUST-316,5,9,1438.03,5,5,5,Champions
+CUST-317,244,2,397.98,1,2,3,Hibernating / Lost
+CUST-318,33,4,306.33,3,3,2,Hibernating / Lost
+CUST-319,213,2,125.4,1,1,1,Hibernating / Lost
+CUST-320,28,9,2140.26,3,5,5,Loyal Customers
+CUST-321,69,4,352.19,2,3,2,At Risk
+CUST-322,322,1,56.65,1,1,1,Hibernating / Lost
+CUST-323,257,1,36.4,1,1,1,Hibernating / Lost
+CUST-324,11,4,472.78,4,3,3,Loyal Customers
+CUST-325,194,2,219.92,1,2,2,Hibernating / Lost
+CUST-326,66,4,993.08,2,3,5,At Risk
+CUST-327,47,2,201.58,3,1,1,Hibernating / Lost
+CUST-328,181,1,93.64,2,1,1,Hibernating / Lost
+CUST-329,5,7,1655.39,5,5,5,Champions
+CUST-330,25,4,622.36,4,3,4,Loyal Customers
+CUST-331,3,9,1156.98,5,5,5,Champions
+CUST-332,13,4,562.11,4,3,3,Loyal Customers
+CUST-333,10,6,635.43,5,4,4,Champions
+CUST-334,56,4,289.2,3,2,2,Hibernating / Lost
+CUST-335,2,9,2211.77,5,5,5,Champions
+CUST-336,226,1,87.38,1,1,1,Hibernating / Lost
+CUST-337,46,7,1050.01,3,5,5,Loyal Customers
+CUST-338,1,10,1265.15,5,5,5,Champions
+CUST-339,307,1,33.84,1,1,1,Hibernating / Lost
+CUST-340,260,2,193.46,1,1,1,Hibernating / Lost
+CUST-341,25,4,563.17,4,3,3,Loyal Customers
+CUST-342,4,13,1819.51,5,5,5,Champions
+CUST-343,4,7,864.56,5,4,4,Champions
+CUST-344,5,7,1246.5,5,5,5,Champions
+CUST-345,95,3,438.79,2,2,3,Hibernating / Lost
+CUST-346,9,10,2306.59,5,5,5,Champions
+CUST-347,55,4,390.68,3,3,3,Loyal Customers
+CUST-348,209,2,86.86,1,1,1,Hibernating / Lost
+CUST-349,351,1,42.69,1,1,1,Hibernating / Lost
+CUST-350,33,5,790.68,3,4,4,Loyal Customers
+CUST-351,141,4,298.6,2,2,2,Hibernating / Lost
+CUST-352,49,4,683.54,3,3,4,Loyal Customers
+CUST-353,37,5,608.09,3,4,4,Loyal Customers
+CUST-354,7,13,2581.89,5,5,5,Champions
+CUST-355,69,3,409.06,2,2,3,Hibernating / Lost
+CUST-356,146,2,233.88,2,2,2,Hibernating / Lost
+CUST-357,12,7,818.12,4,4,4,Champions
+CUST-358,56,3,145.81,3,2,1,Hibernating / Lost
+CUST-359,198,1,37.38,1,1,1,Hibernating / Lost
+CUST-360,45,4,616.46,3,3,4,Loyal Customers
+CUST-361,173,4,272.35,2,2,2,Hibernating / Lost
+CUST-362,35,7,631.94,3,4,4,Loyal Customers
+CUST-363,135,4,496.1,2,3,3,At Risk
+CUST-364,58,5,927.38,3,4,4,Loyal Customers
+CUST-365,14,6,706.5,4,4,4,Champions
+CUST-366,70,3,476.55,2,2,3,Hibernating / Lost
+CUST-367,73,3,308.58,2,2,2,Hibernating / Lost
+CUST-368,2,8,1720.15,5,5,5,Champions
+CUST-369,47,4,483.27,3,3,3,Loyal Customers
+CUST-370,1,13,1818.84,5,5,5,Champions
+CUST-371,46,3,367.1,3,2,2,Hibernating / Lost
+CUST-372,39,5,289.81,3,3,2,Hibernating / Lost
+CUST-373,40,5,787.53,3,4,4,Loyal Customers
+CUST-374,60,4,510.19,3,3,3,Loyal Customers
+CUST-375,23,7,1009.91,4,5,5,Champions
+CUST-376,89,4,649.94,2,3,4,At Risk
+CUST-377,100,4,429.64,2,3,3,At Risk
+CUST-378,119,4,360.83,2,3,2,At Risk
+CUST-379,2,7,1017.74,5,5,5,Champions
+CUST-380,17,7,1097.05,4,5,5,Champions
+CUST-381,45,3,397.86,3,2,3,Hibernating / Lost
+CUST-382,25,7,908.61,4,4,4,Champions
+CUST-383,257,1,302.48,1,1,2,Hibernating / Lost
+CUST-384,32,7,742.53,3,4,4,Loyal Customers
+CUST-385,27,5,554.68,3,4,3,Loyal Customers
+CUST-386,14,7,544.21,4,4,3,Loyal Customers
+CUST-387,91,2,216.18,2,2,2,Hibernating / Lost
+CUST-388,16,6,698.81,4,4,4,Champions
+CUST-389,2,8,1594.22,5,5,5,Champions
+CUST-390,113,4,395.92,2,3,3,At Risk
+CUST-391,301,1,187.89,1,1,1,Hibernating / Lost
+CUST-392,193,2,314.58,1,2,2,Hibernating / Lost
+CUST-393,189,2,509.25,1,2,3,Hibernating / Lost
+CUST-394,291,2,390.35,1,2,3,Hibernating / Lost
+CUST-395,5,9,1742.45,5,5,5,Champions
+CUST-396,4,8,1045.99,5,5,5,Champions
+CUST-397,50,3,309.45,3,2,2,Hibernating / Lost
+CUST-398,76,2,269.23,2,2,2,Hibernating / Lost
+CUST-399,28,4,340.27,3,3,2,Hibernating / Lost
+CUST-400,10,4,528.7,5,3,3,Loyal Customers
+CUST-401,46,2,123.63,3,1,1,Hibernating / Lost
+CUST-402,139,2,130.9,2,1,1,Hibernating / Lost
+CUST-403,9,8,1415.92,5,5,5,Champions
+CUST-404,20,4,577.39,4,3,4,Loyal Customers
+CUST-405,1,10,1395.83,5,5,5,Champions
+CUST-406,8,12,1834.91,5,5,5,Champions
+CUST-407,21,7,689.56,4,4,4,Champions
+CUST-408,16,4,344.93,4,3,2,Recent / Potential
+CUST-409,124,3,256.65,2,2,2,Hibernating / Lost
+CUST-410,12,4,278.21,4,2,2,Recent / Potential
+CUST-411,232,1,112.12,1,1,1,Hibernating / Lost
+CUST-412,17,6,552.09,4,4,3,Loyal Customers
+CUST-413,55,7,820.71,3,4,4,Loyal Customers
+CUST-414,47,4,446.53,3,3,3,Loyal Customers
+CUST-415,154,2,111.41,2,1,1,Hibernating / Lost
+CUST-416,102,3,530.73,2,2,3,Hibernating / Lost
+CUST-417,318,1,85.8,1,1,1,Hibernating / Lost
+CUST-418,1,11,1391.12,5,5,5,Champions
+CUST-419,211,1,66.09,1,1,1,Hibernating / Lost
+CUST-420,56,4,538.78,3,3,3,Loyal Customers
+CUST-421,4,8,689.15,5,5,4,Champions
+CUST-422,10,11,3025.75,5,5,5,Champions
+CUST-423,69,4,641.72,2,3,4,At Risk
+CUST-424,10,4,386.22,5,3,2,Recent / Potential
+CUST-425,262,2,228.02,1,2,2,Hibernating / Lost
+CUST-426,33,4,248.12,3,2,2,Hibernating / Lost
+CUST-427,291,1,94.08,1,1,1,Hibernating / Lost
+CUST-428,80,3,303.42,2,2,2,Hibernating / Lost
+CUST-429,22,6,756.4,4,4,4,Champions
+CUST-430,71,4,623.38,2,3,4,At Risk
+CUST-431,55,6,984.33,3,4,4,Loyal Customers
+CUST-432,302,1,55.49,1,1,1,Hibernating / Lost
+CUST-433,3,9,1081.3,5,5,5,Champions
+CUST-434,13,11,1763.55,4,5,5,Champions
+CUST-435,126,3,683.95,2,2,4,Hibernating / Lost
+CUST-436,17,7,646.48,4,4,4,Champions
+CUST-437,284,2,282.76,1,2,2,Hibernating / Lost
+CUST-438,25,7,627.2,4,4,4,Champions
+CUST-439,5,10,1528.6,5,5,5,Champions
+CUST-440,90,2,123.38,2,1,1,Hibernating / Lost
+CUST-441,20,7,517.22,4,4,3,Loyal Customers
+CUST-442,147,4,343.14,2,3,2,At Risk
+CUST-443,6,7,1655.51,5,5,5,Champions
+CUST-444,5,7,1521.18,5,5,5,Champions
+CUST-445,90,4,396.94,2,3,3,At Risk
+CUST-446,122,3,471.77,2,2,3,Hibernating / Lost
+CUST-447,28,6,416.86,3,4,3,Loyal Customers
+CUST-448,192,1,85.22,1,1,1,Hibernating / Lost
+CUST-449,51,4,360.92,3,3,2,Hibernating / Lost
+CUST-450,19,4,361.52,4,3,2,Recent / Potential
+CUST-451,11,12,2868.21,5,5,5,Champions
+CUST-452,89,3,479.03,2,2,3,Hibernating / Lost
+CUST-453,3,12,2341.87,5,5,5,Champions
+CUST-454,256,1,147.3,1,1,1,Hibernating / Lost
+CUST-455,101,3,227.68,2,2,2,Hibernating / Lost
+CUST-456,205,2,215.06,1,2,2,Hibernating / Lost
+CUST-457,17,6,480.79,4,4,3,Loyal Customers
+CUST-458,17,10,1872.27,4,5,5,Champions
+CUST-459,31,5,564.6,3,4,3,Loyal Customers
+CUST-460,12,4,465.89,4,3,3,Loyal Customers
+CUST-461,10,7,935.77,5,4,4,Champions
+CUST-462,121,4,287.33,2,2,2,Hibernating / Lost
+CUST-463,52,2,215.25,3,2,2,Hibernating / Lost
+CUST-464,16,7,439.1,4,4,3,Loyal Customers
+CUST-465,19,7,494.42,4,4,3,Loyal Customers
+CUST-466,86,4,300.75,2,3,2,At Risk
+CUST-467,61,4,302.62,3,3,2,Hibernating / Lost
+CUST-468,36,5,382.84,3,3,2,Hibernating / Lost
+CUST-469,99,4,355.02,2,3,2,At Risk
+CUST-470,10,10,1315.11,5,5,5,Champions
+CUST-471,200,2,400.51,1,2,3,Hibernating / Lost
+CUST-472,60,4,322.16,3,3,2,Hibernating / Lost
+CUST-473,245,2,232.67,1,2,2,Hibernating / Lost
+CUST-474,114,4,307.39,2,3,2,At Risk
+CUST-475,3,13,3397.02,5,5,5,Champions
+CUST-476,62,4,781.05,3,3,4,Loyal Customers
+CUST-477,22,6,583.52,4,4,4,Champions
+CUST-478,31,7,1015.83,3,5,5,Loyal Customers
+CUST-479,30,6,664.8,3,4,4,Loyal Customers
+CUST-480,16,6,561.56,4,4,3,Loyal Customers
+CUST-481,41,5,773.95,3,4,4,Loyal Customers
+CUST-482,45,5,395.5,3,3,3,Loyal Customers
+CUST-483,28,4,342.77,3,3,2,Hibernating / Lost
+CUST-484,111,4,181.31,2,2,1,Hibernating / Lost
+CUST-485,4,13,1818.62,5,5,5,Champions
+CUST-486,65,4,368.15,2,3,2,At Risk
+CUST-487,103,3,538.13,2,2,3,Hibernating / Lost
+CUST-488,10,5,580.31,5,4,4,Champions
+CUST-489,53,4,495.01,3,3,3,Loyal Customers
+CUST-490,5,8,2450.59,5,5,5,Champions
+CUST-491,8,7,1232.05,5,5,5,Champions
+CUST-492,79,3,254.3,2,2,2,Hibernating / Lost
+CUST-493,46,2,308.22,3,2,2,Hibernating / Lost
+CUST-494,10,10,1904.16,5,5,5,Champions
+CUST-495,3,11,2334.38,5,5,5,Champions
+CUST-496,66,4,623.91,2,3,4,At Risk
+CUST-497,89,4,502.67,2,3,3,At Risk
+CUST-498,187,2,102.67,1,1,1,Hibernating / Lost
+CUST-499,212,2,95.51,1,1,1,Hibernating / Lost
+CUST-500,65,2,160.59,2,1,1,Hibernating / Lost
+CUST-501,75,3,120.8,2,2,1,Hibernating / Lost
+CUST-502,273,2,86.85,1,1,1,Hibernating / Lost
+CUST-503,15,4,220.97,4,2,2,Recent / Potential
+CUST-504,54,4,573.58,3,3,4,Loyal Customers
+CUST-505,252,1,58.04,1,1,1,Hibernating / Lost
+CUST-506,4,13,3355.48,5,5,5,Champions
+CUST-507,110,2,141.46,2,1,1,Hibernating / Lost
+CUST-508,23,5,509.62,4,3,3,Loyal Customers
+CUST-509,16,4,322.39,4,3,2,Recent / Potential
+CUST-510,79,3,333.5,2,2,2,Hibernating / Lost
+CUST-511,7,7,1571.82,5,5,5,Champions
+CUST-512,262,2,153.85,1,1,1,Hibernating / Lost
+CUST-513,2,10,2111.91,5,5,5,Champions
+CUST-514,329,1,63.29,1,1,1,Hibernating / Lost
+CUST-515,207,1,395.76,1,1,3,Hibernating / Lost
+CUST-516,271,2,192.12,1,1,1,Hibernating / Lost
+CUST-517,51,4,770.54,3,3,4,Loyal Customers
+CUST-518,67,3,446.35,2,2,3,Hibernating / Lost
+CUST-519,24,4,498.87,4,3,3,Loyal Customers
+CUST-520,13,7,721.39,4,4,4,Champions
+CUST-521,24,6,359.6,4,4,2,Hibernating / Lost
+CUST-522,126,3,221.88,2,2,2,Hibernating / Lost
+CUST-523,15,4,517.32,4,3,3,Loyal Customers
+CUST-524,32,5,521.14,3,4,3,Loyal Customers
+CUST-525,74,3,273.09,2,2,2,Hibernating / Lost
+CUST-526,27,7,475.68,4,4,3,Loyal Customers
+CUST-527,24,5,491.67,4,3,3,Loyal Customers
+CUST-528,191,2,169.43,1,1,1,Hibernating / Lost
+CUST-529,133,2,183.49,2,1,1,Hibernating / Lost
+CUST-530,5,12,1900.83,5,5,5,Champions
+CUST-531,5,13,2946.17,5,5,5,Champions
+CUST-532,13,5,635.2,4,4,4,Champions
+CUST-533,11,6,707.5,5,4,4,Champions
+CUST-534,69,4,615.2,2,3,4,At Risk
+CUST-535,26,6,735.16,4,4,4,Champions
+CUST-536,183,1,104.9,1,1,1,Hibernating / Lost
+CUST-537,15,4,407.69,4,3,3,Loyal Customers
+CUST-538,14,6,525.86,4,4,3,Loyal Customers
+CUST-539,58,3,402.12,3,2,3,Hibernating / Lost
+CUST-540,19,6,813.62,4,4,4,Champions
+CUST-541,3,11,2215.89,5,5,5,Champions
+CUST-542,22,7,635.27,4,4,4,Champions
+CUST-543,12,7,1196.27,4,5,5,Champions
+CUST-544,13,7,510.03,4,4,3,Loyal Customers
+CUST-545,13,6,430.82,4,4,3,Loyal Customers
+CUST-546,194,2,232.33,1,2,2,Hibernating / Lost
+CUST-547,12,4,423.16,4,3,3,Loyal Customers
+CUST-548,17,6,709.43,4,4,4,Champions
+CUST-549,53,4,567.17,3,3,3,Loyal Customers
+CUST-550,54,4,386.93,3,3,2,Hibernating / Lost
+CUST-551,29,7,753.56,3,4,4,Loyal Customers
+CUST-552,6,8,2090.33,5,5,5,Champions
+CUST-553,2,13,3484.18,5,5,5,Champions
+CUST-554,61,4,329.98,3,3,2,Hibernating / Lost
+CUST-555,49,2,215.61,3,2,2,Hibernating / Lost
+CUST-556,333,2,58.95,1,1,1,Hibernating / Lost
+CUST-557,71,4,400.27,2,3,3,At Risk
+CUST-558,78,3,350.5,2,2,2,Hibernating / Lost
+CUST-559,63,4,530.23,3,3,3,Loyal Customers
+CUST-560,6,7,1345.46,5,5,5,Champions
+CUST-561,200,2,243.65,1,2,2,Hibernating / Lost
+CUST-562,312,1,70.61,1,1,1,Hibernating / Lost
+CUST-563,115,4,400.92,2,3,3,At Risk
+CUST-564,12,5,610.11,4,4,4,Champions
+CUST-565,233,1,52.7,1,1,1,Hibernating / Lost
+CUST-566,91,4,328.1,2,3,2,At Risk
+CUST-567,1,11,2347.1,5,5,5,Champions
+CUST-568,3,12,2238.42,5,5,5,Champions
+CUST-569,52,4,264.57,3,2,2,Hibernating / Lost
+CUST-570,17,7,1228.5,4,5,5,Champions
+CUST-571,16,7,755.13,4,4,4,Champions
+CUST-572,1,10,1290.05,5,5,5,Champions
+CUST-573,5,9,1251.43,5,5,5,Champions
+CUST-574,38,6,1172.73,3,4,5,Loyal Customers
+CUST-575,3,7,1518.94,5,5,5,Champions
+CUST-576,68,2,207.9,2,1,1,Hibernating / Lost
+CUST-577,31,7,713.53,3,4,4,Loyal Customers
+CUST-578,214,2,244.36,1,2,2,Hibernating / Lost
+CUST-579,21,7,728.24,4,4,4,Champions
+CUST-580,2,13,2609.09,5,5,5,Champions
+CUST-581,50,5,737.25,3,4,4,Loyal Customers
+CUST-582,1,11,2444.91,5,5,5,Champions
+CUST-583,191,2,225.12,1,2,2,Hibernating / Lost
+CUST-584,23,7,949.18,4,5,4,Champions
+CUST-585,23,4,619.45,4,3,4,Loyal Customers
+CUST-586,22,4,778.75,4,3,4,Loyal Customers
+CUST-587,1,8,1033.34,5,5,5,Champions
+CUST-588,3,11,2230.07,5,5,5,Champions
+CUST-589,110,2,236.02,2,2,2,Hibernating / Lost
+CUST-590,28,6,1023.34,3,4,5,Loyal Customers
+CUST-591,2,9,1260.49,5,5,5,Champions
+CUST-592,97,4,181.71,2,2,1,Hibernating / Lost
+CUST-593,207,1,91.96,1,1,1,Hibernating / Lost
+CUST-594,98,3,311.76,2,2,2,Hibernating / Lost
+CUST-595,330,1,64.48,1,1,1,Hibernating / Lost
+CUST-596,145,2,184.03,2,1,1,Hibernating / Lost
+CUST-597,27,6,695,3,4,4,Loyal Customers
+CUST-598,223,2,474.55,1,2,3,Hibernating / Lost
+CUST-599,27,5,491.73,4,3,3,Loyal Customers
+CUST-600,187,1,105.2,1,1,1,Hibernating / Lost
+CUST-601,29,5,631.12,3,4,4,Loyal Customers
+CUST-602,51,5,399.64,3,3,3,Loyal Customers
+CUST-603,3,9,1508,5,5,5,Champions
+CUST-604,14,5,840.85,4,4,4,Champions
+CUST-605,59,2,173.84,3,1,1,Hibernating / Lost
+CUST-606,3,13,2651.1,5,5,5,Champions
+CUST-607,55,6,531.52,3,4,3,Loyal Customers
+CUST-608,35,4,574.45,3,3,4,Loyal Customers
+CUST-609,282,1,217.82,1,1,2,Hibernating / Lost
+CUST-610,4,10,2670.76,5,5,5,Champions
+CUST-611,13,7,444.04,4,4,3,Loyal Customers
+CUST-612,22,4,608.99,4,3,4,Loyal Customers
+CUST-613,8,13,2394.1,5,5,5,Champions
+CUST-614,53,7,937.87,3,5,4,Loyal Customers
+CUST-615,197,2,197.41,1,1,1,Hibernating / Lost
+CUST-616,48,4,355.1,3,3,2,Hibernating / Lost
+CUST-617,20,7,833.94,4,4,4,Champions
+CUST-618,60,4,318.5,3,3,2,Hibernating / Lost
+CUST-619,5,13,2867.34,5,5,5,Champions
+CUST-620,38,7,948.54,3,5,4,Loyal Customers
+CUST-621,77,3,369.36,2,2,2,Hibernating / Lost
+CUST-622,11,4,460.24,5,3,3,Loyal Customers
+CUST-623,25,5,707.43,4,4,4,Champions
+CUST-624,1,7,1199.68,5,5,5,Champions
+CUST-625,19,4,476.95,4,3,3,Loyal Customers
+CUST-626,104,2,315.72,2,2,2,Hibernating / Lost
+CUST-627,220,2,278.21,1,2,2,Hibernating / Lost
+CUST-628,296,1,204.82,1,1,1,Hibernating / Lost
+CUST-629,31,6,679.36,3,4,4,Loyal Customers
+CUST-630,5,11,1742.5,5,5,5,Champions
+CUST-631,10,7,667.04,5,4,4,Champions
+CUST-632,320,1,27.5,1,1,1,Hibernating / Lost
+CUST-633,9,8,1192.77,5,5,5,Champions
+CUST-634,1,7,1434.52,5,5,5,Champions
+CUST-635,38,7,599.65,3,4,4,Loyal Customers
+CUST-636,10,8,1137.2,5,5,5,Champions
+CUST-637,16,5,526.02,4,4,3,Loyal Customers
+CUST-638,1,7,1166.13,5,5,5,Champions
+CUST-639,61,4,760.63,3,3,4,Loyal Customers
+CUST-640,182,2,275.59,1,2,2,Hibernating / Lost
+CUST-641,69,2,140.1,2,1,1,Hibernating / Lost
+CUST-642,6,9,1213.5,5,5,5,Champions
+CUST-643,321,1,72.98,1,1,1,Hibernating / Lost
+CUST-644,206,2,103.9,1,1,1,Hibernating / Lost
+CUST-645,5,8,1617.2,5,5,5,Champions
+CUST-646,16,7,738.3,4,4,4,Champions
+CUST-647,17,5,572.05,4,4,4,Champions
+CUST-648,98,3,288.04,2,2,2,Hibernating / Lost
+CUST-649,232,2,166.15,1,1,1,Hibernating / Lost
+CUST-650,36,4,309.55,3,3,2,Hibernating / Lost
+CUST-651,21,4,638.63,4,3,4,Loyal Customers
+CUST-652,246,2,109.32,1,1,1,Hibernating / Lost
+CUST-653,78,3,481.55,2,2,3,Hibernating / Lost
+CUST-654,42,7,813.37,3,4,4,Loyal Customers
+CUST-655,309,2,182.04,1,1,1,Hibernating / Lost
+CUST-656,292,2,148.16,1,1,1,Hibernating / Lost
+CUST-657,13,4,449.57,4,3,3,Loyal Customers
+CUST-658,59,4,181.68,3,2,1,Hibernating / Lost
+CUST-659,299,1,26.37,1,1,1,Hibernating / Lost
+CUST-660,11,6,1096.87,5,4,5,Champions
+CUST-661,195,2,243.09,1,2,2,Hibernating / Lost
+CUST-662,35,4,573.1,3,3,4,Loyal Customers
+CUST-663,17,7,929.75,4,4,4,Champions
+CUST-664,14,4,371.76,4,3,2,Recent / Potential
+CUST-665,11,5,621.55,5,4,4,Champions
+CUST-666,59,4,257.75,3,2,2,Hibernating / Lost
+CUST-667,31,7,864.17,3,4,4,Loyal Customers
+CUST-668,94,2,94.39,2,1,1,Hibernating / Lost
+CUST-669,18,5,567.37,4,4,3,Loyal Customers
+CUST-670,11,4,405.5,5,3,3,Loyal Customers
+CUST-671,4,13,2055.34,5,5,5,Champions
+CUST-672,47,4,303.62,3,3,2,Hibernating / Lost
+CUST-673,44,4,343.09,3,3,2,Hibernating / Lost
+CUST-674,40,6,872.86,3,4,4,Loyal Customers
+CUST-675,38,7,671.05,3,4,4,Loyal Customers
+CUST-676,263,2,206,1,1,1,Hibernating / Lost
+CUST-677,4,12,3160.79,5,5,5,Champions
+CUST-678,87,2,127.87,2,1,1,Hibernating / Lost
+CUST-679,11,5,494.38,5,3,3,Loyal Customers
+CUST-680,26,4,516.28,4,3,3,Loyal Customers
+CUST-681,193,3,185.93,1,2,1,Hibernating / Lost
+CUST-682,116,2,123.38,2,1,1,Hibernating / Lost
+CUST-683,141,3,408.27,2,2,3,Hibernating / Lost
+CUST-684,93,4,503.53,2,3,3,At Risk
+CUST-685,101,2,154.42,2,1,1,Hibernating / Lost
+CUST-686,233,2,310.5,1,2,2,Hibernating / Lost
+CUST-687,15,5,537.32,4,4,3,Loyal Customers
+CUST-688,112,2,108.29,2,1,1,Hibernating / Lost
+CUST-689,53,2,197.55,3,1,1,Hibernating / Lost
+CUST-690,62,2,96.64,3,1,1,Hibernating / Lost
+CUST-691,241,2,398.13,1,2,3,Hibernating / Lost
+CUST-692,5,12,2285.43,5,5,5,Champions
+CUST-693,13,4,466.23,4,3,3,Loyal Customers
+CUST-694,1,13,2185.64,5,5,5,Champions
+CUST-695,81,4,536.26,2,3,3,At Risk
+CUST-696,85,3,497.14,2,2,3,Hibernating / Lost
+CUST-697,18,6,615.77,4,4,4,Champions
+CUST-698,16,6,634.06,4,4,4,Champions
+CUST-699,39,4,503.93,3,3,3,Loyal Customers
+CUST-700,16,4,326.36,4,3,2,Recent / Potential
+CUST-701,60,4,406.41,3,3,3,Loyal Customers
+CUST-702,17,6,729.44,4,4,4,Champions
+CUST-703,224,2,218.69,1,2,2,Hibernating / Lost
+CUST-704,25,4,305.97,4,3,2,Recent / Potential
+CUST-705,14,6,930.31,4,4,4,Champions
+CUST-706,130,4,371.48,2,3,2,At Risk
+CUST-707,294,1,35.49,1,1,1,Hibernating / Lost
+CUST-708,63,4,413.1,2,3,3,At Risk
+CUST-709,255,2,237.33,1,2,2,Hibernating / Lost
+CUST-710,29,4,346.93,3,3,2,Hibernating / Lost
+CUST-711,76,3,631.31,2,2,4,Hibernating / Lost
+CUST-712,245,2,265.42,1,2,2,Hibernating / Lost
+CUST-713,356,1,44.21,1,1,1,Hibernating / Lost
+CUST-714,2,9,1889.61,5,5,5,Champions
+CUST-715,16,9,1441.12,4,5,5,Champions
+CUST-716,245,2,183.65,1,1,1,Hibernating / Lost
+CUST-717,15,7,658.69,4,4,4,Champions
+CUST-718,60,4,481.99,3,3,3,Loyal Customers
+CUST-719,288,1,71.84,1,1,1,Hibernating / Lost
+CUST-720,350,1,67.12,1,1,1,Hibernating / Lost
+CUST-721,24,5,615.25,4,4,4,Champions
+CUST-722,2,12,2105.89,5,5,5,Champions
+CUST-723,78,4,351.12,2,3,2,At Risk
+CUST-724,288,2,429.75,1,2,3,Hibernating / Lost
+CUST-725,62,4,437.61,3,3,3,Loyal Customers
+CUST-726,183,2,260.76,1,2,2,Hibernating / Lost
+CUST-727,5,13,2468.29,5,5,5,Champions
+CUST-728,27,7,1054.55,4,5,5,Champions
+CUST-729,9,10,1797.55,5,5,5,Champions
+CUST-730,318,1,84.51,1,1,1,Hibernating / Lost
+CUST-731,122,3,497.5,2,2,3,Hibernating / Lost
+CUST-732,346,1,53.57,1,1,1,Hibernating / Lost
+CUST-733,58,3,643.02,3,2,4,Hibernating / Lost
+CUST-734,18,5,448,4,3,3,Loyal Customers
+CUST-735,11,6,736.13,5,4,4,Champions
+CUST-736,94,3,345.99,2,2,2,Hibernating / Lost
+CUST-737,307,2,97.26,1,1,1,Hibernating / Lost
+CUST-738,61,6,835.68,3,4,4,Loyal Customers
+CUST-739,216,2,394.08,1,2,3,Hibernating / Lost
+CUST-740,18,7,576.89,4,4,4,Champions
+CUST-741,39,4,367.54,3,3,2,Hibernating / Lost
+CUST-742,66,7,1029.02,2,5,5,At Risk
+CUST-743,76,3,175.39,2,2,1,Hibernating / Lost
+CUST-744,186,2,98.11,1,1,1,Hibernating / Lost
+CUST-745,65,3,362.13,2,2,2,Hibernating / Lost
+CUST-746,69,2,92.42,2,1,1,Hibernating / Lost
+CUST-747,62,4,376.96,3,3,2,Hibernating / Lost
+CUST-748,1,9,1761.42,5,5,5,Champions
+CUST-749,49,4,652.65,3,3,4,Loyal Customers
+CUST-750,26,6,551.15,4,4,3,Loyal Customers
+CUST-751,76,4,849.24,2,3,4,At Risk
+CUST-752,2,7,827.85,5,4,4,Champions
+CUST-753,26,6,668.07,4,4,4,Champions
+CUST-754,48,5,780.79,3,4,4,Loyal Customers
+CUST-755,3,12,3002.87,5,5,5,Champions
+CUST-756,14,5,519.97,4,4,3,Loyal Customers
+CUST-757,188,1,76.36,1,1,1,Hibernating / Lost
+CUST-758,128,4,452.86,2,3,3,At Risk
+CUST-759,20,4,606.15,4,3,4,Loyal Customers
+CUST-760,285,1,284.5,1,1,2,Hibernating / Lost
+CUST-761,84,3,414.51,2,2,3,Hibernating / Lost
+CUST-762,2,11,2115.4,5,5,5,Champions
+CUST-763,191,1,43.97,1,1,1,Hibernating / Lost
+CUST-764,1,8,1631.34,5,5,5,Champions
+CUST-765,314,2,105.09,1,1,1,Hibernating / Lost
+CUST-766,4,12,2559.8,5,5,5,Champions
+CUST-767,54,2,256.14,3,2,2,Hibernating / Lost
+CUST-768,17,7,944.71,4,5,4,Champions
+CUST-769,133,4,595.51,2,3,4,At Risk
+CUST-770,182,2,234.27,1,2,2,Hibernating / Lost
+CUST-771,7,12,3325.81,5,5,5,Champions
+CUST-772,68,2,173.76,2,1,1,Hibernating / Lost
+CUST-773,60,3,218,3,2,2,Hibernating / Lost
+CUST-774,216,2,432.95,1,2,3,Hibernating / Lost
+CUST-775,158,3,301.68,2,2,2,Hibernating / Lost
+CUST-776,4,9,1573.45,5,5,5,Champions
+CUST-777,24,4,240.06,4,2,2,Recent / Potential
+CUST-778,32,6,704.38,3,4,4,Loyal Customers
+CUST-779,250,2,141.08,1,1,1,Hibernating / Lost
+CUST-780,217,2,189.74,1,1,1,Hibernating / Lost
+CUST-781,20,7,834.3,4,4,4,Champions
+CUST-782,31,7,651.7,3,4,4,Loyal Customers
+CUST-783,98,3,682.26,2,2,4,Hibernating / Lost
+CUST-784,114,2,88.46,2,1,1,Hibernating / Lost
+CUST-785,6,10,1880.79,5,5,5,Champions
+CUST-786,19,7,741.33,4,4,4,Champions
+CUST-787,91,3,450.39,2,2,3,Hibernating / Lost
+CUST-788,1,13,1731.57,5,5,5,Champions
+CUST-789,12,8,1159.06,4,5,5,Champions
+CUST-790,89,2,212.5,2,2,2,Hibernating / Lost
+CUST-791,3,9,1560.18,5,5,5,Champions
+CUST-792,23,7,874.56,4,4,4,Champions
+CUST-793,186,1,32.82,1,1,1,Hibernating / Lost
+CUST-794,301,1,30.47,1,1,1,Hibernating / Lost
+CUST-795,26,6,1179.94,4,4,5,Champions
+CUST-796,24,6,828.58,4,4,4,Champions
+CUST-797,202,2,136.45,1,1,1,Hibernating / Lost
+CUST-798,12,9,1957.68,4,5,5,Champions
+CUST-799,17,4,411.88,4,3,3,Loyal Customers
+CUST-800,12,7,1045.62,4,5,5,Champions
+CUST-801,137,3,388.42,2,2,3,Hibernating / Lost
+CUST-802,42,5,377.81,3,3,2,Hibernating / Lost
+CUST-803,274,2,117.09,1,1,1,Hibernating / Lost
+CUST-804,2,8,1757.74,5,5,5,Champions
+CUST-805,11,4,339.89,4,3,2,Recent / Potential
+CUST-806,3,12,1890.72,5,5,5,Champions
+CUST-807,277,1,167.03,1,1,1,Hibernating / Lost
+CUST-808,27,7,471.55,3,4,3,Loyal Customers
+CUST-809,15,7,990.39,4,5,5,Champions
+CUST-810,13,5,472.73,4,3,3,Loyal Customers
+CUST-811,222,1,114.39,1,1,1,Hibernating / Lost
+CUST-812,5,11,1732.52,5,5,5,Champions
+CUST-813,182,1,187.94,1,1,1,Hibernating / Lost
+CUST-814,234,2,326.59,1,2,2,Hibernating / Lost
+CUST-815,49,4,493.26,3,3,3,Loyal Customers
+CUST-816,93,3,394.23,2,2,3,Hibernating / Lost
+CUST-817,126,2,127.26,2,1,1,Hibernating / Lost
+CUST-818,182,2,286.82,1,2,2,Hibernating / Lost
+CUST-819,26,4,378.94,4,3,2,Recent / Potential
+CUST-820,197,2,207.28,1,1,1,Hibernating / Lost
+CUST-821,35,4,521,3,3,3,Loyal Customers
+CUST-822,5,9,1123.91,5,5,5,Champions
+CUST-823,242,1,85.14,1,1,1,Hibernating / Lost
+CUST-824,43,5,652.22,3,4,4,Loyal Customers
+CUST-825,10,7,595.8,5,4,4,Champions
+CUST-826,4,11,3066.28,5,5,5,Champions
+CUST-827,316,1,36.17,1,1,1,Hibernating / Lost
+CUST-828,7,11,1975.13,5,5,5,Champions
+CUST-829,21,4,406.3,4,3,3,Loyal Customers
+CUST-830,38,6,510.28,3,4,3,Loyal Customers
+CUST-831,42,6,685.18,3,4,4,Loyal Customers
+CUST-832,16,7,637.57,4,4,4,Champions
+CUST-833,119,4,433.74,2,3,3,At Risk
+CUST-834,263,1,149.14,1,1,1,Hibernating / Lost
+CUST-835,265,1,126.24,1,1,1,Hibernating / Lost
+CUST-836,2,11,2731.45,5,5,5,Champions
+CUST-837,312,1,211.16,1,1,2,Hibernating / Lost
+CUST-838,190,1,57.23,1,1,1,Hibernating / Lost
+CUST-839,15,5,559.09,4,4,3,Loyal Customers
+CUST-840,24,4,652.5,4,3,4,Loyal Customers
+CUST-841,2,13,2738.89,5,5,5,Champions
+CUST-842,66,4,232.54,2,2,2,Hibernating / Lost
+CUST-843,155,2,168.56,2,1,1,Hibernating / Lost
+CUST-844,187,1,151.37,1,1,1,Hibernating / Lost
+CUST-845,78,4,345,2,3,2,At Risk
+CUST-846,24,4,329.86,4,3,2,Recent / Potential
+CUST-847,10,5,419.17,5,3,3,Loyal Customers
+CUST-848,21,6,700.99,4,4,4,Champions
+CUST-849,242,2,137.72,1,1,1,Hibernating / Lost
+CUST-850,15,7,604.52,4,4,4,Champions

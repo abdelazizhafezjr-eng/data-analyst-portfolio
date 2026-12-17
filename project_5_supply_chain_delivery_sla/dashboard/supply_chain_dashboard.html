@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supply Chain &amp; Delivery SLA Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+    body { background: #E2E8F0; padding: 24px; color: #0F172A; }
+    .canvas { max-width: 1400px; margin: 0 auto; background: #F4F6F9; border-radius: 14px; padding: 22px; box-shadow: 0 12px 32px rgba(15,23,42,.1); }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; }
+    .header h1 { font-size: 22px; font-weight: 700; }
+    .header p { font-size: 12px; color: #64748B; margin-top: 2px; }
+    .badge { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 600; color: #0F4C81; }
+    .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 16px; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 16px; }
+    .k-lbl { font-size: 12px; color: #64748B; font-weight: 600; }
+    .k-val { font-size: 26px; font-weight: 700; margin: 6px 0; }
+    .k-sub { font-size: 11px; color: #0F766E; font-weight: 600; }
+    .k-sub.alert { color: #DC2626; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .c-title { font-size: 14px; font-weight: 700; }
+    .c-sub { font-size: 11px; color: #64748B; margin: 2px 0 12px; }
+    .bars { display: flex; flex-direction: column; gap: 12px; }
+    .bar-row { display: grid; grid-template-columns: 135px 1fr 90px; align-items: center; gap: 10px; font-size: 12px; }
+    .track { background: #F1F5F9; height: 15px; border-radius: 6px; overflow: hidden; }
+    .fill { height: 100%; border-radius: 6px; background: #0F4C81; }
+    .fill.teal { background: #0F766E; }
+    .fill.amber { background: #D97706; }
+    .fill.red { background: #DC2626; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th { text-align: left; color: #475569; padding: 8px; border-bottom: 1px solid #E2E8F0; background: #F8FAFC; }
+    td { padding: 8px; border-bottom: 1px solid #F1F5F9; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="header">
+      <div>
+        <h1>Supply Chain &amp; Delivery SLA Bottleneck Analysis</h1>
+        <p>Verified metrics across 5,000 clean shipments (H2 2025, 4 warehouses, 4 carriers)</p>
+      </div>
+      <div class="badge">SQL + Power BI Operations Case Study</div>
+    </div>
+
+    <div class="kpis">
+      <div class="card">
+        <div class="k-lbl">Total Shipments</div>
+        <div class="k-val">5,000</div>
+        <div class="k-sub">Dropped 73 scan/dup errors</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">On-Time Delivery (OTD)</div>
+        <div class="k-val">61.0%</div>
+        <div class="k-sub alert">OTIF: 59.8% (112 damaged)</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Avg Transit Time</div>
+        <div class="k-val">4.74 days</div>
+        <div class="k-sub">WH-Dallas fastest (4.40d)</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Total Freight Spend</div>
+        <div class="k-val">$120,152</div>
+        <div class="k-sub">$24.03 avg cost / parcel</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Top Bottleneck</div>
+        <div class="k-val">ValueLine</div>
+        <div class="k-sub alert">30.8% OTD &amp; 5.3% damage</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="c-title">Warehouse On-Time Delivery (OTD %)</div>
+        <div class="c-sub">WH-Newark (53.1% OTD, 5.30d transit) lags WH-Dallas (67.5%) by 14.4 percentage points</div>
+        <div class="bars">
+          <div class="bar-row"><span>WH-Dallas (1,208)</span><div class="track"><div class="fill teal" style="width:67.5%"></div></div><span>67.5% (4.40d)</span></div>
+          <div class="bar-row"><span>WH-LosAngeles (1,210)</span><div class="track"><div class="fill" style="width:62.4%"></div></div><span>62.4% (4.63d)</span></div>
+          <div class="bar-row"><span>WH-Chicago (1,278)</span><div class="track"><div class="fill" style="width:61.5%"></div></div><span>61.5% (4.61d)</span></div>
+          <div class="bar-row"><span>WH-Newark (1,304)</span><div class="track"><div class="fill red" style="width:53.1%"></div></div><span>53.1% (5.30d)</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="c-title">Carrier Performance: SLA vs. Cost Trade-Off</div>
+        <div class="c-sub">SwiftParcel delivers the highest OTD (76.7%) at $3.41 less per shipment than MetroExpress</div>
+        <table>
+          <thead>
+            <tr><th>Carrier</th><th class="num">Shipments</th><th class="num">OTD %</th><th class="num">Avg Transit</th><th class="num">Avg Cost</th><th class="num">Damage %</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>SwiftParcel</strong></td><td class="num">1,227</td><td class="num" style="color:#0F766E;font-weight:700">76.7%</td><td class="num">3.94d</td><td class="num">$26.53</td><td class="num">1.1%</td></tr>
+            <tr><td><strong>MetroExpress</strong></td><td class="num">1,266</td><td class="num">71.0%</td><td class="num">3.25d</td><td class="num">$29.94</td><td class="num">1.2%</td></tr>
+            <tr><td><strong>BlueFreight</strong></td><td class="num">1,270</td><td class="num">65.3%</td><td class="num">5.57d</td><td class="num">$21.09</td><td class="num">1.4%</td></tr>
+            <tr><td><strong>ValueLine</strong></td><td class="num">1,237</td><td class="num" style="color:#DC2626;font-weight:700">30.8%</td><td class="num">6.23d</td><td class="num">$18.52</td><td class="num" style="color:#DC2626;font-weight:700">5.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="c-title">Operational Recommendations &amp; Estimated Impact</div>
+      <div class="c-sub">Balancing freight budget against customer SLA and damage replacement costs</div>
+      <table>
+        <thead>
+          <tr><th>Finding</th><th>Root Cause</th><th>Recommended Action</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>ValueLine fails 69.2% of SLAs</strong></td><td>Low freight rate ($18.52) masks 6.23d transit &amp; 5.3% damage rate</td><td>Shift high-priority &amp; fragile SKUs from ValueLine to BlueFreight/SwiftParcel.</td></tr>
+          <tr><td><strong>SwiftParcel outperforms MetroExpress</strong></td><td>76.7% OTD vs 71.0% OTD at $26.53 vs $29.94/parcel</td><td>Move standard Express volume from MetroExpress to SwiftParcel to save ~$3.41/order.</td></tr>
+          <tr><td><strong>WH-Newark bottleneck</strong></td><td>53.1% OTD across highest volume (1,304 shipments)</td><td>Audit Newark pick-pack staging and rebalance East Coast inventory to Chicago/Dallas overflow.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

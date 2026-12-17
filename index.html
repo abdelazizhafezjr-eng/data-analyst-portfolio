@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analyst Portfolio — Case Studies</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+    body { background: #F4F6F9; color: #0F172A; line-height: 1.55; }
+    .hero { background: linear-gradient(135deg, #0F172A 0%, #0F4C81 100%); color: #FFFFFF; padding: 52px 24px; text-align: center; }
+    .hero h1 { font-size: 32px; margin-bottom: 10px; }
+    .hero p { max-width: 720px; margin: 0 auto 18px; color: #CBD5E1; font-size: 15px; }
+    .tags { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .tag { background: rgba(255,255,255,.14); padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+    .container { max-width: 1120px; margin: 32px auto; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(15,23,42,.04); }
+    .p-tag { font-size: 11px; font-weight: 700; color: #0F766E; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 6px; }
+    .card h2 { font-size: 18px; margin-bottom: 8px; }
+    .card p { font-size: 13px; color: #475569; margin-bottom: 14px; }
+    .insight { background: #F8FAFC; border-left: 3px solid #0F4C81; padding: 10px 12px; font-size: 12px; color: #1E293B; margin-bottom: 16px; border-radius: 4px; }
+    .links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 600; text-decoration: none; background: #0F4C81; color: #FFFFFF; }
+    .btn.sec { background: #F1F5F9; color: #0F172A; }
+    footer { text-align: center; padding: 28px; font-size: 12px; color: #64748B; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Data Analyst Portfolio</h1>
+    <p>End-to-end business analytics projects turning messy operational data into clear executive dashboards, statistical decisions, and revenue impact.</p>
+    <div class="tags">
+      <span class="tag">Power BI &amp; DAX</span>
+      <span class="tag">SQL</span>
+      <span class="tag">Python &amp; A/B Testing</span>
+      <span class="tag">Excel Power Query</span>
+      <span class="tag">Data Storytelling</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <article class="card">
+        <div>
+          <div class="p-tag">Project 1 &bull; Power BI &bull; DAX</div>
+          <h2>E-Commerce Support &amp; Call Center Performance</h2>
+          <p>2-page Star Schema Power BI report monitoring AHT, Wait Time, CSAT, First Call Resolution, Escalation Rate %, and e-commerce order fulfillment.</p>
+          <div class="insight"><strong>Focus:</strong> Replaced value-sorted trend lines &amp; implicit sums with chronological reporting, explicit DAX measures, and an Agent Scorecard.</div>
+        </div>
+        <div class="links">
+          <a class="btn" href="project_1_ecommerce_call_center/Dashboard_Blueprint.html">View Blueprint</a>
+          <a class="btn sec" href="project_1_ecommerce_call_center/README.md">Case Study</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="p-tag">Project 2 &bull; SQL &bull; Python</div>
+          <h2>SaaS Subscription Churn &amp; Cohort Retention</h2>
+          <p>Cleaned 2,546 billing records into 2,480 unique B2B accounts to isolate early-month churn hazards and MRR leakage.</p>
+          <div class="insight"><strong>Key Result:</strong> Accounts skipping onboarding churned at <strong>49.4%</strong> vs <strong>23.6%</strong> for onboarded teams; Low Team Adoption drove <strong>41.4%</strong> of churn.</div>
+        </div>
+        <div class="links">
+          <a class="btn" href="project_2_saas_churn_retention/dashboard/saas_churn_dashboard.html">Live Dashboard</a>
+          <a class="btn sec" href="project_2_saas_churn_retention/README.md">Case Study</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="p-tag">Project 3 &bull; SQL &bull; Excel Power Query</div>
+          <h2>Retail RFM Segmentation &amp; Margin Analysis</h2>
+          <p>Segmented 850 buyers across 4,110 cleaned orders using quintile RFM scoring and category-level profitability.</p>
+          <div class="insight"><strong>Key Result:</strong> Top <strong>28.6% Champions</strong> generated <strong>61.6% ($360.3K)</strong> of revenue; Electronics led sales at just <strong>18.2%</strong> margin vs Beauty at <strong>51.0%</strong>.</div>
+        </div>
+        <div class="links">
+          <a class="btn" href="project_3_retail_rfm_segmentation/dashboard/rfm_executive_dashboard.html">Live Dashboard</a>
+          <a class="btn sec" href="project_3_retail_rfm_segmentation/README.md">Case Study</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="p-tag">Project 4 &bull; Python &bull; Hypothesis Testing</div>
+          <h2>Checkout A/B Test &amp; Marketing Channel ROAS</h2>
+          <p>Cleaned 12,400 experiment logs (removing bots &amp; cross-variant contamination) and ran segmented Z-tests + ROAS analysis.</p>
+          <div class="insight"><strong>Key Result:</strong> 1-Page Checkout lifted Mobile conversion by <strong>+5.23 pp (p = 1.3e-12)</strong> while Desktop was inconclusive (<strong>p = 0.118</strong>). Paid Social ran at <strong>0.99x ROAS</strong>.</div>
+        </div>
+        <div class="links">
+          <a class="btn" href="project_4_marketing_funnel_ab_test/dashboard/marketing_ab_dashboard.html">Live Dashboard</a>
+          <a class="btn sec" href="project_4_marketing_funnel_ab_test/README.md">Case Study</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="p-tag">Project 5 &bull; SQL &bull; Power BI DAX</div>
+          <h2>Supply Chain &amp; Delivery SLA Bottlenecks</h2>
+          <p>Audited 5,000 clean shipments across 4 warehouses and 4 carriers to isolate late deliveries, damage rates, and freight spend.</p>
+          <div class="insight"><strong>Key Result:</strong> ValueLine hit just <strong>30.8% OTD</strong> with <strong>5.3%</strong> damage; SwiftParcel delivered <strong>76.7% OTD</strong> while saving <strong>$3.41/parcel</strong> vs MetroExpress.</div>
+        </div>
+        <div class="links">
+          <a class="btn" href="project_5_supply_chain_delivery_sla/dashboard/supply_chain_dashboard.html">Live Dashboard</a>
+          <a class="btn sec" href="project_5_supply_chain_delivery_sla/README.md">Case Study</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>Data Analyst Portfolio &bull; Built with SQL, Python, Power BI, and Excel</footer>
+</body>
+</html>

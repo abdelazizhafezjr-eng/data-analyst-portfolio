@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaaS Churn &amp; Cohort Retention Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+    body { background: #E2E8F0; padding: 24px; color: #0F172A; }
+    .canvas { max-width: 1400px; margin: 0 auto; background: #F4F6F9; border-radius: 14px; padding: 22px; box-shadow: 0 12px 32px rgba(15,23,42,.1); }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; }
+    .header h1 { font-size: 22px; font-weight: 700; }
+    .header p { font-size: 12px; color: #64748B; margin-top: 2px; }
+    .badge { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 600; color: #0F4C81; }
+    .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 16px; }
+    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 16px; }
+    .k-lbl { font-size: 12px; color: #64748B; font-weight: 600; }
+    .k-val { font-size: 26px; font-weight: 700; margin: 6px 0; }
+    .k-sub { font-size: 11px; color: #0F766E; font-weight: 600; }
+    .k-sub.alert { color: #DC2626; }
+    .grid-2 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .grid-eq { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .c-title { font-size: 14px; font-weight: 700; }
+    .c-sub { font-size: 11px; color: #64748B; margin: 2px 0 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; text-align: center; }
+    th { background: #F8FAFC; color: #475569; padding: 7px 6px; border-bottom: 1px solid #E2E8F0; font-weight: 600; }
+    td { padding: 7px 6px; border-bottom: 1px solid #F1F5F9; font-weight: 600; }
+    td.cohort { text-align: left; color: #0F172A; }
+    .bars { display: flex; flex-direction: column; gap: 11px; }
+    .bar-row { display: grid; grid-template-columns: 155px 1fr 56px; align-items: center; gap: 10px; font-size: 12px; }
+    .track { background: #F1F5F9; height: 14px; border-radius: 6px; overflow: hidden; }
+    .fill { height: 100%; border-radius: 6px; background: #0F4C81; }
+    .fill.teal { background: #0F766E; }
+    .fill.amber { background: #D97706; }
+    .fill.red { background: #DC2626; }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="header">
+      <div>
+        <h1>SaaS Subscription Churn &amp; Cohort Retention Analysis</h1>
+        <p>Verified metrics from 2,480 cleaned B2B SaaS accounts (2025 cohorts)</p>
+      </div>
+      <div class="badge">SQL + Python Portfolio Case Study</div>
+    </div>
+
+    <div class="kpis">
+      <div class="card">
+        <div class="k-lbl">Clean Accounts</div>
+        <div class="k-val">2,480</div>
+        <div class="k-sub">1,675 active | 805 churned</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Active MRR</div>
+        <div class="k-val">$142,505</div>
+        <div class="k-sub.alert k-sub">-$47,695 MRR churned (25.1%)</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Overall Logo Churn</div>
+        <div class="k-val">32.5%</div>
+        <div class="k-sub">Highest in Starter (41.2%)</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">Onboarded Churn</div>
+        <div class="k-val">23.6%</div>
+        <div class="k-sub">vs 49.4% if onboarding skipped</div>
+      </div>
+      <div class="card">
+        <div class="k-lbl">#1 Churn Driver</div>
+        <div class="k-val">41.4%</div>
+        <div class="k-sub alert">Low Team Adoption (333 accts)</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="c-title">Monthly Cohort Retention Heatmap (Months 0–6)</div>
+        <div class="c-sub">Percentage of accounts still active by cohort month; steepest drop occurs between Month 0 and Month 2</div>
+        <table id="cohortTable">
+          <thead>
+            <tr><th>Cohort</th><th>n</th><th>M0</th><th>M1</th><th>M2</th><th>M3</th><th>M4</th><th>M5</th><th>M6</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="c-title">Top Cancellation Reasons (% of 805 Churned)</div>
+        <div class="c-sub">Adoption &amp; pricing account for 68% of all logo churn</div>
+        <div class="bars">
+          <div class="bar-row"><span>Low Team Adoption</span><div class="track"><div class="fill red" style="width:82.8%"></div></div><span>41.4%</span></div>
+          <div class="bar-row"><span>Too Expensive</span><div class="track"><div class="fill amber" style="width:53.2%"></div></div><span>26.6%</span></div>
+          <div class="bar-row"><span>Switched Competitor</span><div class="track"><div class="fill" style="width:21.8%"></div></div><span>10.9%</span></div>
+          <div class="bar-row"><span>Missing Integration</span><div class="track"><div class="fill" style="width:21.6%"></div></div><span>10.8%</span></div>
+          <div class="bar-row"><span>Seasonal / Paused</span><div class="track"><div class="fill teal" style="width:20.6%"></div></div><span>10.3%</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-eq">
+      <div class="card">
+        <div class="c-title">Logo Churn Rate by Plan Tier</div>
+        <div class="c-sub">Scale retains nearly 3x better than Starter while generating $71,441 Active MRR</div>
+        <div class="bars">
+          <div class="bar-row"><span>Starter ($29/mo)</span><div class="track"><div class="fill red" style="width:82%"></div></div><span>41.2%</span></div>
+          <div class="bar-row"><span>Pro ($79/mo)</span><div class="track"><div class="fill amber" style="width:60%"></div></div><span>30.1%</span></div>
+          <div class="bar-row"><span>Scale ($199/mo)</span><div class="track"><div class="fill teal" style="width:29%"></div></div><span>14.3%</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="c-title">Churn Rate by Acquisition Channel</div>
+        <div class="c-sub">Paid Search brings lower-intent signups (37.1% churn) vs Partner Integrations (28.8%)</div>
+        <div class="bars">
+          <div class="bar-row"><span>Paid Search</span><div class="track"><div class="fill red" style="width:74%"></div></div><span>37.1%</span></div>
+          <div class="bar-row"><span>Product-Led Referral</span><div class="track"><div class="fill amber" style="width:65%"></div></div><span>32.5%</span></div>
+          <div class="bar-row"><span>Organic Search</span><div class="track"><div class="fill" style="width:63%"></div></div><span>31.7%</span></div>
+          <div class="bar-row"><span>Partner Integration</span><div class="track"><div class="fill teal" style="width:58%"></div></div><span>28.8%</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const cohorts = [
+      ['2025-01', 176, [100, 88.1, 77.3, 69.3, 64.2, 61.4, 58.5]],
+      ['2025-02', 181, [100, 87.8, 77.3, 72.4, 66.9, 63.0, 57.5]],
+      ['2025-03', 197, [100, 84.8, 75.6, 70.1, 63.5, 61.4, 58.4]],
+      ['2025-04', 181, [100, 87.3, 80.1, 75.7, 70.2, 65.7, 63.0]],
+      ['2025-05', 203, [100, 86.2, 78.8, 72.4, 68.5, 65.0, 59.6]],
+      ['2025-06', 196, [100, 90.3, 81.1, 75.0, 71.4, 67.9, 62.2]],
+      ['2025-07', 204, [100, 90.2, 78.9, 72.1, 67.6, 64.2, null]],
+      ['2025-08', 209, [100, 89.5, 79.9, 75.1, 67.9, null, null]]
+    ];
+    const tbody = document.querySelector('#cohortTable tbody');
+    cohorts.forEach(([m, n, vals]) => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td class="cohort">${m}</td><td>${n}</td>` + vals.map(v => {
+        if (v === null) return '<td style="color:#CBD5E1">—</td>';
+        const alpha = Math.max(0.12, (v - 45) / 60);
+        const bg = `rgba(15, 118, 110, ${alpha.toFixed(2)})`;
+        const txt = v >= 78 ? '#FFFFFF' : '#0F172A';
+        return `<td style="background:${bg};color:${txt};border-radius:4px;">${v.toFixed(1)}%</td>`;
+      }).join('');
+      tbody.appendChild(tr);
+    });
+  </script>
+</body>
+</html>

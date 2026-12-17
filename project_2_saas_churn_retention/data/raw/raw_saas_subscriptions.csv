@@ -1,0 +1,2547 @@
+account_id,signup_month,cohort_index_max,plan_name,mrr_usd,acquisition_channel,company_segment,is_churned,churn_month,cancel_reason,avg_weekly_logins,onboarding_completed
+SAAS-1001,2025-01,12, starter ,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-1002,2025-01,2,Starter,29,Organic Search,Freelancer,1,2025-03,Too Expensive,3,No
+SAAS-1003,2025-01,6,Starter,29,Product-Led Referral,Freelancer,1,2025-07,Low Team Adoption,0,No
+SAAS-1004,2025-01,8,Pro,79,Product-Led Referral,SMB (2-20),1,2025-09,,3,Yes
+SAAS-1005,2025-01,2, pro ,79,Organic Search,Mid-Market (21-100),1,2025-03,,7,Yes
+SAAS-1006,2025-01,2,Starter,29,Partner Integration,SMB (2-20),1,2025-03,Too Expensive,6,Yes
+SAAS-1007,2025-01,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-02,Too Expensive,2,No
+SAAS-1008,2025-01,11,Starter,29,Partner Integration,Freelancer,1,2025-12,,4,Yes
+SAAS-1009,2025-01,8,Starter,29,Organic Search,Freelancer,1,2025-09,Too Expensive,3,Yes
+SAAS-1010,2025-01,12,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,8,Yes
+SAAS-1011,2025-01,10,Pro,79,Organic Search,SMB (2-20),1,2025-11,Missing Integration,10,Yes
+SAAS-1012,2025-01,1,Starter,29,Organic Search,SMB (2-20),1,2025-02,Low Team Adoption,3,No
+SAAS-1013,2025-01,12,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1014,2025-01,12,Scale,199,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-1015,2025-01,12,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-1016,2025-01,2,Starter,29,Partner Integration,Freelancer,1,2025-03,Low Team Adoption,1,No
+SAAS-1017,2025-01,12, scale ,199,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1018,2025-01,4,Starter,29,Product-Led Referral,Freelancer,1,2025-05,Low Team Adoption,2,No
+SAAS-1019,2025-01,2,Starter,29,Paid Search,Freelancer,1,2025-03,Missing Integration,4,Yes
+SAAS-1020,2025-01,12,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-1021,2025-01,3,Starter,29,Paid Search,SMB (2-20),1,2025-04,Switched to Competitor,11,Yes
+SAAS-1021,2025-01,3,Starter,29,Paid Search,SMB (2-20),1,2025-04,Switched to Competitor,11,Yes
+SAAS-1022,2025-01,12,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-1023,2025-01,9, pro ,79,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,11,Yes
+SAAS-1024,2025-01,4,Pro,79,Product-Led Referral,SMB (2-20),1,2025-05,Low Team Adoption,10,Yes
+SAAS-1025,2025-01,12,Pro,79,Partner Integration,Mid-Market (21-100),0,,,1,No
+SAAS-1026,2025-01,7,Pro,79,Partner Integration,SMB (2-20),1,2025-08,Too Expensive,0,No
+SAAS-1027,2025-01,4,Starter,29,Partner Integration,Freelancer,1,2025-05,Low Team Adoption,0,No
+SAAS-1028,2025-01,5,Starter,29,Paid Search,SMB (2-20),1,2025-06,Low Team Adoption,1,No
+SAAS-1029,2025-01,1,Starter,29,Organic Search,Freelancer,1,2025-02,Seasonal / Paused,3,No
+SAAS-1030,2025-01,12,Starter,29,Paid Search,Freelancer,0,,,9,Yes
+SAAS-1031,2025-01,12,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,1,No
+SAAS-1032,2025-01,1,Starter,29,Product-Led Referral,Freelancer,1,2025-02,Low Team Adoption,3,No
+SAAS-1033,2025-01,12,Scale,199,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-1034,2025-01,1,Starter,29,Product-Led Referral,Freelancer,1,2025-02,,0,No
+SAAS-1035,2025-01,1,Scale,199,Organic Search,Mid-Market (21-100),1,2025-02,Low Team Adoption,1,No
+SAAS-1036,2025-01,7,Pro,79,Paid Search,SMB (2-20),1,2025-08,Seasonal / Paused,7,Yes
+SAAS-1037,2025-01,12,Scale,199,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-1038,2025-01,9,Pro,79,Product-Led Referral,SMB (2-20),1,2025-10,Too Expensive,11,Yes
+SAAS-1039,2025-01,12,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-1040,2025-01,1,Pro,79,Partner Integration,SMB (2-20),1,2025-02,Seasonal / Paused,10,Yes
+SAAS-1041,2025-01,6,Pro,79,Organic Search,Mid-Market (21-100),1,2025-07,Low Team Adoption,0,No
+SAAS-1042,2025-01,8,Starter,29,Paid Search,Freelancer,1,2025-09,Low Team Adoption,3,No
+SAAS-1043,2025-01,8,Starter,29,Organic Search,SMB (2-20),1,2025-09,Seasonal / Paused,3,No
+SAAS-1044,2025-01,1,Pro,79,Organic Search,Mid-Market (21-100),1,2025-02,Switched to Competitor,7,Yes
+SAAS-1045,2025-01,12,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-1046,2025-01,11,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Low Team Adoption,8,Yes
+SAAS-1047,2025-01,3,Starter,29,Partner Integration,Freelancer,1,2025-04,Too Expensive,5,Yes
+SAAS-1048,2025-01,12,Pro,79,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1049,2025-01,12,Starter,29,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-1050,2025-01,3,Starter,29,Partner Integration,Freelancer,1,2025-04,Too Expensive,5,Yes
+SAAS-1051,2025-01,1,Starter,29,Partner Integration,SMB (2-20),1,2025-02,Too Expensive,9,Yes
+SAAS-1052,2025-01,12,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-1053,2025-01,12,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1054,2025-01,2,Starter,29,Paid Search,Freelancer,1,2025-03,,2,No
+SAAS-1055,2025-01,3,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-04,,7,Yes
+SAAS-1056,2025-01,12,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1057,2025-01,1,Pro,79,Partner Integration,SMB (2-20),1,2025-02,Low Team Adoption,3,No
+SAAS-1058,2025-01,3,Starter,29,Product-Led Referral,Freelancer,1,2025-04,Switched to Competitor,0,No
+SAAS-1059,2025-01,12,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1060,2025-01,3,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-04,Switched to Competitor,10,Yes
+SAAS-1061,2025-01,7,Scale,199,Paid Search,Mid-Market (21-100),1,2025-08,Switched to Competitor,10,Yes
+SAAS-1062,2025-01,8,Pro,79,Paid Search,SMB (2-20),1,2025-09,Low Team Adoption,1,No
+SAAS-1063,2025-01,2,Scale,199,Organic Search,Mid-Market (21-100),1,2025-03,Too Expensive,3,Yes
+SAAS-1064,2025-01,12,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-1065,2025-01,1,Starter,29,Partner Integration,Freelancer,1,2025-02,Low Team Adoption,3,No
+SAAS-1066,2025-01,12,Pro,79,Organic Search,SMB (2-20),0,,,0,No
+SAAS-1067,2025-01,12,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-1068,2025-01,12,Pro,79,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-1069,2025-01,12,Starter,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-1070,2025-01,2,Starter,29,Paid Search,SMB (2-20),1,2025-03,Too Expensive,6,Yes
+SAAS-1071,2025-01,1,Starter,29,Paid Search,Freelancer,1,2025-02,Too Expensive,9,Yes
+SAAS-1072,2025-01,12,Scale,199,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-1073,2025-01,8,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,,5,Yes
+SAAS-1074,2025-01,1,Starter,29,Partner Integration,Freelancer,1,2025-02,Missing Integration,5,Yes
+SAAS-1075,2025-01,12,Scale,199,Organic Search,Mid-Market (21-100),0,,,3,No
+SAAS-1076,2025-01,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-04,Too Expensive,2,No
+SAAS-1077,2025-01,10,Scale,199,Partner Integration,SMB (2-20),1,2025-11,Too Expensive,3,Yes
+SAAS-1078,2025-01,12,Starter,29,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-1079,2025-01,12,Scale,199,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-1080,2025-01,12,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-1081,2025-01,6,Pro,79,Partner Integration,SMB (2-20),1,2025-07,Missing Integration,3,Yes
+SAAS-1082,2025-01,1,Scale,199,Partner Integration,SMB (2-20),1,2025-02,Low Team Adoption,2,No
+SAAS-1083,2025-01,10,Pro,79,Organic Search,Mid-Market (21-100),1,2025-11,Low Team Adoption,3,No
+SAAS-1084,2025-01,3,Pro,79,Product-Led Referral,SMB (2-20),1,2025-04,Low Team Adoption,8,Yes
+SAAS-1085,2025-01,12,Scale,199,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-1086,2025-01,12,Scale,199,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-1087,2025-01,10,Scale,199,Organic Search,Mid-Market (21-100),1,2025-11,Too Expensive,11,Yes
+SAAS-1088,2025-01,5,Starter,29,Organic Search,SMB (2-20),1,2025-06,Missing Integration,5,Yes
+SAAS-1089,2025-01,12,Pro,79,Organic Search,Freelancer,0,,,6,Yes
+SAAS-1090,2025-01,3, pro ,79,Product-Led Referral,SMB (2-20),1,2025-04,Too Expensive,1,No
+SAAS-1091,2025-01,12,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1092,2025-01,2,Pro,79,Paid Search,Freelancer,1,2025-03,Missing Integration,6,Yes
+SAAS-1093,2025-01,1,Pro,79,Organic Search,SMB (2-20),1,2025-02,Low Team Adoption,,No
+SAAS-1094,2025-01,4,Starter,29,Organic Search,Freelancer,1,2025-05,Too Expensive,9,Yes
+SAAS-1095,2025-01,5,Starter,29,Partner Integration,Freelancer,1,2025-06,Low Team Adoption,3,No
+SAAS-1096,2025-01,10,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Missing Integration,8,Yes
+SAAS-1097,2025-01,11,Starter,29,Partner Integration,Freelancer,1,2025-12,Too Expensive,10,Yes
+SAAS-1098,2025-01,12,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-1099,2025-01,4,Pro,79,Partner Integration,SMB (2-20),1,2025-05,Missing Integration,3,No
+SAAS-1100,2025-01,12,Pro,79,Organic Search,Freelancer,0,,,9,Yes
+SAAS-1101,2025-01,12,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-1102,2025-01,12,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-1102,2025-01,12,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-1103,2025-01,12,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-1104,2025-01,12,Pro,79,Paid Search,Mid-Market (21-100),0,,,2,No
+SAAS-1105,2025-01,1,Starter,29,Product-Led Referral,Freelancer,1,2025-02,Low Team Adoption,3,No
+SAAS-1106,2025-01,3,Starter,29,Paid Search,Freelancer,1,2025-04,,2,No
+SAAS-1107,2025-01,2,Pro,79,Paid Search,SMB (2-20),1,2025-03,Low Team Adoption,,No
+SAAS-1108,2025-01,2,Starter,29,Paid Search,Freelancer,1,2025-03,Low Team Adoption,3,No
+SAAS-1109,2025-01,12,Starter,29,Organic Search,SMB (2-20),0,,,1,No
+SAAS-1110,2025-01,3, pro ,79,Paid Search,Mid-Market (21-100),1,2025-04,Too Expensive,6,Yes
+SAAS-1111,2025-01,12,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-1112,2025-01,12,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-1113,2025-01,1,Pro,79,Paid Search,SMB (2-20),1,2025-02,Switched to Competitor,8,Yes
+SAAS-1114,2025-01,5,Pro,79,Paid Search,Freelancer,1,2025-06,Missing Integration,7,Yes
+SAAS-1115,2025-01,12, starter ,29,Product-Led Referral,Freelancer,0,,,4,Yes
+SAAS-1116,2025-01,12, pro ,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1117,2025-01,9,Pro,79,Paid Search,Freelancer,1,2025-10,Low Team Adoption,1,No
+SAAS-1118,2025-01,4, starter ,29,Paid Search,Freelancer,1,2025-05,Too Expensive,9,Yes
+SAAS-1119,2025-01,12,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-1120,2025-01,12,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-1121,2025-01,1,Starter,29,Product-Led Referral,Freelancer,1,2025-02,Too Expensive,11,Yes
+SAAS-1122,2025-01,4, starter ,29,Product-Led Referral,Freelancer,1,2025-05,Low Team Adoption,3,Yes
+SAAS-1123,2025-01,3,Starter,29,Product-Led Referral,Freelancer,1,2025-04,Seasonal / Paused,0,No
+SAAS-1124,2025-01,12, pro ,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-1125,2025-01,12,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-1126,2025-01,1,Starter,29,Paid Search,SMB (2-20),1,2025-02,Low Team Adoption,2,No
+SAAS-1127,2025-01,12,Pro,79,Partner Integration,Mid-Market (21-100),0,,,9,Yes
+SAAS-1128,2025-01,12,Scale,199,Paid Search,Mid-Market (21-100),0,,,,Yes
+SAAS-1129,2025-01,6,Pro,79,Organic Search,Freelancer,1,2025-07,Seasonal / Paused,8,Yes
+SAAS-1130,2025-01,12,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-1131,2025-01,12,Pro,79,Organic Search,Freelancer,0,,,2,No
+SAAS-1132,2025-01,12, pro ,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-1133,2025-01,12,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-1134,2025-01,10,Starter,29,Paid Search,Freelancer,1,2025-11,Too Expensive,2,No
+SAAS-1135,2025-01,12,Starter,29,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-1136,2025-01,12,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-1137,2025-01,12,Scale,199,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-1138,2025-01,12,Pro,79,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-1139,2025-01,10,Pro,79,Paid Search,SMB (2-20),1,2025-11,Seasonal / Paused,5,Yes
+SAAS-1140,2025-01,12,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1141,2025-01,9,Starter,29,Paid Search,SMB (2-20),1,2025-10,Seasonal / Paused,5,Yes
+SAAS-1142,2025-01,2,Starter,29,Product-Led Referral,Freelancer,1,2025-03,,5,Yes
+SAAS-1143,2025-01,12, starter ,29,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-1144,2025-01,5,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-06,Too Expensive,8,Yes
+SAAS-1145,2025-01,12,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-1146,2025-01,9,Pro,79,Paid Search,Mid-Market (21-100),1,2025-10,Missing Integration,6,Yes
+SAAS-1147,2025-01,12,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-1148,2025-01,11,Starter,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,7,Yes
+SAAS-1149,2025-01,3,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-04,Low Team Adoption,3,No
+SAAS-1150,2025-01,12,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-1151,2025-01,12,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-1152,2025-01,12,Scale,199,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-1153,2025-01,12,Starter,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-1154,2025-01,2,Starter,29,Organic Search,Freelancer,1,2025-03,,0,No
+SAAS-1155,2025-01,10,Scale,199,Organic Search,SMB (2-20),1,2025-11,Low Team Adoption,6,Yes
+SAAS-1156,2025-01,2,Pro,79,Paid Search,SMB (2-20),1,2025-03,Too Expensive,0,No
+SAAS-1157,2025-01,12,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1158,2025-01,1,Starter,29,Paid Search,Freelancer,1,2025-02,Too Expensive,9,Yes
+SAAS-1159,2025-01,12,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-1160,2025-01,2,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-03,Missing Integration,11,Yes
+SAAS-1161,2025-01,12,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-1162,2025-01,12,Pro,79,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-1163,2025-01,4,Pro,79,Product-Led Referral,Freelancer,1,2025-05,,7,Yes
+SAAS-1164,2025-01,12,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-1165,2025-01,12,Pro,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1166,2025-01,4,Starter,29,Paid Search,Freelancer,1,2025-05,Too Expensive,1,No
+SAAS-1166,2025-01,4,Starter,29,Paid Search,Freelancer,1,2025-05,Too Expensive,1,No
+SAAS-1167,2025-01,12,Pro,79,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-1168,2025-01,3,Starter,29,Product-Led Referral,Freelancer,1,2025-04,Low Team Adoption,3,No
+SAAS-1169,2025-01,6,Pro,79,Product-Led Referral,SMB (2-20),1,2025-07,Switched to Competitor,,Yes
+SAAS-1170,2025-01,7,Pro,79,Organic Search,Mid-Market (21-100),1,2025-08,Switched to Competitor,8,Yes
+SAAS-1171,2025-01,2,Starter,29,Product-Led Referral,Freelancer,1,2025-03,Low Team Adoption,1,No
+SAAS-1172,2025-01,2,Starter,29,Paid Search,Freelancer,1,2025-03,Switched to Competitor,2,No
+SAAS-1173,2025-01,2,Starter,29,Paid Search,Freelancer,1,2025-03,Low Team Adoption,1,No
+SAAS-1174,2025-01,12,Starter,29,Paid Search,Freelancer,0,,,10,Yes
+SAAS-1175,2025-01,2, starter ,29,Paid Search,Freelancer,1,2025-03,Too Expensive,8,Yes
+SAAS-1176,2025-01,1,Pro,79,Partner Integration,SMB (2-20),1,2025-02,Low Team Adoption,8,Yes
+SAAS-1177,2025-02,7,Pro,79,Partner Integration,SMB (2-20),1,2025-09,Low Team Adoption,2,No
+SAAS-1178,2025-02,7,Starter,29,Partner Integration,Freelancer,1,2025-09,Missing Integration,11,Yes
+SAAS-1179,2025-02,4,Pro,79,Paid Search,SMB (2-20),1,2025-06,Switched to Competitor,10,Yes
+SAAS-1180,2025-02,10,Starter,29,Organic Search,Freelancer,1,2025-12,Seasonal / Paused,3,No
+SAAS-1181,2025-02,1, pro ,79,Paid Search,SMB (2-20),1,2025-03,Seasonal / Paused,5,Yes
+SAAS-1182,2025-02,5,Starter,29,Paid Search,Freelancer,1,2025-07,Too Expensive,2,No
+SAAS-1183,2025-02,11,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1184,2025-02,11,Pro,79,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-1185,2025-02,11,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-1186,2025-02,11,Starter,29,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-1187,2025-02,11,Starter,29,Partner Integration,Freelancer,0,,,5,Yes
+SAAS-1188,2025-02,2,Starter,29,Partner Integration,Freelancer,1,2025-04,Low Team Adoption,2,No
+SAAS-1189,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-1190,2025-02,11,Scale,199,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-1191,2025-02,8,Pro,79,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,3,No
+SAAS-1191,2025-02,8,Pro,79,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,3,No
+SAAS-1192,2025-02,3, pro ,79,Partner Integration,SMB (2-20),1,2025-05,Missing Integration,8,Yes
+SAAS-1193,2025-02,11,Scale,199,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1194,2025-02,3,Starter,29,Organic Search,SMB (2-20),1,2025-05,Switched to Competitor,10,Yes
+SAAS-1195,2025-02,11,Scale,199,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-1196,2025-02,5,Starter,29,Organic Search,SMB (2-20),1,2025-07,Low Team Adoption,9,Yes
+SAAS-1197,2025-02,6,Starter,29,Paid Search,Freelancer,1,2025-08,Too Expensive,3,No
+SAAS-1198,2025-02,11,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-1199,2025-02,8,Pro,79,Paid Search,Mid-Market (21-100),1,2025-10,Too Expensive,10,Yes
+SAAS-1200,2025-02,11,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-1201,2025-02,1,Starter,29,Product-Led Referral,Freelancer,1,2025-03,Switched to Competitor,,No
+SAAS-1202,2025-02,5, pro ,79,Paid Search,SMB (2-20),1,2025-07,Too Expensive,3,No
+SAAS-1203,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-1204,2025-02,11,Scale,199,Organic Search,SMB (2-20),0,,,3,No
+SAAS-1205,2025-02,11,Pro,79,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-1206,2025-02,5,Scale,199,Organic Search,SMB (2-20),1,2025-07,Too Expensive,6,Yes
+SAAS-1207,2025-02,1,Starter,29,Product-Led Referral,Freelancer,1,2025-03,Low Team Adoption,3,No
+SAAS-1208,2025-02,11,Pro,79,Paid Search,Freelancer,0,,,4,Yes
+SAAS-1209,2025-02,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-03,Low Team Adoption,2,No
+SAAS-1210,2025-02,2,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-04,Too Expensive,11,Yes
+SAAS-1210,2025-02,2,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-04,Too Expensive,11,Yes
+SAAS-1211,2025-02,4,Pro,79,Partner Integration,Freelancer,1,2025-06,Low Team Adoption,0,No
+SAAS-1212,2025-02,11,Pro,79,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-1213,2025-02,11,Scale,199,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1214,2025-02,11,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1215,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-1216,2025-02,1,Starter,29,Product-Led Referral,Freelancer,1,2025-03,,2,No
+SAAS-1217,2025-02,5,Pro,79,Paid Search,SMB (2-20),1,2025-07,Missing Integration,6,Yes
+SAAS-1218,2025-02,1,Starter,29,Product-Led Referral,Freelancer,1,2025-03,Switched to Competitor,4,Yes
+SAAS-1219,2025-02,11,Scale,199,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-1220,2025-02,11,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-1221,2025-02,10,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,0,No
+SAAS-1222,2025-02,11,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-1223,2025-02,6,Starter,29,Paid Search,Freelancer,1,2025-08,Too Expensive,3,Yes
+SAAS-1224,2025-02,11,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-1225,2025-02,11,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1226,2025-02,11,Pro,79,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-1227,2025-02,7,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-09,Too Expensive,4,Yes
+SAAS-1228,2025-02,11,Starter,29,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-1229,2025-02,11,Starter,29,Paid Search,SMB (2-20),0,,,3,No
+SAAS-1230,2025-02,11,Starter,29,Product-Led Referral,Freelancer,0,,,0,No
+SAAS-1231,2025-02,11,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,3,No
+SAAS-1232,2025-02,11,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-1233,2025-02,8,Starter,29,Organic Search,Freelancer,1,2025-10,Too Expensive,3,No
+SAAS-1234,2025-02,10,Starter,29,Partner Integration,Freelancer,1,2025-12,Missing Integration,4,Yes
+SAAS-1235,2025-02,2,Starter,29,Partner Integration,Freelancer,1,2025-04,Too Expensive,1,No
+SAAS-1236,2025-02,11,Scale,199,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-1237,2025-02,1,Pro,79,Organic Search,SMB (2-20),1,2025-03,Low Team Adoption,0,No
+SAAS-1238,2025-02,10,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-12,Low Team Adoption,,No
+SAAS-1239,2025-02,1,Starter,29,Partner Integration,Freelancer,1,2025-03,Low Team Adoption,0,No
+SAAS-1240,2025-02,11,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1241,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-1242,2025-02,1,Scale,199,Paid Search,Mid-Market (21-100),1,2025-03,Low Team Adoption,2,No
+SAAS-1243,2025-02,11,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1244,2025-02,4,Starter,29,Organic Search,SMB (2-20),1,2025-06,,1,No
+SAAS-1245,2025-02,2,Starter,29,Partner Integration,Freelancer,1,2025-04,Low Team Adoption,3,No
+SAAS-1246,2025-02,4,Starter,29,Partner Integration,Freelancer,1,2025-06,Seasonal / Paused,1,No
+SAAS-1247,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-1248,2025-02,11,Starter,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-1249,2025-02,4,Pro,79,Organic Search,Mid-Market (21-100),1,2025-06,Missing Integration,2,No
+SAAS-1250,2025-02,11,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-1251,2025-02,2, pro ,79,Partner Integration,Freelancer,1,2025-04,Low Team Adoption,1,No
+SAAS-1252,2025-02,11,Starter,29,Organic Search,Freelancer,0,,,6,Yes
+SAAS-1253,2025-02,10,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Too Expensive,3,No
+SAAS-1254,2025-02,1, pro ,79,Partner Integration,SMB (2-20),1,2025-03,Switched to Competitor,6,Yes
+SAAS-1255,2025-02,3,Pro,79,Organic Search,SMB (2-20),1,2025-05,Low Team Adoption,7,Yes
+SAAS-1256,2025-02,11,Pro,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1257,2025-02,9, pro ,79,Partner Integration,SMB (2-20),1,2025-11,Seasonal / Paused,4,Yes
+SAAS-1258,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-1259,2025-02,11,Starter,29,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-1260,2025-02,1,Starter,29,Paid Search,SMB (2-20),1,2025-03,Low Team Adoption,0,No
+SAAS-1260,2025-02,1,Starter,29,Paid Search,SMB (2-20),1,2025-03,Low Team Adoption,0,No
+SAAS-1261,2025-02,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-03,Switched to Competitor,3,No
+SAAS-1262,2025-02,11,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-1263,2025-02,11,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-1264,2025-02,11,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,4,Yes
+SAAS-1265,2025-02,1,Starter,29,Organic Search,SMB (2-20),1,2025-03,Low Team Adoption,1,No
+SAAS-1266,2025-02,7,Pro,79,Organic Search,SMB (2-20),1,2025-09,Seasonal / Paused,2,No
+SAAS-1267,2025-02,11,Pro,79,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-1268,2025-02,5,Starter,29,Product-Led Referral,SMB (2-20),1,2025-07,Low Team Adoption,1,No
+SAAS-1269,2025-02,11,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-1270,2025-02,2,Pro,79,Partner Integration,SMB (2-20),1,2025-04,Low Team Adoption,2,No
+SAAS-1271,2025-02,7,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Missing Integration,8,Yes
+SAAS-1272,2025-02,11,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1272,2025-02,11,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1273,2025-02,11,Scale,199,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-1274,2025-02,3,Pro,79,Organic Search,SMB (2-20),1,2025-05,Missing Integration,7,Yes
+SAAS-1275,2025-02,2,Starter,29,Partner Integration,Freelancer,1,2025-04,Low Team Adoption,0,No
+SAAS-1276,2025-02,11,Starter,29,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1277,2025-02,11,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-1278,2025-02,2,Starter,29,Paid Search,Freelancer,1,2025-04,Switched to Competitor,1,No
+SAAS-1279,2025-02,11,Scale,199,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-1280,2025-02,11,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-1281,2025-02,3,Pro,79,Paid Search,SMB (2-20),1,2025-05,Too Expensive,5,Yes
+SAAS-1282,2025-02,1,Starter,29,Partner Integration,Freelancer,1,2025-03,Low Team Adoption,2,No
+SAAS-1283,2025-02,3,Starter,29,Organic Search,SMB (2-20),1,2025-05,Low Team Adoption,3,No
+SAAS-1284,2025-02,6,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-08,Low Team Adoption,0,No
+SAAS-1285,2025-02,2,Pro,79,Partner Integration,Freelancer,1,2025-04,,4,Yes
+SAAS-1286,2025-02,11, pro ,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1287,2025-02,3,Starter,29,Organic Search,Freelancer,1,2025-05,,11,Yes
+SAAS-1288,2025-02,11, pro ,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1289,2025-02,6,Starter,29,Paid Search,SMB (2-20),1,2025-08,Low Team Adoption,0,No
+SAAS-1290,2025-02,11,Pro,79,Organic Search,Freelancer,0,,,6,Yes
+SAAS-1291,2025-02,11,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-1292,2025-02,1,Starter,29,Paid Search,Freelancer,1,2025-03,Low Team Adoption,1,No
+SAAS-1293,2025-02,6,Pro,79,Partner Integration,SMB (2-20),1,2025-08,Low Team Adoption,0,No
+SAAS-1294,2025-02,2, starter ,29,Paid Search,Freelancer,1,2025-04,Low Team Adoption,7,Yes
+SAAS-1295,2025-02,2,Starter,29,Organic Search,Freelancer,1,2025-04,Low Team Adoption,2,No
+SAAS-1296,2025-02,11,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-1297,2025-02,6,Starter,29,Partner Integration,SMB (2-20),1,2025-08,,1,No
+SAAS-1298,2025-02,11, pro ,79,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-1299,2025-02,1,Pro,79,Organic Search,Freelancer,1,2025-03,Switched to Competitor,6,Yes
+SAAS-1299,2025-02,1,Pro,79,Organic Search,Freelancer,1,2025-03,Switched to Competitor,6,Yes
+SAAS-1300,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-1301,2025-02,11,Pro,79,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-1302,2025-02,3,Starter,29,Paid Search,SMB (2-20),1,2025-05,,0,No
+SAAS-1303,2025-02,11,Pro,79,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-1304,2025-02,4,Starter,29,Product-Led Referral,Freelancer,1,2025-06,Low Team Adoption,2,No
+SAAS-1305,2025-02,2,Pro,79,Organic Search,SMB (2-20),1,2025-04,Low Team Adoption,0,No
+SAAS-1306,2025-02,11,Pro,79,Paid Search,SMB (2-20),0,,,0,No
+SAAS-1307,2025-02,11,Starter,29,Paid Search,Freelancer,0,,,7,Yes
+SAAS-1308,2025-02,2,Starter,29,Organic Search,SMB (2-20),1,2025-04,Missing Integration,2,No
+SAAS-1309,2025-02,2,Pro,79,Paid Search,SMB (2-20),1,2025-04,Low Team Adoption,2,No
+SAAS-1310,2025-02,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-04,Low Team Adoption,2,No
+SAAS-1311,2025-02,11,Starter,29,Product-Led Referral,Freelancer,0,,,,No
+SAAS-1312,2025-02,11,Scale,199,Paid Search,Mid-Market (21-100),0,,,2,No
+SAAS-1313,2025-02,2,Starter,29,Organic Search,Freelancer,1,2025-04,Low Team Adoption,2,No
+SAAS-1314,2025-02,11,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-1315,2025-02,11, pro ,79,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-1316,2025-02,11,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1317,2025-02,11, scale ,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1318,2025-02,11,Starter,29,Organic Search,Freelancer,0,,,2,No
+SAAS-1319,2025-02,6,Pro,79,Paid Search,SMB (2-20),1,2025-08,Too Expensive,,Yes
+SAAS-1320,2025-02,4,Starter,29,Organic Search,SMB (2-20),1,2025-06,Too Expensive,3,Yes
+SAAS-1321,2025-02,2,Starter,29,Organic Search,Freelancer,1,2025-04,Low Team Adoption,0,No
+SAAS-1322,2025-02,8,Scale,199,Paid Search,Mid-Market (21-100),1,2025-10,Seasonal / Paused,8,Yes
+SAAS-1323,2025-02,11, starter ,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-1324,2025-02,3,Pro,79,Product-Led Referral,SMB (2-20),1,2025-05,Missing Integration,1,No
+SAAS-1325,2025-02,11,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-1326,2025-02,1,Starter,29,Product-Led Referral,Freelancer,1,2025-03,Low Team Adoption,0,No
+SAAS-1327,2025-02,1,Starter,29,Paid Search,SMB (2-20),1,2025-03,Low Team Adoption,1,No
+SAAS-1328,2025-02,6,Starter,29,Product-Led Referral,SMB (2-20),1,2025-08,Missing Integration,5,Yes
+SAAS-1329,2025-02,10,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Switched to Competitor,10,Yes
+SAAS-1330,2025-02,11,Pro,79,Organic Search,Freelancer,0,,,9,Yes
+SAAS-1331,2025-02,9,Starter,29,Paid Search,Freelancer,1,2025-11,Low Team Adoption,3,No
+SAAS-1332,2025-02,11,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-1333,2025-02,2,Starter,29,Organic Search,Freelancer,1,2025-04,Too Expensive,7,Yes
+SAAS-1334,2025-02,1,Starter,29,Paid Search,Freelancer,1,2025-03,Too Expensive,8,Yes
+SAAS-1334,2025-02,1,Starter,29,Paid Search,Freelancer,1,2025-03,Too Expensive,8,Yes
+SAAS-1335,2025-02,8,Starter,29,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,2,No
+SAAS-1336,2025-02,11,Scale,199,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-1337,2025-02,11, pro ,79,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-1338,2025-02,11,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-1339,2025-02,11,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-1340,2025-02,11,Pro,79,Product-Led Referral,Freelancer,0,,,7,Yes
+SAAS-1341,2025-02,1,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-03,Too Expensive,5,Yes
+SAAS-1342,2025-02,5, pro ,79,Paid Search,SMB (2-20),1,2025-07,Switched to Competitor,3,Yes
+SAAS-1343,2025-02,6,Pro,79,Partner Integration,SMB (2-20),1,2025-08,Too Expensive,3,Yes
+SAAS-1344,2025-02,6,Starter,29,Organic Search,Freelancer,1,2025-08,Too Expensive,4,Yes
+SAAS-1345,2025-02,11,Pro,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1346,2025-02,11,Starter,29,Partner Integration,Freelancer,0,,,5,Yes
+SAAS-1347,2025-02,4,Pro,79,Organic Search,SMB (2-20),1,2025-06,Switched to Competitor,9,Yes
+SAAS-1348,2025-02,11,Starter,29,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-1349,2025-02,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-04,Low Team Adoption,3,No
+SAAS-1350,2025-02,11,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1351,2025-02,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-03,Low Team Adoption,3,Yes
+SAAS-1352,2025-02,11,Starter,29,Paid Search,SMB (2-20),0,,,2,No
+SAAS-1353,2025-02,1,Starter,29,Organic Search,SMB (2-20),1,2025-03,Low Team Adoption,1,No
+SAAS-1354,2025-02,4,Starter,29,Partner Integration,SMB (2-20),1,2025-06,Missing Integration,3,No
+SAAS-1355,2025-02,11,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-1356,2025-02,11,Pro,79,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-1357,2025-02,4,Starter,29,Organic Search,SMB (2-20),1,2025-06,Too Expensive,4,Yes
+SAAS-1358,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-1359,2025-03,10,Pro,79,Organic Search,SMB (2-20),0,,,3,No
+SAAS-1360,2025-03,10,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1361,2025-03,3,Pro,79,Paid Search,SMB (2-20),1,2025-06,Low Team Adoption,0,No
+SAAS-1362,2025-03,10,Starter,29,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-1363,2025-03,10,Starter,29,Paid Search,Freelancer,0,,,1,No
+SAAS-1364,2025-03,10,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-1365,2025-03,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-04,Low Team Adoption,3,No
+SAAS-1366,2025-03,10,Scale,199,Paid Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-1367,2025-03,10,Pro,79,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-1368,2025-03,6, starter ,29,Partner Integration,Freelancer,1,2025-09,Too Expensive,10,Yes
+SAAS-1369,2025-03,10,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-1370,2025-03,10,Pro,79,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1371,2025-03,10,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-1372,2025-03,2,Starter,29,Organic Search,Freelancer,1,2025-05,Low Team Adoption,3,No
+SAAS-1373,2025-03,10,Pro,79,Organic Search,Freelancer,0,,,2,No
+SAAS-1374,2025-03,10, starter ,29,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-1375,2025-03,10,Pro,79,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-1376,2025-03,9,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-12,Seasonal / Paused,3,No
+SAAS-1377,2025-03,6,Starter,29,Product-Led Referral,Freelancer,1,2025-09,,8,Yes
+SAAS-1378,2025-03,3,Pro,79,Partner Integration,SMB (2-20),1,2025-06,Too Expensive,2,No
+SAAS-1379,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-1380,2025-03,7,Scale,199,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,2,No
+SAAS-1381,2025-03,6,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Seasonal / Paused,8,Yes
+SAAS-1382,2025-03,1,Starter,29,Organic Search,Freelancer,1,2025-04,Low Team Adoption,,No
+SAAS-1383,2025-03,1,Starter,29,Organic Search,Freelancer,1,2025-04,Too Expensive,0,No
+SAAS-1384,2025-03,7,Pro,79,Product-Led Referral,Freelancer,1,2025-10,Missing Integration,9,Yes
+SAAS-1385,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1386,2025-03,2, scale ,199,Product-Led Referral,Mid-Market (21-100),1,2025-05,Seasonal / Paused,10,Yes
+SAAS-1387,2025-03,3,Pro,79,Partner Integration,SMB (2-20),1,2025-06,Low Team Adoption,0,No
+SAAS-1388,2025-03,1,Starter,29,Organic Search,Freelancer,1,2025-04,Seasonal / Paused,10,Yes
+SAAS-1389,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1390,2025-03,10,Scale,199,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1390,2025-03,10,Scale,199,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1391,2025-03,1,Starter,29,Paid Search,Freelancer,1,2025-04,Too Expensive,2,No
+SAAS-1392,2025-03,10,Starter,29,Organic Search,SMB (2-20),0,,,0,No
+SAAS-1393,2025-03,9,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,3,No
+SAAS-1394,2025-03,2,Pro,79,Partner Integration,SMB (2-20),1,2025-05,Low Team Adoption,2,No
+SAAS-1395,2025-03,5,Starter,29,Partner Integration,Freelancer,1,2025-08,Low Team Adoption,3,No
+SAAS-1396,2025-03,10, starter ,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-1397,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-1398,2025-03,2,Pro,79,Paid Search,SMB (2-20),1,2025-05,Too Expensive,3,Yes
+SAAS-1399,2025-03,10,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-1400,2025-03,1,Starter,29,Product-Led Referral,Freelancer,1,2025-04,Low Team Adoption,2,No
+SAAS-1401,2025-03,2, starter ,29,Partner Integration,Freelancer,1,2025-05,,0,No
+SAAS-1402,2025-03,10,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-1403,2025-03,8, starter ,29,Organic Search,Freelancer,1,2025-11,Low Team Adoption,0,No
+SAAS-1404,2025-03,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-04,Too Expensive,7,Yes
+SAAS-1405,2025-03,1,Starter,29,Paid Search,SMB (2-20),1,2025-04,Too Expensive,4,Yes
+SAAS-1406,2025-03,4,Scale,199,Product-Led Referral,Mid-Market (21-100),1,2025-07,Seasonal / Paused,,Yes
+SAAS-1407,2025-03,9, pro ,79,Paid Search,SMB (2-20),1,2025-12,Missing Integration,9,Yes
+SAAS-1408,2025-03,10, pro ,79,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-1409,2025-03,9,Scale,199,Organic Search,SMB (2-20),1,2025-12,Switched to Competitor,5,Yes
+SAAS-1409,2025-03,9,Scale,199,Organic Search,SMB (2-20),1,2025-12,Switched to Competitor,5,Yes
+SAAS-1410,2025-03,10,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1411,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-1411,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-1412,2025-03,8,Starter,29,Partner Integration,Freelancer,1,2025-11,Low Team Adoption,3,No
+SAAS-1413,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-1414,2025-03,10,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-1415,2025-03,2,Starter,29,Product-Led Referral,Freelancer,1,2025-05,Low Team Adoption,0,No
+SAAS-1416,2025-03,4,Starter,29,Organic Search,Freelancer,1,2025-07,Low Team Adoption,10,Yes
+SAAS-1417,2025-03,9,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-12,Too Expensive,4,Yes
+SAAS-1418,2025-03,2,Starter,29,Paid Search,SMB (2-20),1,2025-05,Too Expensive,2,No
+SAAS-1419,2025-03,10,Starter,29,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-1420,2025-03,1,Starter,29,Organic Search,Freelancer,1,2025-04,Low Team Adoption,3,No
+SAAS-1421,2025-03,10, starter ,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1422,2025-03,10,Pro,79,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-1423,2025-03,10,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-1424,2025-03,10,Starter,29,Organic Search,SMB (2-20),0,,,2,No
+SAAS-1425,2025-03,4,Pro,79,Partner Integration,SMB (2-20),1,2025-07,Too Expensive,9,Yes
+SAAS-1426,2025-03,10,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-1427,2025-03,10,Scale,199,Partner Integration,Mid-Market (21-100),0,,,10,Yes
+SAAS-1428,2025-03,4,Pro,79,Product-Led Referral,SMB (2-20),1,2025-07,,8,Yes
+SAAS-1428,2025-03,4,Pro,79,Product-Led Referral,SMB (2-20),1,2025-07,,8,Yes
+SAAS-1429,2025-03,10,Scale,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1430,2025-03,10,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-1431,2025-03,8,Pro,79,Paid Search,SMB (2-20),1,2025-11,Low Team Adoption,0,No
+SAAS-1432,2025-03,6,Scale,199,Organic Search,Mid-Market (21-100),1,2025-09,Low Team Adoption,6,Yes
+SAAS-1433,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-1434,2025-03,10,Pro,79,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-1435,2025-03,10,Pro,79,Organic Search,Freelancer,0,,,1,No
+SAAS-1436,2025-03,10,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-1437,2025-03,4,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-07,Too Expensive,1,No
+SAAS-1438,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,,Yes
+SAAS-1438,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,,Yes
+SAAS-1439,2025-03,1,Pro,79,Partner Integration,SMB (2-20),1,2025-04,Seasonal / Paused,10,Yes
+SAAS-1440,2025-03,2,Starter,29,Partner Integration,SMB (2-20),1,2025-05,Too Expensive,3,Yes
+SAAS-1441,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-1442,2025-03,10,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-1443,2025-03,10,Pro,79,Partner Integration,Mid-Market (21-100),0,,,3,No
+SAAS-1444,2025-03,3,Starter,29,Organic Search,SMB (2-20),1,2025-06,Missing Integration,0,No
+SAAS-1445,2025-03,5,Pro,79,Product-Led Referral,SMB (2-20),1,2025-08,,3,No
+SAAS-1446,2025-03,10,Pro,79,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-1447,2025-03,10,Starter,29,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-1448,2025-03,10,Pro,79,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-1449,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-1450,2025-03,9,Pro,79,Product-Led Referral,SMB (2-20),1,2025-12,Low Team Adoption,2,No
+SAAS-1451,2025-03,10,Starter,29,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-1452,2025-03,7,Starter,29,Organic Search,Freelancer,1,2025-10,Too Expensive,2,No
+SAAS-1453,2025-03,2,Pro,79,Paid Search,SMB (2-20),1,2025-05,Switched to Competitor,2,No
+SAAS-1454,2025-03,10,Scale,199,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-1455,2025-03,7,Pro,79,Paid Search,Mid-Market (21-100),1,2025-10,Switched to Competitor,1,No
+SAAS-1456,2025-03,9,Pro,79,Organic Search,SMB (2-20),1,2025-12,Low Team Adoption,0,No
+SAAS-1457,2025-03,2,Starter,29,Paid Search,SMB (2-20),1,2025-05,Seasonal / Paused,0,No
+SAAS-1458,2025-03,4,Starter,29,Paid Search,Freelancer,1,2025-07,Switched to Competitor,10,Yes
+SAAS-1459,2025-03,6,Pro,79,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,1,No
+SAAS-1460,2025-03,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-04,Too Expensive,7,Yes
+SAAS-1461,2025-03,10, pro ,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-1462,2025-03,5,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-08,Low Team Adoption,2,No
+SAAS-1463,2025-03,10,Pro,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-1464,2025-03,2,Starter,29,Partner Integration,SMB (2-20),1,2025-05,Low Team Adoption,0,No
+SAAS-1465,2025-03,1,Scale,199,Organic Search,Mid-Market (21-100),1,2025-04,Low Team Adoption,2,No
+SAAS-1466,2025-03,10,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-1467,2025-03,10,Scale,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1468,2025-03,1,Pro,79,Paid Search,SMB (2-20),1,2025-04,Low Team Adoption,1,No
+SAAS-1469,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-1470,2025-03,1,Starter,29,Organic Search,SMB (2-20),1,2025-04,Seasonal / Paused,5,Yes
+SAAS-1471,2025-03,10,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-1472,2025-03,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-06,Too Expensive,1,No
+SAAS-1473,2025-03,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-06,Switched to Competitor,1,No
+SAAS-1474,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1475,2025-03,3,Starter,29,Paid Search,Freelancer,1,2025-06,Switched to Competitor,10,Yes
+SAAS-1476,2025-03,3,Scale,199,Paid Search,Mid-Market (21-100),1,2025-06,Seasonal / Paused,5,Yes
+SAAS-1477,2025-03,10,Pro,79,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-1478,2025-03,2,Starter,29,Product-Led Referral,Freelancer,1,2025-05,Too Expensive,9,Yes
+SAAS-1478,2025-03,2,Starter,29,Product-Led Referral,Freelancer,1,2025-05,Too Expensive,9,Yes
+SAAS-1479,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-1480,2025-03,5,Pro,79,Partner Integration,SMB (2-20),1,2025-08,Low Team Adoption,4,Yes
+SAAS-1481,2025-03,10,Starter,29,Paid Search,SMB (2-20),0,,,3,No
+SAAS-1482,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-1483,2025-03,3,Starter,29,Paid Search,Freelancer,1,2025-06,Low Team Adoption,1,No
+SAAS-1484,2025-03,1,Starter,29,Paid Search,Freelancer,1,2025-04,,9,Yes
+SAAS-1485,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-1486,2025-03,10,Pro,79,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-1487,2025-03,8,Starter,29,Organic Search,SMB (2-20),1,2025-11,Too Expensive,7,Yes
+SAAS-1488,2025-03,2,Starter,29,Organic Search,Freelancer,1,2025-05,Low Team Adoption,0,No
+SAAS-1489,2025-03,10,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-1490,2025-03,1,Starter,29,Organic Search,Freelancer,1,2025-04,Missing Integration,2,No
+SAAS-1491,2025-03,1,Starter,29,Product-Led Referral,Freelancer,1,2025-04,Switched to Competitor,1,No
+SAAS-1492,2025-03,10,Starter,29,Paid Search,Freelancer,0,,,5,Yes
+SAAS-1493,2025-03,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-04,Switched to Competitor,0,No
+SAAS-1494,2025-03,10,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1495,2025-03,10,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1496,2025-03,10,Pro,79,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-1497,2025-03,4,Pro,79,Product-Led Referral,SMB (2-20),1,2025-07,Missing Integration,9,Yes
+SAAS-1498,2025-03,10,Scale,199,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-1499,2025-03,10,Scale,199,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-1500,2025-03,9,Starter,29,Organic Search,SMB (2-20),1,2025-12,Too Expensive,6,Yes
+SAAS-1501,2025-03,1,Pro,79,Organic Search,SMB (2-20),1,2025-04,Too Expensive,4,Yes
+SAAS-1502,2025-03,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-04,Low Team Adoption,1,No
+SAAS-1503,2025-03,2,Starter,29,Paid Search,SMB (2-20),1,2025-05,Low Team Adoption,0,No
+SAAS-1504,2025-03,1,Pro,79,Organic Search,Freelancer,1,2025-04,Low Team Adoption,2,No
+SAAS-1505,2025-03,1,Starter,29,Paid Search,SMB (2-20),1,2025-04,Low Team Adoption,2,No
+SAAS-1506,2025-03,10,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-1507,2025-03,10,Starter,29,Paid Search,Freelancer,0,,,5,Yes
+SAAS-1508,2025-03,1,Starter,29,Organic Search,Freelancer,1,2025-04,Too Expensive,4,Yes
+SAAS-1509,2025-03,3,Pro,79,Organic Search,SMB (2-20),1,2025-06,Switched to Competitor,2,No
+SAAS-1510,2025-03,10,Pro,79,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-1511,2025-03,4, pro ,79,Product-Led Referral,SMB (2-20),1,2025-07,Low Team Adoption,5,Yes
+SAAS-1512,2025-03,3,Starter,29,Paid Search,SMB (2-20),1,2025-06,Too Expensive,3,No
+SAAS-1513,2025-03,10,Pro,79,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-1514,2025-03,10,Scale,199,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-1515,2025-03,10,Scale,199,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-1516,2025-03,4, pro ,79,Organic Search,SMB (2-20),1,2025-07,Missing Integration,8,Yes
+SAAS-1517,2025-03,10,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,1,No
+SAAS-1518,2025-03,10,Starter,29,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-1519,2025-03,4,Pro,79,Organic Search,Freelancer,1,2025-07,Low Team Adoption,0,No
+SAAS-1520,2025-03,10,Pro,79,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-1521,2025-03,10,Starter,29,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-1522,2025-03,1,Pro,79,Partner Integration,SMB (2-20),1,2025-04,Missing Integration,6,Yes
+SAAS-1523,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-1524,2025-03,2,Scale,199,Product-Led Referral,Mid-Market (21-100),1,2025-05,Missing Integration,8,Yes
+SAAS-1525,2025-03,1,Starter,29,Paid Search,Freelancer,1,2025-04,Too Expensive,5,Yes
+SAAS-1526,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,4,Yes
+SAAS-1527,2025-03,1,Starter,29,Organic Search,Freelancer,1,2025-04,Low Team Adoption,2,No
+SAAS-1528,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-1529,2025-03,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-04,Seasonal / Paused,7,Yes
+SAAS-1530,2025-03,8,Starter,29,Product-Led Referral,Freelancer,1,2025-11,Missing Integration,8,Yes
+SAAS-1531,2025-03,10,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-1532,2025-03,2,Starter,29,Partner Integration,Freelancer,1,2025-05,Too Expensive,5,Yes
+SAAS-1533,2025-03,1,Starter,29,Partner Integration,Freelancer,1,2025-04,,6,Yes
+SAAS-1534,2025-03,10,Scale,199,Partner Integration,Mid-Market (21-100),0,,,5,Yes
+SAAS-1535,2025-03,10,Starter,29,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-1536,2025-03,10,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-1537,2025-03,4,Starter,29,Organic Search,Freelancer,1,2025-07,Low Team Adoption,2,No
+SAAS-1538,2025-03,10,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-1539,2025-03,1,Pro,79,Organic Search,SMB (2-20),1,2025-04,,3,Yes
+SAAS-1540,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-1541,2025-03,10,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-1542,2025-03,7,Starter,29,Organic Search,SMB (2-20),1,2025-10,Too Expensive,10,Yes
+SAAS-1543,2025-03,10,Scale,199,Paid Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-1544,2025-03,10,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-1545,2025-03,8, scale ,199,Organic Search,Mid-Market (21-100),1,2025-11,Missing Integration,6,Yes
+SAAS-1546,2025-03,6,Starter,29,Paid Search,SMB (2-20),1,2025-09,Low Team Adoption,2,No
+SAAS-1547,2025-03,10, starter ,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-1548,2025-03,10,Scale,199,Partner Integration,Mid-Market (21-100),0,,,4,Yes
+SAAS-1549,2025-03,1,Pro,79,Paid Search,SMB (2-20),1,2025-04,Switched to Competitor,3,No
+SAAS-1550,2025-03,4,Starter,29,Product-Led Referral,SMB (2-20),1,2025-07,Low Team Adoption,,No
+SAAS-1551,2025-03,2,Pro,79,Partner Integration,Freelancer,1,2025-05,Low Team Adoption,5,Yes
+SAAS-1552,2025-03,2,Starter,29,Paid Search,Freelancer,1,2025-05,Low Team Adoption,0,No
+SAAS-1553,2025-03,10,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-1554,2025-03,4,Starter,29,Product-Led Referral,Freelancer,1,2025-07,Low Team Adoption,1,No
+SAAS-1555,2025-04,6,Starter,29,Paid Search,Freelancer,1,2025-10,Too Expensive,9,Yes
+SAAS-1556,2025-04,4,Pro,79,Organic Search,Freelancer,1,2025-08,Missing Integration,6,Yes
+SAAS-1557,2025-04,9,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-1558,2025-04,9,Pro,79,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1559,2025-04,1,Starter,29,Product-Led Referral,Freelancer,1,2025-05,,2,No
+SAAS-1560,2025-04,9,Pro,79,Partner Integration,Mid-Market (21-100),0,,,1,No
+SAAS-1561,2025-04,9,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1562,2025-04,4,Pro,79,Paid Search,SMB (2-20),1,2025-08,Seasonal / Paused,9,Yes
+SAAS-1563,2025-04,5,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Too Expensive,3,Yes
+SAAS-1563,2025-04,5,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Too Expensive,3,Yes
+SAAS-1564,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-1565,2025-04,9,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-1566,2025-04,6,Pro,79,Partner Integration,SMB (2-20),1,2025-10,,3,No
+SAAS-1567,2025-04,8, pro ,79,Paid Search,Mid-Market (21-100),1,2025-12,Low Team Adoption,3,No
+SAAS-1568,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,1,No
+SAAS-1569,2025-04,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-06,Low Team Adoption,9,Yes
+SAAS-1570,2025-04,9,Pro,79,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-1571,2025-04,9,Starter,29,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-1572,2025-04,3,Scale,199,Product-Led Referral,Mid-Market (21-100),1,2025-07,Too Expensive,9,Yes
+SAAS-1573,2025-04,9,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-1574,2025-04,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-06,Switched to Competitor,4,Yes
+SAAS-1575,2025-04,9,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-1576,2025-04,1,Pro,79,Organic Search,Mid-Market (21-100),1,2025-05,Low Team Adoption,3,No
+SAAS-1577,2025-04,9,Scale,199,Paid Search,Mid-Market (21-100),0,,,2,No
+SAAS-1578,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-1579,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-1580,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-1581,2025-04,9,Scale,199,Paid Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-1582,2025-04,1,Starter,29,Paid Search,Freelancer,1,2025-05,Low Team Adoption,11,Yes
+SAAS-1583,2025-04,9,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,,Yes
+SAAS-1584,2025-04,9,Pro,79,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-1585,2025-04,7,Starter,29,Organic Search,SMB (2-20),1,2025-11,,2,No
+SAAS-1586,2025-04,9,Pro,79,Organic Search,Freelancer,0,,,2,No
+SAAS-1587,2025-04,9,Starter,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-1588,2025-04,9,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-1589,2025-04,9,Starter,29,Organic Search,SMB (2-20),0,,,2,No
+SAAS-1590,2025-04,5,Starter,29,Organic Search,Freelancer,1,2025-09,Low Team Adoption,1,No
+SAAS-1591,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-1591,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-1592,2025-04,9,Starter,29,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-1593,2025-04,2,Starter,29,Partner Integration,Freelancer,1,2025-06,Low Team Adoption,2,No
+SAAS-1594,2025-04,1,Pro,79,Organic Search,SMB (2-20),1,2025-05,Seasonal / Paused,3,No
+SAAS-1595,2025-04,9,Pro,79,Product-Led Referral,Freelancer,0,,,9,Yes
+SAAS-1596,2025-04,4,Starter,29,Paid Search,Freelancer,1,2025-08,Low Team Adoption,6,Yes
+SAAS-1597,2025-04,9,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-1598,2025-04,3,Scale,199,Paid Search,SMB (2-20),1,2025-07,Seasonal / Paused,3,Yes
+SAAS-1599,2025-04,9,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1600,2025-04,9,Starter,29,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-1601,2025-04,8,Pro,79,Partner Integration,SMB (2-20),1,2025-12,Missing Integration,10,Yes
+SAAS-1602,2025-04,5,Scale,199,Organic Search,Mid-Market (21-100),1,2025-09,Low Team Adoption,3,No
+SAAS-1603,2025-04,4,Pro,79,Paid Search,Freelancer,1,2025-08,Low Team Adoption,5,Yes
+SAAS-1604,2025-04,9,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1605,2025-04,9,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-1606,2025-04,9,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-1607,2025-04,9,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-1608,2025-04,7,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-11,Switched to Competitor,3,Yes
+SAAS-1609,2025-04,3,Starter,29,Partner Integration,SMB (2-20),1,2025-07,,2,No
+SAAS-1610,2025-04,9,Starter,29,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-1611,2025-04,9,Pro,79,Paid Search,SMB (2-20),0,,,1,No
+SAAS-1612,2025-04,1,Pro,79,Partner Integration,Freelancer,1,2025-05,Missing Integration,,No
+SAAS-1613,2025-04,9,Pro,79,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-1614,2025-04,1,Starter,29,Product-Led Referral,Freelancer,1,2025-05,Low Team Adoption,2,No
+SAAS-1615,2025-04,9,Starter,29,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-1616,2025-04,9,Scale,199,Organic Search,SMB (2-20),0,,,2,No
+SAAS-1617,2025-04,4,Starter,29,Product-Led Referral,Freelancer,1,2025-08,Too Expensive,3,No
+SAAS-1618,2025-04,4,Starter,29,Paid Search,SMB (2-20),1,2025-08,Too Expensive,11,Yes
+SAAS-1619,2025-04,9,Pro,79,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-1620,2025-04,5,Starter,29,Product-Led Referral,Freelancer,1,2025-09,,0,No
+SAAS-1621,2025-04,1,Pro,79,Product-Led Referral,Freelancer,1,2025-05,Too Expensive,11,Yes
+SAAS-1622,2025-04,5,Starter,29,Paid Search,Freelancer,1,2025-09,Low Team Adoption,3,No
+SAAS-1623,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-1624,2025-04,2,Starter,29,Partner Integration,Freelancer,1,2025-06,Low Team Adoption,0,No
+SAAS-1625,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-1626,2025-04,9,Scale,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-1627,2025-04,9,Scale,199,Partner Integration,Mid-Market (21-100),0,,,1,No
+SAAS-1628,2025-04,9,Starter,29,Paid Search,Freelancer,0,,,3,No
+SAAS-1629,2025-04,2,Starter,29,Partner Integration,SMB (2-20),1,2025-06,Switched to Competitor,,Yes
+SAAS-1630,2025-04,6,Starter,29,Paid Search,SMB (2-20),1,2025-10,Missing Integration,0,No
+SAAS-1631,2025-04,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-06,Switched to Competitor,0,No
+SAAS-1632,2025-04,9,Starter,29,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1633,2025-04,5,Pro,79,Partner Integration,SMB (2-20),1,2025-09,Low Team Adoption,7,Yes
+SAAS-1634,2025-04,9,Starter,29,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1635,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-1636,2025-04,9,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,No
+SAAS-1637,2025-04,9,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1638,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-1639,2025-04,9,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1640,2025-04,1,Starter,29,Partner Integration,Freelancer,1,2025-05,,,Yes
+SAAS-1641,2025-04,3,Pro,79,Paid Search,SMB (2-20),1,2025-07,Seasonal / Paused,3,Yes
+SAAS-1642,2025-04,2,Starter,29,Organic Search,SMB (2-20),1,2025-06,Low Team Adoption,3,No
+SAAS-1643,2025-04,1,Scale,199,Organic Search,SMB (2-20),1,2025-05,Low Team Adoption,3,No
+SAAS-1644,2025-04,9,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1645,2025-04,3,Starter,29,Partner Integration,Freelancer,1,2025-07,Low Team Adoption,0,No
+SAAS-1646,2025-04,2,Pro,79,Organic Search,Mid-Market (21-100),1,2025-06,Low Team Adoption,3,No
+SAAS-1647,2025-04,8,Starter,29,Partner Integration,Freelancer,1,2025-12,Too Expensive,3,Yes
+SAAS-1648,2025-04,2,Starter,29,Product-Led Referral,Freelancer,1,2025-06,Low Team Adoption,2,No
+SAAS-1649,2025-04,1,Pro,79,Paid Search,Freelancer,1,2025-05,Low Team Adoption,0,No
+SAAS-1650,2025-04,9,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-1651,2025-04,9,Pro,79,Organic Search,Mid-Market (21-100),0,,,3,No
+SAAS-1652,2025-04,1,Starter,29,Partner Integration,Freelancer,1,2025-05,Too Expensive,3,Yes
+SAAS-1653,2025-04,9,Starter,29,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-1654,2025-04,9,Starter,29,Paid Search,SMB (2-20),0,,,0,No
+SAAS-1655,2025-04,9,Starter,29,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-1656,2025-04,9,Scale,199,Organic Search,SMB (2-20),0,,,1,No
+SAAS-1657,2025-04,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-05,,8,Yes
+SAAS-1658,2025-04,9,Scale,199,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1659,2025-04,9,Starter,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-1660,2025-04,9,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-1661,2025-04,9,Scale,199,Partner Integration,Mid-Market (21-100),0,,,10,Yes
+SAAS-1662,2025-04,2,Scale,199,Organic Search,SMB (2-20),1,2025-06,Seasonal / Paused,7,Yes
+SAAS-1663,2025-04,1,Starter,29,Organic Search,Freelancer,1,2025-05,Low Team Adoption,1,No
+SAAS-1664,2025-04,1,Starter,29,Product-Led Referral,Freelancer,1,2025-05,,2,No
+SAAS-1665,2025-04,6,Starter,29,Partner Integration,Freelancer,1,2025-10,Too Expensive,3,Yes
+SAAS-1666,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-1667,2025-04,9,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-1668,2025-04,9,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-1669,2025-04,9,Starter,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-1670,2025-04,1,Starter,29,Organic Search,Freelancer,1,2025-05,Low Team Adoption,3,Yes
+SAAS-1671,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,1,No
+SAAS-1672,2025-04,3,Starter,29,Organic Search,Freelancer,1,2025-07,Missing Integration,9,Yes
+SAAS-1673,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-1674,2025-04,9,Scale,199,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-1675,2025-04,5, pro ,79,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,3,Yes
+SAAS-1676,2025-04,6,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-10,Switched to Competitor,6,Yes
+SAAS-1677,2025-04,9,Scale,199,Paid Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-1678,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-1679,2025-04,9,Starter,29,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-1680,2025-04,8,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Too Expensive,5,Yes
+SAAS-1681,2025-04,3,Pro,79,Product-Led Referral,SMB (2-20),1,2025-07,Missing Integration,7,Yes
+SAAS-1682,2025-04,9,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-1683,2025-04,4, starter ,29,Partner Integration,SMB (2-20),1,2025-08,Seasonal / Paused,4,Yes
+SAAS-1684,2025-04,9,Pro,79,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-1685,2025-04,1,Starter,29,Partner Integration,Freelancer,1,2025-05,,1,No
+SAAS-1686,2025-04,9,Pro,79,Organic Search,Freelancer,0,,,6,Yes
+SAAS-1686,2025-04,9,Pro,79,Organic Search,Freelancer,0,,,6,Yes
+SAAS-1687,2025-04,9,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-1688,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-1688,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-1689,2025-04,9,Scale,199,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-1690,2025-04,2,Starter,29,Paid Search,Freelancer,1,2025-06,Low Team Adoption,2,No
+SAAS-1691,2025-04,9,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-1692,2025-04,4,Pro,79,Paid Search,SMB (2-20),1,2025-08,Low Team Adoption,3,No
+SAAS-1693,2025-04,1,Starter,29,Paid Search,Freelancer,1,2025-05,Too Expensive,3,No
+SAAS-1694,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-1695,2025-04,9,Scale,199,Paid Search,Mid-Market (21-100),0,,,2,No
+SAAS-1696,2025-04,9,Scale,199,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-1697,2025-04,1, pro ,79,Partner Integration,SMB (2-20),1,2025-05,Switched to Competitor,3,Yes
+SAAS-1698,2025-04,9,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1699,2025-04,1,Starter,29,Paid Search,Freelancer,1,2025-05,Low Team Adoption,3,No
+SAAS-1700,2025-04,9,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-1701,2025-04,1,Pro,79,Organic Search,SMB (2-20),1,2025-05,Low Team Adoption,0,No
+SAAS-1702,2025-04,8,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Too Expensive,10,Yes
+SAAS-1703,2025-04,9, pro ,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-1704,2025-04,9,Starter,29,Paid Search,Freelancer,0,,,9,Yes
+SAAS-1705,2025-04,9,Pro,79,Paid Search,Mid-Market (21-100),0,,,1,No
+SAAS-1706,2025-04,3,Pro,79,Organic Search,Mid-Market (21-100),1,2025-07,,8,Yes
+SAAS-1707,2025-04,9,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,8,Yes
+SAAS-1708,2025-04,9,Starter,29,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-1709,2025-04,4,Starter,29,Product-Led Referral,Freelancer,1,2025-08,Low Team Adoption,1,No
+SAAS-1710,2025-04,1, pro ,79,Paid Search,SMB (2-20),1,2025-05,Missing Integration,,Yes
+SAAS-1711,2025-04,9,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-1712,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1713,2025-04,1,Pro,79,Paid Search,Mid-Market (21-100),1,2025-05,Too Expensive,6,Yes
+SAAS-1714,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-1715,2025-04,9,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-1716,2025-04,9,Starter,29,Partner Integration,Freelancer,0,,,1,No
+SAAS-1717,2025-04,9,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-1718,2025-04,7,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Low Team Adoption,10,Yes
+SAAS-1719,2025-04,2,Scale,199,Paid Search,SMB (2-20),1,2025-06,Missing Integration,7,Yes
+SAAS-1720,2025-04,9,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-1721,2025-04,9,Pro,79,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-1722,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1723,2025-04,9, pro ,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-1724,2025-04,9,Scale,199,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-1725,2025-04,9,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-1726,2025-04,4,Pro,79,Partner Integration,Freelancer,1,2025-08,Too Expensive,5,Yes
+SAAS-1727,2025-04,5,Starter,29,Organic Search,Freelancer,1,2025-09,Too Expensive,10,Yes
+SAAS-1728,2025-04,2,Starter,29,Organic Search,SMB (2-20),1,2025-06,Low Team Adoption,3,No
+SAAS-1729,2025-04,9,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-1730,2025-04,9, scale ,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-1731,2025-04,9,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,7,Yes
+SAAS-1732,2025-04,9,Pro,79,Product-Led Referral,SMB (2-20),0,,,,Yes
+SAAS-1733,2025-04,1,Starter,29,Partner Integration,SMB (2-20),1,2025-05,Too Expensive,9,Yes
+SAAS-1734,2025-04,9,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1735,2025-04,9,Starter,29,Paid Search,SMB (2-20),0,,,1,No
+SAAS-1736,2025-05,8, starter ,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1737,2025-05,8,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1738,2025-05,1,Starter,29,Paid Search,Freelancer,1,2025-06,,9,Yes
+SAAS-1739,2025-05,1,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-06,Too Expensive,2,No
+SAAS-1740,2025-05,8,Scale,199,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-1741,2025-05,8,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-1742,2025-05,5,Starter,29,Partner Integration,Freelancer,1,2025-10,Too Expensive,5,Yes
+SAAS-1743,2025-05,8,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-1744,2025-05,8,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1745,2025-05,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-07,Too Expensive,0,No
+SAAS-1746,2025-05,6,Starter,29,Paid Search,Freelancer,1,2025-11,Too Expensive,9,Yes
+SAAS-1747,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-1748,2025-05,7,Starter,29,Partner Integration,Freelancer,1,2025-12,,6,Yes
+SAAS-1749,2025-05,8,Pro,79,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1750,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-1751,2025-05,5,Starter,29,Paid Search,SMB (2-20),1,2025-10,Too Expensive,9,Yes
+SAAS-1752,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1753,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1754,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1755,2025-05,2,Pro,79,Paid Search,SMB (2-20),1,2025-07,Low Team Adoption,2,No
+SAAS-1756,2025-05,8,Pro,79,Product-Led Referral,Freelancer,0,,,0,No
+SAAS-1757,2025-05,6,Starter,29,Organic Search,Freelancer,1,2025-11,Too Expensive,11,Yes
+SAAS-1758,2025-05,8,Starter,29,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-1759,2025-05,1,Starter,29,Organic Search,SMB (2-20),1,2025-06,Low Team Adoption,3,No
+SAAS-1760,2025-05,8, pro ,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1761,2025-05,5,Starter,29,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,1,No
+SAAS-1762,2025-05,3,Pro,79,Product-Led Referral,SMB (2-20),1,2025-08,Too Expensive,1,No
+SAAS-1763,2025-05,6,Pro,79,Organic Search,SMB (2-20),1,2025-11,Low Team Adoption,0,No
+SAAS-1764,2025-05,3,Pro,79,Paid Search,SMB (2-20),1,2025-08,,8,Yes
+SAAS-1765,2025-05,1,Starter,29,Partner Integration,Freelancer,1,2025-06,Low Team Adoption,0,No
+SAAS-1766,2025-05,5,Pro,79,Organic Search,Mid-Market (21-100),1,2025-10,Missing Integration,9,Yes
+SAAS-1767,2025-05,6,Starter,29,Paid Search,Freelancer,1,2025-11,Missing Integration,9,Yes
+SAAS-1768,2025-05,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-06,Seasonal / Paused,4,Yes
+SAAS-1769,2025-05,4,Pro,79,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,3,No
+SAAS-1770,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-1771,2025-05,8, pro ,79,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1772,2025-05,2,Starter,29,Paid Search,Freelancer,1,2025-07,Low Team Adoption,3,No
+SAAS-1773,2025-05,7,Pro,79,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,0,No
+SAAS-1774,2025-05,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-08,Missing Integration,7,Yes
+SAAS-1774,2025-05,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-08,Missing Integration,7,Yes
+SAAS-1775,2025-05,8,Pro,79,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-1776,2025-05,2,Starter,29,Paid Search,Freelancer,1,2025-07,,2,No
+SAAS-1777,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-1778,2025-05,7,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-12,Too Expensive,6,Yes
+SAAS-1779,2025-05,8,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-1780,2025-05,8,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-1781,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-1781,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-1782,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1783,2025-05,3,Starter,29,Organic Search,Freelancer,1,2025-08,Low Team Adoption,1,No
+SAAS-1784,2025-05,4,Starter,29,Partner Integration,SMB (2-20),1,2025-09,Low Team Adoption,2,No
+SAAS-1785,2025-05,8,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-1786,2025-05,3,Starter,29,Product-Led Referral,Freelancer,1,2025-08,Switched to Competitor,6,Yes
+SAAS-1787,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-1788,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,11,Yes
+SAAS-1789,2025-05,4,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,3,No
+SAAS-1790,2025-05,8,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-1791,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-1792,2025-05,7,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,0,No
+SAAS-1793,2025-05,8,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-1794,2025-05,8,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-1795,2025-05,3,Starter,29,Product-Led Referral,Freelancer,1,2025-08,Seasonal / Paused,10,Yes
+SAAS-1796,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-1797,2025-05,8,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,8,Yes
+SAAS-1798,2025-05,8, starter ,29,Product-Led Referral,Freelancer,0,,,4,Yes
+SAAS-1799,2025-05,2,Scale,199,Organic Search,Mid-Market (21-100),1,2025-07,Low Team Adoption,3,No
+SAAS-1800,2025-05,8,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1801,2025-05,8,Starter,29,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1801,2025-05,8,Starter,29,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1802,2025-05,8,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,0,No
+SAAS-1803,2025-05,8,Starter,29,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-1804,2025-05,1,Pro,79,Organic Search,SMB (2-20),1,2025-06,,6,Yes
+SAAS-1805,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,8,Yes
+SAAS-1806,2025-05,8,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-1807,2025-05,8,Starter,29,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-1808,2025-05,8,Starter,29,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-1809,2025-05,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-07,Missing Integration,7,Yes
+SAAS-1810,2025-05,1,Starter,29,Product-Led Referral,Freelancer,1,2025-06,Low Team Adoption,1,No
+SAAS-1811,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-1812,2025-05,1,Starter,29,Organic Search,Freelancer,1,2025-06,Too Expensive,2,No
+SAAS-1813,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,7,Yes
+SAAS-1814,2025-05,4,Starter,29,Organic Search,SMB (2-20),1,2025-09,Low Team Adoption,11,Yes
+SAAS-1815,2025-05,6,Pro,79,Paid Search,SMB (2-20),1,2025-11,,1,No
+SAAS-1816,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-1817,2025-05,8,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-1818,2025-05,8,Scale,199,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-1819,2025-05,8,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-1820,2025-05,8,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-1821,2025-05,3,Starter,29,Paid Search,Freelancer,1,2025-08,Missing Integration,5,Yes
+SAAS-1822,2025-05,8,Starter,29,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1823,2025-05,8,Scale,199,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-1824,2025-05,8,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-1825,2025-05,1,Starter,29,Paid Search,Freelancer,1,2025-06,Too Expensive,3,Yes
+SAAS-1826,2025-05,8,Scale,199,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-1827,2025-05,1,Starter,29,Organic Search,Freelancer,1,2025-06,Missing Integration,3,Yes
+SAAS-1828,2025-05,1,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-06,Switched to Competitor,1,No
+SAAS-1829,2025-05,2,Starter,29,Organic Search,SMB (2-20),1,2025-07,Too Expensive,1,No
+SAAS-1830,2025-05,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-06,Too Expensive,11,Yes
+SAAS-1831,2025-05,2, pro ,79,Product-Led Referral,SMB (2-20),1,2025-07,Low Team Adoption,3,No
+SAAS-1832,2025-05,8,Starter,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-1833,2025-05,8,Scale,199,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1834,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-1835,2025-05,5,Pro,79,Paid Search,SMB (2-20),1,2025-10,Seasonal / Paused,4,Yes
+SAAS-1836,2025-05,8,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-1837,2025-05,1,Starter,29,Paid Search,Freelancer,1,2025-06,Low Team Adoption,2,No
+SAAS-1838,2025-05,3,Starter,29,Organic Search,SMB (2-20),1,2025-08,Missing Integration,1,No
+SAAS-1839,2025-05,8,Pro,79,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-1840,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-1841,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1842,2025-05,8,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-1843,2025-05,4,Starter,29,Paid Search,Freelancer,1,2025-09,Too Expensive,3,Yes
+SAAS-1844,2025-05,8,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-1845,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-1846,2025-05,1,Pro,79,Organic Search,SMB (2-20),1,2025-06,Seasonal / Paused,11,Yes
+SAAS-1847,2025-05,2,Pro,79,Paid Search,Freelancer,1,2025-07,Switched to Competitor,4,Yes
+SAAS-1848,2025-05,5,Starter,29,Product-Led Referral,Freelancer,1,2025-10,Low Team Adoption,2,No
+SAAS-1849,2025-05,6,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-11,Switched to Competitor,8,Yes
+SAAS-1850,2025-05,8,Pro,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-1851,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1852,2025-05,6,Pro,79,Organic Search,Freelancer,1,2025-11,Low Team Adoption,1,No
+SAAS-1853,2025-05,8,Starter,29,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-1854,2025-05,3,Pro,79,Paid Search,Freelancer,1,2025-08,Seasonal / Paused,9,Yes
+SAAS-1854,2025-05,3,Pro,79,Paid Search,Freelancer,1,2025-08,Seasonal / Paused,9,Yes
+SAAS-1855,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,7,Yes
+SAAS-1856,2025-05,8,Starter,29,Paid Search,Freelancer,0,,,11,Yes
+SAAS-1857,2025-05,8,Pro,79,Organic Search,Freelancer,0,,,6,Yes
+SAAS-1858,2025-05,8,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-1859,2025-05,1, pro ,79,Organic Search,SMB (2-20),1,2025-06,Switched to Competitor,2,No
+SAAS-1860,2025-05,6,Starter,29,Partner Integration,SMB (2-20),1,2025-11,Seasonal / Paused,11,Yes
+SAAS-1861,2025-05,8,Scale,199,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1862,2025-05,8,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-1863,2025-05,8,Starter,29,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-1864,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-1865,2025-05,1,Starter,29,Partner Integration,SMB (2-20),1,2025-06,Seasonal / Paused,1,No
+SAAS-1866,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,9,Yes
+SAAS-1867,2025-05,1,Starter,29,Paid Search,Freelancer,1,2025-06,Low Team Adoption,4,Yes
+SAAS-1868,2025-05,3,Starter,29,Paid Search,SMB (2-20),1,2025-08,Switched to Competitor,7,Yes
+SAAS-1869,2025-05,8,Scale,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-1870,2025-05,8,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,3,No
+SAAS-1871,2025-05,1,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-06,Switched to Competitor,5,Yes
+SAAS-1872,2025-05,8,Scale,199,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-1873,2025-05,1,Starter,29,Organic Search,SMB (2-20),1,2025-06,Low Team Adoption,0,No
+SAAS-1874,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,8,Yes
+SAAS-1875,2025-05,1,Pro,79,Organic Search,SMB (2-20),1,2025-06,Too Expensive,1,No
+SAAS-1876,2025-05,8,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-1877,2025-05,2,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-07,,5,Yes
+SAAS-1878,2025-05,8,Starter,29,Paid Search,Freelancer,0,,,,Yes
+SAAS-1879,2025-05,8,Scale,199,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1880,2025-05,8,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-1881,2025-05,3,Starter,29,Partner Integration,Freelancer,1,2025-08,Missing Integration,4,Yes
+SAAS-1882,2025-05,8,Pro,79,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-1883,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-1884,2025-05,8,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1885,2025-05,6,Starter,29,Paid Search,SMB (2-20),1,2025-11,Seasonal / Paused,2,No
+SAAS-1886,2025-05,6, pro ,79,Product-Led Referral,Mid-Market (21-100),1,2025-11,Low Team Adoption,4,Yes
+SAAS-1887,2025-05,8, starter ,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-1888,2025-05,8,Pro,79,Paid Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-1888,2025-05,8,Pro,79,Paid Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-1889,2025-05,8,Starter,29,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-1890,2025-05,1,Pro,79,Paid Search,Mid-Market (21-100),1,2025-06,Missing Integration,4,Yes
+SAAS-1891,2025-05,8,Scale,199,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1892,2025-05,1,Starter,29,Organic Search,Freelancer,1,2025-06,Low Team Adoption,1,No
+SAAS-1893,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-1894,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-1895,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-1896,2025-05,2,Scale,199,Paid Search,Mid-Market (21-100),1,2025-07,Low Team Adoption,1,No
+SAAS-1897,2025-05,1,Starter,29,Partner Integration,SMB (2-20),1,2025-06,Low Team Adoption,2,No
+SAAS-1898,2025-05,8,Starter,29,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-1899,2025-05,8,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1900,2025-05,1,Pro,79,Partner Integration,Freelancer,1,2025-06,,3,No
+SAAS-1900,2025-05,1,Pro,79,Partner Integration,Freelancer,1,2025-06,,3,No
+SAAS-1901,2025-05,4,Pro,79,Paid Search,Freelancer,1,2025-09,,9,Yes
+SAAS-1902,2025-05,8,Starter,29,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-1903,2025-05,8,Pro,79,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-1904,2025-05,1,Starter,29,Paid Search,Freelancer,1,2025-06,Low Team Adoption,1,No
+SAAS-1905,2025-05,8,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-1906,2025-05,8,Scale,199,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-1907,2025-05,8,Starter,29,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-1908,2025-05,8,Starter,29,Partner Integration,Freelancer,0,,,5,Yes
+SAAS-1909,2025-05,8,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-1910,2025-05,8,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1910,2025-05,8,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1911,2025-05,8,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-1912,2025-05,8, starter ,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-1913,2025-05,2,Pro,79,Organic Search,SMB (2-20),1,2025-07,Low Team Adoption,3,No
+SAAS-1914,2025-05,8,Starter,29,Organic Search,Freelancer,0,,,4,Yes
+SAAS-1914,2025-05,8,Starter,29,Organic Search,Freelancer,0,,,4,Yes
+SAAS-1915,2025-05,8,Scale,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-1916,2025-05,1,Pro,79,Paid Search,Freelancer,1,2025-06,Switched to Competitor,11,Yes
+SAAS-1917,2025-05,2,Starter,29,Partner Integration,Freelancer,1,2025-07,Low Team Adoption,0,No
+SAAS-1918,2025-05,1,Pro,79,Partner Integration,Freelancer,1,2025-06,Low Team Adoption,1,No
+SAAS-1919,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-1920,2025-05,6,Starter,29,Organic Search,Freelancer,1,2025-11,Too Expensive,3,Yes
+SAAS-1921,2025-05,1,Starter,29,Paid Search,SMB (2-20),1,2025-06,Low Team Adoption,0,No
+SAAS-1922,2025-05,8,Scale,199,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-1923,2025-05,8,Scale,199,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-1924,2025-05,8,Starter,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-1925,2025-05,5,Starter,29,Organic Search,Freelancer,1,2025-10,Low Team Adoption,0,No
+SAAS-1926,2025-05,8,Pro,79,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1927,2025-05,3,Starter,29,Organic Search,SMB (2-20),1,2025-08,Low Team Adoption,2,No
+SAAS-1928,2025-05,2,Starter,29,Paid Search,Freelancer,1,2025-07,Missing Integration,1,No
+SAAS-1929,2025-05,4,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,1,No
+SAAS-1929,2025-05,4,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,1,No
+SAAS-1930,2025-05,8,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-1931,2025-05,8,Scale,199,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-1932,2025-05,2,Pro,79,Partner Integration,SMB (2-20),1,2025-07,Low Team Adoption,5,Yes
+SAAS-1933,2025-05,8,Pro,79,Organic Search,SMB (2-20),0,,,,Yes
+SAAS-1934,2025-05,3,Starter,29,Paid Search,Freelancer,1,2025-08,Low Team Adoption,0,No
+SAAS-1935,2025-05,8,Scale,199,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-1936,2025-05,4, starter ,29,Organic Search,SMB (2-20),1,2025-09,Seasonal / Paused,1,No
+SAAS-1937,2025-05,8,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1938,2025-05,8,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-1939,2025-06,7,Scale,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1939,2025-06,7,Scale,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1940,2025-06,2, starter ,29,Product-Led Referral,Freelancer,1,2025-08,Too Expensive,6,Yes
+SAAS-1941,2025-06,5,Starter,29,Organic Search,Freelancer,1,2025-11,Low Team Adoption,1,No
+SAAS-1942,2025-06,7, scale ,199,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-1943,2025-06,3, scale ,199,Organic Search,SMB (2-20),1,2025-09,Low Team Adoption,0,No
+SAAS-1944,2025-06,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,1,No
+SAAS-1945,2025-06,7,Pro,79,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-1946,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-1947,2025-06,7,Scale,199,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-1948,2025-06,6,Pro,79,Product-Led Referral,SMB (2-20),1,2025-12,Low Team Adoption,3,No
+SAAS-1949,2025-06,7,Starter,29,Paid Search,Freelancer,0,,,10,Yes
+SAAS-1950,2025-06,7,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,7,Yes
+SAAS-1951,2025-06,4,Scale,199,Paid Search,SMB (2-20),1,2025-10,Switched to Competitor,6,Yes
+SAAS-1952,2025-06,4,Starter,29,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,1,No
+SAAS-1953,2025-06,7, scale ,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-1954,2025-06,7,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-1955,2025-06,7,Pro,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-1956,2025-06,7,Pro,79,Organic Search,Freelancer,0,,,1,No
+SAAS-1957,2025-06,4, pro ,79,Partner Integration,SMB (2-20),1,2025-10,Low Team Adoption,6,Yes
+SAAS-1958,2025-06,7,Starter,29,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-1959,2025-06,6,Scale,199,Paid Search,Mid-Market (21-100),1,2025-12,Too Expensive,3,Yes
+SAAS-1960,2025-06,3,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-09,Too Expensive,11,Yes
+SAAS-1961,2025-06,5,Pro,79,Paid Search,Freelancer,1,2025-11,,2,No
+SAAS-1962,2025-06,7,Starter,29,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-1963,2025-06,1,Starter,29,Product-Led Referral,Freelancer,1,2025-07,Missing Integration,3,Yes
+SAAS-1964,2025-06,4,Pro,79,Organic Search,SMB (2-20),1,2025-10,Too Expensive,5,Yes
+SAAS-1965,2025-06,7,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-1966,2025-06,7,Scale,199,Partner Integration,Mid-Market (21-100),0,,,3,No
+SAAS-1967,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-1968,2025-06,3,Starter,29,Paid Search,Freelancer,1,2025-09,Missing Integration,3,No
+SAAS-1969,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-1970,2025-06,7,Starter,29,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-1971,2025-06,7,Scale,199,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-1972,2025-06,6,Pro,79,Paid Search,SMB (2-20),1,2025-12,Low Team Adoption,1,No
+SAAS-1973,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-1974,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-1975,2025-06,5,Starter,29,Paid Search,Freelancer,1,2025-11,Missing Integration,8,Yes
+SAAS-1976,2025-06,2,Starter,29,Organic Search,Freelancer,1,2025-08,Too Expensive,6,Yes
+SAAS-1977,2025-06,1,Pro,79,Paid Search,SMB (2-20),1,2025-07,Low Team Adoption,8,Yes
+SAAS-1978,2025-06,2,Starter,29,Organic Search,Freelancer,1,2025-08,Low Team Adoption,3,No
+SAAS-1979,2025-06,7,Starter,29,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-1980,2025-06,1,Starter,29,Partner Integration,Freelancer,1,2025-07,Too Expensive,10,Yes
+SAAS-1981,2025-06,3,Pro,79,Partner Integration,SMB (2-20),1,2025-09,Switched to Competitor,4,Yes
+SAAS-1982,2025-06,7,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-1983,2025-06,7,Pro,79,Partner Integration,Mid-Market (21-100),0,,,1,No
+SAAS-1984,2025-06,2,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-08,Too Expensive,3,Yes
+SAAS-1985,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-1986,2025-06,3,Pro,79,Product-Led Referral,Freelancer,1,2025-09,Low Team Adoption,5,Yes
+SAAS-1987,2025-06,7, scale ,199,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1987,2025-06,7, scale ,199,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-1988,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-1989,2025-06,7,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-1990,2025-06,7, scale ,199,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-1991,2025-06,1,Starter,29,Paid Search,SMB (2-20),1,2025-07,Switched to Competitor,8,Yes
+SAAS-1992,2025-06,7,Starter,29,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-1993,2025-06,7,Starter,29,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-1994,2025-06,6,Pro,79,Product-Led Referral,SMB (2-20),1,2025-12,Missing Integration,3,No
+SAAS-1995,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-1996,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-1997,2025-06,7, starter ,29,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-1998,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-1999,2025-06,2,Starter,29,Paid Search,Freelancer,1,2025-08,Low Team Adoption,3,No
+SAAS-2000,2025-06,7,Pro,79,Paid Search,SMB (2-20),0,,,1,No
+SAAS-2001,2025-06,7, pro ,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2002,2025-06,7,Starter,29,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2003,2025-06,6,Starter,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,5,Yes
+SAAS-2004,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2004,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2005,2025-06,2,Pro,79,Partner Integration,SMB (2-20),1,2025-08,Seasonal / Paused,6,Yes
+SAAS-2006,2025-06,4,Starter,29,Organic Search,SMB (2-20),1,2025-10,Missing Integration,4,Yes
+SAAS-2007,2025-06,7,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-2008,2025-06,3,Pro,79,Organic Search,SMB (2-20),1,2025-09,Seasonal / Paused,11,Yes
+SAAS-2009,2025-06,7,Starter,29,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2010,2025-06,1,Pro,79,Organic Search,SMB (2-20),1,2025-07,Low Team Adoption,2,No
+SAAS-2011,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-2012,2025-06,7,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2013,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-2014,2025-06,7,Starter,29,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2015,2025-06,7,Pro,79,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-2016,2025-06,7,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2017,2025-06,2,Starter,29,Paid Search,Freelancer,1,2025-08,,3,No
+SAAS-2018,2025-06,7,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-2019,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-2019,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-2020,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-2021,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2022,2025-06,7,Pro,79,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-2023,2025-06,7,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-2024,2025-06,7,Pro,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-2025,2025-06,7,Starter,29,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2026,2025-06,2,Starter,29,Product-Led Referral,Freelancer,1,2025-08,Too Expensive,3,No
+SAAS-2027,2025-06,7,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2028,2025-06,7,Scale,199,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-2029,2025-06,5,Pro,79,Organic Search,SMB (2-20),1,2025-11,Too Expensive,7,Yes
+SAAS-2030,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-2031,2025-06,2,Pro,79,Organic Search,Freelancer,1,2025-08,Low Team Adoption,3,No
+SAAS-2032,2025-06,1,Pro,79,Partner Integration,Freelancer,1,2025-07,Switched to Competitor,2,No
+SAAS-2033,2025-06,6,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,2,No
+SAAS-2034,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-2035,2025-06,6,Starter,29,Partner Integration,Freelancer,1,2025-12,Seasonal / Paused,7,Yes
+SAAS-2036,2025-06,7,Pro,79,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2037,2025-06,7,Starter,29,Organic Search,Freelancer,0,,,2,No
+SAAS-2038,2025-06,7,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,4,Yes
+SAAS-2039,2025-06,1,Starter,29,Paid Search,SMB (2-20),1,2025-07,Low Team Adoption,3,Yes
+SAAS-2040,2025-06,2,Starter,29,Partner Integration,Freelancer,1,2025-08,Low Team Adoption,3,No
+SAAS-2041,2025-06,7,Pro,79,Organic Search,Freelancer,0,,,11,Yes
+SAAS-2042,2025-06,7,Starter,29,Organic Search,Freelancer,0,,,4,Yes
+SAAS-2043,2025-06,7,Starter,29,Paid Search,Freelancer,0,,,1,No
+SAAS-2044,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2045,2025-06,1,Starter,29,Paid Search,Freelancer,1,2025-07,Low Team Adoption,1,No
+SAAS-2046,2025-06,7,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-2047,2025-06,1,Starter,29,Organic Search,Freelancer,1,2025-07,Low Team Adoption,0,No
+SAAS-2048,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-2049,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-2050,2025-06,2,Pro,79,Organic Search,SMB (2-20),1,2025-08,,3,No
+SAAS-2051,2025-06,1,Scale,199,Organic Search,Mid-Market (21-100),1,2025-07,,3,Yes
+SAAS-2052,2025-06,7,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-2053,2025-06,1,Starter,29,Organic Search,SMB (2-20),1,2025-07,Switched to Competitor,9,Yes
+SAAS-2054,2025-06,7,Scale,199,Organic Search,Mid-Market (21-100),0,,,0,No
+SAAS-2055,2025-06,7,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2056,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2057,2025-06,7,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-2058,2025-06,5,Starter,29,Product-Led Referral,SMB (2-20),1,2025-11,Too Expensive,2,No
+SAAS-2059,2025-06,7,Pro,79,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2060,2025-06,7,Scale,199,Partner Integration,Mid-Market (21-100),0,,,5,Yes
+SAAS-2061,2025-06,7,Pro,79,Paid Search,Freelancer,0,,,1,No
+SAAS-2062,2025-06,3,Starter,29,Partner Integration,SMB (2-20),1,2025-09,Seasonal / Paused,7,Yes
+SAAS-2063,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2063,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2064,2025-06,4,Starter,29,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,2,No
+SAAS-2065,2025-06,1,Starter,29,Organic Search,SMB (2-20),1,2025-07,Low Team Adoption,1,No
+SAAS-2066,2025-06,7,Starter,29,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-2067,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-2068,2025-06,7,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-2069,2025-06,2,Starter,29,Paid Search,SMB (2-20),1,2025-08,Too Expensive,9,Yes
+SAAS-2070,2025-06,7,Scale,199,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2071,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-2072,2025-06,7,Pro,79,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-2073,2025-06,2, scale ,199,Paid Search,Mid-Market (21-100),1,2025-08,,9,Yes
+SAAS-2073,2025-06,2, scale ,199,Paid Search,Mid-Market (21-100),1,2025-08,,9,Yes
+SAAS-2074,2025-06,7,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2075,2025-06,7,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2076,2025-06,7,Starter,29,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2077,2025-06,7,Pro,79,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2078,2025-06,7,Pro,79,Organic Search,Mid-Market (21-100),0,,,2,No
+SAAS-2079,2025-06,7,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2080,2025-06,5,Starter,29,Organic Search,Freelancer,1,2025-11,Switched to Competitor,9,Yes
+SAAS-2081,2025-06,1, starter ,29,Partner Integration,Freelancer,1,2025-07,Too Expensive,10,Yes
+SAAS-2082,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-2083,2025-06,7,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2084,2025-06,6,Starter,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,3,No
+SAAS-2085,2025-06,7,Starter,29,Organic Search,Freelancer,0,,,3,Yes
+SAAS-2086,2025-06,2,Starter,29,Partner Integration,Freelancer,1,2025-08,Too Expensive,1,No
+SAAS-2087,2025-06,7,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-2088,2025-06,2, starter ,29,Partner Integration,Freelancer,1,2025-08,Low Team Adoption,2,No
+SAAS-2089,2025-06,7,Pro,79,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-2090,2025-06,1,Starter,29,Organic Search,SMB (2-20),1,2025-07,Low Team Adoption,2,No
+SAAS-2091,2025-06,3,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-09,Low Team Adoption,3,No
+SAAS-2092,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2093,2025-06,7,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2094,2025-06,7,Starter,29,Product-Led Referral,Freelancer,0,,,11,Yes
+SAAS-2095,2025-06,7,Pro,79,Organic Search,Mid-Market (21-100),0,,,1,No
+SAAS-2096,2025-06,7,Starter,29,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-2097,2025-06,5,Starter,29,Organic Search,Freelancer,1,2025-11,Too Expensive,5,Yes
+SAAS-2098,2025-06,2,Pro,79,Organic Search,SMB (2-20),1,2025-08,Seasonal / Paused,,No
+SAAS-2099,2025-06,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-07,,3,No
+SAAS-2100,2025-06,4,Starter,29,Organic Search,Freelancer,1,2025-10,Too Expensive,3,No
+SAAS-2101,2025-06,3,Starter,29,Organic Search,Freelancer,1,2025-09,Low Team Adoption,3,No
+SAAS-2102,2025-06,6,Starter,29,Organic Search,SMB (2-20),1,2025-12,Missing Integration,8,Yes
+SAAS-2103,2025-06,7,Scale,199,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-2104,2025-06,3,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Missing Integration,11,Yes
+SAAS-2105,2025-06,7,Scale,199,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-2106,2025-06,1,Pro,79,Organic Search,SMB (2-20),1,2025-07,Low Team Adoption,7,Yes
+SAAS-2107,2025-06,2,Starter,29,Partner Integration,SMB (2-20),1,2025-08,Switched to Competitor,10,Yes
+SAAS-2108,2025-06,7,Starter,29,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2109,2025-06,7,Starter,29,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-2110,2025-06,1,Pro,79,Paid Search,SMB (2-20),1,2025-07,Too Expensive,8,Yes
+SAAS-2111,2025-06,7,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2112,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2113,2025-06,6,Scale,199,Paid Search,Mid-Market (21-100),1,2025-12,Missing Integration,,Yes
+SAAS-2114,2025-06,1,Pro,79,Partner Integration,SMB (2-20),1,2025-07,,3,Yes
+SAAS-2115,2025-06,7,Starter,29,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2116,2025-06,7,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-2117,2025-06,7,Scale,199,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2118,2025-06,7,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2119,2025-06,7,Pro,79,Partner Integration,Mid-Market (21-100),0,,,0,No
+SAAS-2120,2025-06,7,Scale,199,Organic Search,SMB (2-20),0,,,2,No
+SAAS-2121,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2122,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-2123,2025-06,7,Starter,29,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-2124,2025-06,7,Starter,29,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-2125,2025-06,7,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-2126,2025-06,6,Pro,79,Organic Search,SMB (2-20),1,2025-12,Switched to Competitor,7,Yes
+SAAS-2127,2025-06,1, starter ,29,Paid Search,Freelancer,1,2025-07,Low Team Adoption,1,No
+SAAS-2128,2025-06,2,Starter,29,Paid Search,SMB (2-20),1,2025-08,Too Expensive,7,Yes
+SAAS-2129,2025-06,7,Pro,79,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-2130,2025-06,3,Starter,29,Paid Search,Freelancer,1,2025-09,Too Expensive,0,No
+SAAS-2131,2025-06,7,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-2132,2025-06,7,Scale,199,Paid Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2133,2025-06,7,Starter,29,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-2134,2025-06,7,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2135,2025-07,6,Pro,79,Paid Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-2136,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-2137,2025-07,6, pro ,79,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2138,2025-07,6,Scale,199,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2139,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,5,Yes
+SAAS-2140,2025-07,1,Pro,79,Paid Search,SMB (2-20),1,2025-08,Switched to Competitor,,No
+SAAS-2141,2025-07,2,Scale,199,Paid Search,SMB (2-20),1,2025-09,Low Team Adoption,3,No
+SAAS-2142,2025-07,6,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-2143,2025-07,1,Starter,29,Partner Integration,Freelancer,1,2025-08,Too Expensive,6,Yes
+SAAS-2144,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2145,2025-07,6,Pro,79,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-2146,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-2147,2025-07,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,1,No
+SAAS-2148,2025-07,6, pro ,79,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-2149,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2150,2025-07,3,Starter,29,Organic Search,Freelancer,1,2025-10,Too Expensive,11,Yes
+SAAS-2151,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-2152,2025-07,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Too Expensive,,No
+SAAS-2153,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-2153,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-2154,2025-07,1,Scale,199,Paid Search,Mid-Market (21-100),1,2025-08,Low Team Adoption,0,No
+SAAS-2155,2025-07,6,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-2156,2025-07,6, pro ,79,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2157,2025-07,5,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,0,No
+SAAS-2157,2025-07,5,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,0,No
+SAAS-2158,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-2159,2025-07,6,Pro,79,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2160,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2160,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2161,2025-07,6,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-2162,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,3,No
+SAAS-2163,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,9,Yes
+SAAS-2164,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,1,No
+SAAS-2165,2025-07,6,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2166,2025-07,2,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Low Team Adoption,1,No
+SAAS-2167,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,7,Yes
+SAAS-2168,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-2169,2025-07,6, scale ,199,Product-Led Referral,SMB (2-20),0,,,,Yes
+SAAS-2170,2025-07,6,Scale,199,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-2171,2025-07,6,Pro,79,Organic Search,Freelancer,0,,,2,No
+SAAS-2172,2025-07,3,Pro,79,Paid Search,SMB (2-20),1,2025-10,Seasonal / Paused,6,Yes
+SAAS-2173,2025-07,6, pro ,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2174,2025-07,6,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2175,2025-07,2,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Low Team Adoption,1,No
+SAAS-2176,2025-07,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,1,No
+SAAS-2177,2025-07,1,Starter,29,Partner Integration,Freelancer,1,2025-08,Low Team Adoption,3,No
+SAAS-2178,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2179,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2179,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2180,2025-07,2,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Low Team Adoption,2,No
+SAAS-2181,2025-07,6,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2182,2025-07,6,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-2183,2025-07,4,Starter,29,Organic Search,Freelancer,1,2025-11,Switched to Competitor,8,Yes
+SAAS-2184,2025-07,6,Pro,79,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-2185,2025-07,5,Scale,199,Organic Search,Mid-Market (21-100),1,2025-12,Missing Integration,4,Yes
+SAAS-2186,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,1,No
+SAAS-2187,2025-07,6, scale ,199,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-2188,2025-07,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-08,Low Team Adoption,2,No
+SAAS-2189,2025-07,6,Pro,79,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-2190,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2191,2025-07,1,Pro,79,Paid Search,SMB (2-20),1,2025-08,Seasonal / Paused,9,Yes
+SAAS-2192,2025-07,2,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Missing Integration,8,Yes
+SAAS-2193,2025-07,1,Starter,29,Partner Integration,Freelancer,1,2025-08,Switched to Competitor,2,No
+SAAS-2194,2025-07,6, pro ,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-2195,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,1,No
+SAAS-2196,2025-07,6,Pro,79,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-2197,2025-07,6, scale ,199,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-2198,2025-07,6, pro ,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2199,2025-07,2,Starter,29,Organic Search,Freelancer,1,2025-09,Low Team Adoption,2,No
+SAAS-2200,2025-07,4,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-11,Too Expensive,4,Yes
+SAAS-2201,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2201,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2202,2025-07,1,Starter,29,Paid Search,Freelancer,1,2025-08,Too Expensive,2,No
+SAAS-2203,2025-07,3,Pro,79,Organic Search,SMB (2-20),1,2025-10,Switched to Competitor,10,Yes
+SAAS-2204,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2205,2025-07,3,Scale,199,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,3,No
+SAAS-2206,2025-07,6,Pro,79,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-2207,2025-07,6,Starter,29,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-2208,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,1,No
+SAAS-2209,2025-07,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-09,Switched to Competitor,10,Yes
+SAAS-2210,2025-07,5,Starter,29,Organic Search,Freelancer,1,2025-12,Too Expensive,10,Yes
+SAAS-2211,2025-07,6,Scale,199,Paid Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2211,2025-07,6,Scale,199,Paid Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2212,2025-07,6,Pro,79,Paid Search,Mid-Market (21-100),0,,,0,No
+SAAS-2213,2025-07,4,Starter,29,Paid Search,Freelancer,1,2025-11,Low Team Adoption,9,Yes
+SAAS-2214,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-2215,2025-07,6,Scale,199,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-2216,2025-07,5,Pro,79,Paid Search,SMB (2-20),1,2025-12,Missing Integration,5,Yes
+SAAS-2217,2025-07,6,Pro,79,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2218,2025-07,6, starter ,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-2219,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-2220,2025-07,6,Starter,29,Organic Search,SMB (2-20),0,,,2,No
+SAAS-2221,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-2222,2025-07,6,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2223,2025-07,6,Starter,29,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-2224,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-2225,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-2226,2025-07,2,Starter,29,Partner Integration,SMB (2-20),1,2025-09,,2,No
+SAAS-2227,2025-07,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Too Expensive,7,Yes
+SAAS-2228,2025-07,6,Pro,79,Paid Search,Freelancer,0,,,7,Yes
+SAAS-2229,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,0,No
+SAAS-2230,2025-07,6,Pro,79,Partner Integration,SMB (2-20),0,,,,Yes
+SAAS-2231,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2232,2025-07,1,Pro,79,Product-Led Referral,Freelancer,1,2025-08,Seasonal / Paused,,Yes
+SAAS-2233,2025-07,6, pro ,79,Organic Search,Freelancer,0,,,9,Yes
+SAAS-2234,2025-07,1,Pro,79,Product-Led Referral,Freelancer,1,2025-08,Too Expensive,3,No
+SAAS-2235,2025-07,2,Starter,29,Paid Search,Freelancer,1,2025-09,Low Team Adoption,0,No
+SAAS-2236,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-2237,2025-07,6,Starter,29,Product-Led Referral,Freelancer,0,,,4,Yes
+SAAS-2238,2025-07,3,Pro,79,Product-Led Referral,SMB (2-20),1,2025-10,Seasonal / Paused,11,Yes
+SAAS-2239,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2240,2025-07,5,Starter,29,Organic Search,SMB (2-20),1,2025-12,Too Expensive,1,No
+SAAS-2241,2025-07,6,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-2242,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-2243,2025-07,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-08,Low Team Adoption,3,No
+SAAS-2244,2025-07,6,Scale,199,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-2245,2025-07,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-08,Low Team Adoption,0,No
+SAAS-2246,2025-07,6, starter ,29,Paid Search,Freelancer,0,,,1,No
+SAAS-2247,2025-07,3,Starter,29,Paid Search,SMB (2-20),1,2025-10,Seasonal / Paused,5,Yes
+SAAS-2248,2025-07,6,Scale,199,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-2249,2025-07,6,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2250,2025-07,6,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2251,2025-07,1,Starter,29,Paid Search,Freelancer,1,2025-08,Seasonal / Paused,9,Yes
+SAAS-2252,2025-07,2,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Seasonal / Paused,1,No
+SAAS-2253,2025-07,6,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-2254,2025-07,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-09,Switched to Competitor,1,No
+SAAS-2255,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2256,2025-07,6,Pro,79,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2257,2025-07,4,Starter,29,Paid Search,Freelancer,1,2025-11,Low Team Adoption,3,No
+SAAS-2257,2025-07,4,Starter,29,Paid Search,Freelancer,1,2025-11,Low Team Adoption,3,No
+SAAS-2258,2025-07,6,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2259,2025-07,6,Starter,29,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-2260,2025-07,6,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-2261,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-2262,2025-07,3,Starter,29,Organic Search,SMB (2-20),1,2025-10,Low Team Adoption,1,No
+SAAS-2263,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-2264,2025-07,6,Pro,79,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2265,2025-07,5,Pro,79,Organic Search,Freelancer,1,2025-12,Low Team Adoption,6,Yes
+SAAS-2266,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-2267,2025-07,1,Pro,79,Paid Search,SMB (2-20),1,2025-08,Too Expensive,9,Yes
+SAAS-2268,2025-07,1,Starter,29,Paid Search,SMB (2-20),1,2025-08,Switched to Competitor,0,No
+SAAS-2269,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2270,2025-07,6,Starter,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-2271,2025-07,3,Starter,29,Organic Search,Freelancer,1,2025-10,Low Team Adoption,0,No
+SAAS-2272,2025-07,6,Starter,29,Product-Led Referral,Freelancer,0,,,7,Yes
+SAAS-2273,2025-07,3,Pro,79,Product-Led Referral,Freelancer,1,2025-10,Missing Integration,8,Yes
+SAAS-2274,2025-07,6,Starter,29,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-2275,2025-07,4,Starter,29,Organic Search,Freelancer,1,2025-11,Missing Integration,9,Yes
+SAAS-2276,2025-07,5,Starter,29,Partner Integration,SMB (2-20),1,2025-12,Too Expensive,1,No
+SAAS-2277,2025-07,6,Pro,79,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2278,2025-07,6,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-2279,2025-07,6,Scale,199,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-2280,2025-07,6,Pro,79,Product-Led Referral,Freelancer,0,,,8,Yes
+SAAS-2281,2025-07,6,Starter,29,Organic Search,SMB (2-20),0,,,0,No
+SAAS-2282,2025-07,6,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-2283,2025-07,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,2,No
+SAAS-2284,2025-07,1,Starter,29,Partner Integration,SMB (2-20),1,2025-08,,3,No
+SAAS-2285,2025-07,6,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,0,No
+SAAS-2286,2025-07,6,Pro,79,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2287,2025-07,3,Starter,29,Product-Led Referral,Freelancer,1,2025-10,Too Expensive,3,No
+SAAS-2288,2025-07,6,Starter,29,Paid Search,Freelancer,0,,,5,Yes
+SAAS-2289,2025-07,6,Starter,29,Organic Search,Freelancer,0,,,2,No
+SAAS-2290,2025-07,6,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-2291,2025-07,6,Pro,79,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-2292,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-2293,2025-07,1,Starter,29,Paid Search,Freelancer,1,2025-08,Low Team Adoption,1,No
+SAAS-2294,2025-07,6,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2295,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2296,2025-07,6,Starter,29,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-2297,2025-07,1,Pro,79,Paid Search,SMB (2-20),1,2025-08,Switched to Competitor,6,Yes
+SAAS-2298,2025-07,6,Scale,199,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-2299,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-2300,2025-07,6,Pro,79,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-2301,2025-07,4,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Missing Integration,6,Yes
+SAAS-2302,2025-07,2,Pro,79,Organic Search,SMB (2-20),1,2025-09,Too Expensive,3,Yes
+SAAS-2303,2025-07,4,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-11,Low Team Adoption,0,No
+SAAS-2303,2025-07,4,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-11,Low Team Adoption,0,No
+SAAS-2304,2025-07,6,Pro,79,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2305,2025-07,6,Scale,199,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-2306,2025-07,3,Starter,29,Organic Search,SMB (2-20),1,2025-10,Low Team Adoption,3,No
+SAAS-2307,2025-07,2,Starter,29,Organic Search,SMB (2-20),1,2025-09,Seasonal / Paused,10,Yes
+SAAS-2308,2025-07,6, scale ,199,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-2309,2025-07,6,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2310,2025-07,6,Pro,79,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2311,2025-07,6,Scale,199,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2312,2025-07,6,Scale,199,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-2313,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-2314,2025-07,6,Scale,199,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2315,2025-07,6,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2316,2025-07,1,Pro,79,Partner Integration,Freelancer,1,2025-08,Seasonal / Paused,1,No
+SAAS-2317,2025-07,2,Starter,29,Organic Search,Freelancer,1,2025-09,Low Team Adoption,2,No
+SAAS-2318,2025-07,6,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2319,2025-07,4,Starter,29,Organic Search,Freelancer,1,2025-11,Too Expensive,5,Yes
+SAAS-2319,2025-07,4,Starter,29,Organic Search,Freelancer,1,2025-11,Too Expensive,5,Yes
+SAAS-2320,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2321,2025-07,2,Pro,79,Partner Integration,Freelancer,1,2025-09,Low Team Adoption,3,No
+SAAS-2322,2025-07,6,Starter,29,Organic Search,SMB (2-20),0,,,1,No
+SAAS-2323,2025-07,6, scale ,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2324,2025-07,4,Pro,79,Paid Search,SMB (2-20),1,2025-11,Too Expensive,0,No
+SAAS-2325,2025-07,3,Pro,79,Product-Led Referral,SMB (2-20),1,2025-10,Switched to Competitor,6,Yes
+SAAS-2325,2025-07,3,Pro,79,Product-Led Referral,SMB (2-20),1,2025-10,Switched to Competitor,6,Yes
+SAAS-2326,2025-07,2,Starter,29,Organic Search,Freelancer,1,2025-09,Switched to Competitor,3,No
+SAAS-2327,2025-07,6,Scale,199,Paid Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2328,2025-07,1,Pro,79,Paid Search,Freelancer,1,2025-08,Seasonal / Paused,10,Yes
+SAAS-2329,2025-07,6,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-2330,2025-07,3,Pro,79,Partner Integration,Freelancer,1,2025-10,Low Team Adoption,3,No
+SAAS-2331,2025-07,3,Starter,29,Partner Integration,Freelancer,1,2025-10,Too Expensive,2,No
+SAAS-2332,2025-07,6,Scale,199,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-2333,2025-07,6,Pro,79,Organic Search,Mid-Market (21-100),0,,,3,No
+SAAS-2333,2025-07,6,Pro,79,Organic Search,Mid-Market (21-100),0,,,3,No
+SAAS-2334,2025-07,6,Pro,79,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2335,2025-07,2,Starter,29,Organic Search,Freelancer,1,2025-09,Low Team Adoption,1,No
+SAAS-2336,2025-07,6,Starter,29,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-2337,2025-07,2,Starter,29,Partner Integration,Freelancer,1,2025-09,Low Team Adoption,1,No
+SAAS-2338,2025-07,6,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2339,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-2340,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-2341,2025-08,1,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Low Team Adoption,1,No
+SAAS-2342,2025-08,2,Pro,79,Paid Search,Freelancer,1,2025-10,Low Team Adoption,2,No
+SAAS-2343,2025-08,5,Scale,199,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2344,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2345,2025-08,5,Starter,29,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-2345,2025-08,5,Starter,29,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-2346,2025-08,5,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-2347,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2348,2025-08,5,Scale,199,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-2349,2025-08,5,Scale,199,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-2350,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2351,2025-08,5,Pro,79,Organic Search,SMB (2-20),0,,,2,No
+SAAS-2352,2025-08,5,Starter,29,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2353,2025-08,5,Scale,199,Paid Search,Mid-Market (21-100),0,,,2,No
+SAAS-2354,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-2355,2025-08,5,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2356,2025-08,2,Starter,29,Product-Led Referral,Freelancer,1,2025-10,,1,No
+SAAS-2357,2025-08,5,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-2358,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-2359,2025-08,4,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,3,Yes
+SAAS-2360,2025-08,3,Starter,29,Partner Integration,Freelancer,1,2025-11,,10,Yes
+SAAS-2361,2025-08,5,Pro,79,Product-Led Referral,Freelancer,0,,,9,Yes
+SAAS-2362,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2363,2025-08,5,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2364,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,9,Yes
+SAAS-2365,2025-08,5,Scale,199,Paid Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2366,2025-08,5,Starter,29,Organic Search,SMB (2-20),0,,,2,No
+SAAS-2367,2025-08,5, pro ,79,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-2368,2025-08,5,Starter,29,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-2369,2025-08,5,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2370,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-2371,2025-08,2,Pro,79,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,2,No
+SAAS-2372,2025-08,5,Starter,29,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-2373,2025-08,5,Starter,29,Paid Search,Freelancer,0,,,7,Yes
+SAAS-2374,2025-08,4,Pro,79,Partner Integration,SMB (2-20),1,2025-12,,4,Yes
+SAAS-2375,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-2376,2025-08,2,Starter,29,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,2,No
+SAAS-2377,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-2378,2025-08,5,Starter,29,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-2379,2025-08,5,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-2380,2025-08,4,Starter,29,Organic Search,Freelancer,1,2025-12,Too Expensive,10,Yes
+SAAS-2381,2025-08,1,Scale,199,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,9,Yes
+SAAS-2382,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2383,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2384,2025-08,5,Scale,199,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-2385,2025-08,5,Pro,79,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-2386,2025-08,5,Pro,79,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2387,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,9,Yes
+SAAS-2388,2025-08,1,Pro,79,Organic Search,Mid-Market (21-100),1,2025-09,Too Expensive,4,Yes
+SAAS-2389,2025-08,5, pro ,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-2390,2025-08,5,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-2391,2025-08,5, scale ,199,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-2392,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,11,Yes
+SAAS-2393,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-2394,2025-08,5,Starter,29,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2395,2025-08,4,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,10,Yes
+SAAS-2396,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2397,2025-08,1,Pro,79,Organic Search,SMB (2-20),1,2025-09,Missing Integration,6,Yes
+SAAS-2398,2025-08,5,Starter,29,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2399,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2400,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-2401,2025-08,1,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Low Team Adoption,0,No
+SAAS-2402,2025-08,3,Starter,29,Product-Led Referral,Freelancer,1,2025-11,Too Expensive,9,Yes
+SAAS-2403,2025-08,5,Scale,199,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-2404,2025-08,2,Pro,79,Paid Search,Mid-Market (21-100),1,2025-10,Missing Integration,1,No
+SAAS-2404,2025-08,2,Pro,79,Paid Search,Mid-Market (21-100),1,2025-10,Missing Integration,1,No
+SAAS-2405,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2406,2025-08,4,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,3,No
+SAAS-2407,2025-08,3,Starter,29,Partner Integration,Freelancer,1,2025-11,Low Team Adoption,2,No
+SAAS-2408,2025-08,4,Scale,199,Partner Integration,SMB (2-20),1,2025-12,Low Team Adoption,11,Yes
+SAAS-2409,2025-08,5,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2410,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2411,2025-08,5,Starter,29,Organic Search,SMB (2-20),0,,,0,No
+SAAS-2412,2025-08,5,Scale,199,Paid Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-2413,2025-08,5,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2414,2025-08,1,Pro,79,Organic Search,SMB (2-20),1,2025-09,Switched to Competitor,2,No
+SAAS-2415,2025-08,5, starter ,29,Organic Search,Freelancer,0,,,,Yes
+SAAS-2415,2025-08,5, starter ,29,Organic Search,Freelancer,0,,,,Yes
+SAAS-2416,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-2417,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2418,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-2419,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-2420,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-2421,2025-08,4,Scale,199,Organic Search,SMB (2-20),1,2025-12,Low Team Adoption,2,No
+SAAS-2422,2025-08,5,Pro,79,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2423,2025-08,5,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-2424,2025-08,1,Scale,199,Paid Search,SMB (2-20),1,2025-09,Too Expensive,10,Yes
+SAAS-2425,2025-08,5,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,No
+SAAS-2426,2025-08,3,Starter,29,Product-Led Referral,Freelancer,1,2025-11,Missing Integration,2,No
+SAAS-2427,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-2428,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-2429,2025-08,4,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-12,Switched to Competitor,4,Yes
+SAAS-2430,2025-08,1,Starter,29,Product-Led Referral,Freelancer,1,2025-09,,3,No
+SAAS-2431,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,0,No
+SAAS-2432,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-2433,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-2434,2025-08,5,Scale,199,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2435,2025-08,1,Starter,29,Organic Search,Freelancer,1,2025-09,Too Expensive,6,Yes
+SAAS-2436,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2437,2025-08,5,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-2438,2025-08,5,Starter,29,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2439,2025-08,5, scale ,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-2440,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-2441,2025-08,5,Pro,79,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-2442,2025-08,5,Starter,29,Organic Search,SMB (2-20),0,,,2,No
+SAAS-2443,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,9,Yes
+SAAS-2444,2025-08,5,Pro,79,Organic Search,Mid-Market (21-100),0,,,1,No
+SAAS-2445,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-2446,2025-08,4,Starter,29,Partner Integration,Freelancer,1,2025-12,Too Expensive,0,No
+SAAS-2447,2025-08,5,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-2448,2025-08,5,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2449,2025-08,2, pro ,79,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,2,No
+SAAS-2450,2025-08,1,Starter,29,Partner Integration,Freelancer,1,2025-09,,0,No
+SAAS-2451,2025-08,3, pro ,79,Paid Search,SMB (2-20),1,2025-11,,11,Yes
+SAAS-2452,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-2453,2025-08,1,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Too Expensive,1,No
+SAAS-2454,2025-08,3, starter ,29,Organic Search,Freelancer,1,2025-11,Missing Integration,7,Yes
+SAAS-2455,2025-08,1,Starter,29,Partner Integration,Freelancer,1,2025-09,Low Team Adoption,3,No
+SAAS-2456,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-2457,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-2458,2025-08,5,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,,Yes
+SAAS-2459,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-2460,2025-08,2,Pro,79,Partner Integration,Freelancer,1,2025-10,Too Expensive,0,No
+SAAS-2461,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2462,2025-08,1,Starter,29,Paid Search,SMB (2-20),1,2025-09,Switched to Competitor,9,Yes
+SAAS-2463,2025-08,1,Pro,79,Paid Search,Freelancer,1,2025-09,Switched to Competitor,7,Yes
+SAAS-2464,2025-08,1,Starter,29,Organic Search,Freelancer,1,2025-09,Too Expensive,8,Yes
+SAAS-2465,2025-08,2, pro ,79,Organic Search,SMB (2-20),1,2025-10,Low Team Adoption,8,Yes
+SAAS-2466,2025-08,5,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-2467,2025-08,2,Starter,29,Product-Led Referral,Freelancer,1,2025-10,Low Team Adoption,1,No
+SAAS-2468,2025-08,2,Starter,29,Product-Led Referral,Freelancer,1,2025-10,Low Team Adoption,0,No
+SAAS-2469,2025-08,5,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-2470,2025-08,1, starter ,29,Organic Search,Freelancer,1,2025-09,Too Expensive,5,Yes
+SAAS-2471,2025-08,1,Pro,79,Paid Search,SMB (2-20),1,2025-09,Too Expensive,10,Yes
+SAAS-2472,2025-08,2,Starter,29,Organic Search,Freelancer,1,2025-10,Low Team Adoption,0,No
+SAAS-2473,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-2474,2025-08,5,Scale,199,Paid Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2475,2025-08,3,Pro,79,Paid Search,Freelancer,1,2025-11,Seasonal / Paused,11,Yes
+SAAS-2476,2025-08,4,Starter,29,Organic Search,SMB (2-20),1,2025-12,Switched to Competitor,10,Yes
+SAAS-2477,2025-08,5,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2478,2025-08,5,Pro,79,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-2479,2025-08,5, starter ,29,Paid Search,SMB (2-20),0,,,3,No
+SAAS-2480,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,4,Yes
+SAAS-2481,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,4,Yes
+SAAS-2482,2025-08,5,Starter,29,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-2483,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-2484,2025-08,2,Starter,29,Product-Led Referral,Freelancer,1,2025-10,Low Team Adoption,0,No
+SAAS-2485,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2486,2025-08,4, starter ,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,3,No
+SAAS-2487,2025-08,5,Pro,79,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-2488,2025-08,5,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,0,No
+SAAS-2489,2025-08,5,Pro,79,Organic Search,Freelancer,0,,,2,No
+SAAS-2490,2025-08,5,Pro,79,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-2491,2025-08,2,Starter,29,Organic Search,Freelancer,1,2025-10,Too Expensive,5,Yes
+SAAS-2492,2025-08,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,0,No
+SAAS-2493,2025-08,5,Scale,199,Organic Search,Mid-Market (21-100),0,,,2,No
+SAAS-2494,2025-08,1,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Too Expensive,10,Yes
+SAAS-2495,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2496,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,4,Yes
+SAAS-2497,2025-08,5,Starter,29,Paid Search,Freelancer,0,,,3,No
+SAAS-2498,2025-08,3,Pro,79,Partner Integration,Freelancer,1,2025-11,Low Team Adoption,0,No
+SAAS-2499,2025-08,2,Pro,79,Organic Search,SMB (2-20),1,2025-10,Low Team Adoption,8,Yes
+SAAS-2500,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-2501,2025-08,5,Scale,199,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-2502,2025-08,1,Starter,29,Product-Led Referral,Freelancer,1,2025-09,Too Expensive,4,Yes
+SAAS-2503,2025-08,5,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2504,2025-08,5,Scale,199,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-2505,2025-08,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-09,Low Team Adoption,0,No
+SAAS-2506,2025-08,4,Starter,29,Partner Integration,SMB (2-20),1,2025-12,Too Expensive,3,No
+SAAS-2507,2025-08,5,Starter,29,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-2508,2025-08,4,Scale,199,Paid Search,Mid-Market (21-100),1,2025-12,Low Team Adoption,3,No
+SAAS-2509,2025-08,5,Pro,79,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2510,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2511,2025-08,5,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2512,2025-08,5,Pro,79,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2513,2025-08,5,Scale,199,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-2514,2025-08,5,Starter,29,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-2515,2025-08,4,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Too Expensive,,Yes
+SAAS-2516,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-2517,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-2518,2025-08,5,Starter,29,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2519,2025-08,2,Starter,29,Paid Search,Freelancer,1,2025-10,Missing Integration,2,No
+SAAS-2520,2025-08,2,Starter,29,Partner Integration,Freelancer,1,2025-10,,,No
+SAAS-2521,2025-08,2,Starter,29,Product-Led Referral,Freelancer,1,2025-10,Low Team Adoption,10,Yes
+SAAS-2522,2025-08,1,Pro,79,Organic Search,Mid-Market (21-100),1,2025-09,Low Team Adoption,,No
+SAAS-2523,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-2524,2025-08,4,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,3,No
+SAAS-2525,2025-08,5,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-2526,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,6,Yes
+SAAS-2527,2025-08,5,Pro,79,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2528,2025-08,5,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-2529,2025-08,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-11,Too Expensive,8,Yes
+SAAS-2530,2025-08,5,Pro,79,Paid Search,Freelancer,0,,,3,Yes
+SAAS-2531,2025-08,5,Pro,79,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-2532,2025-08,1,Starter,29,Paid Search,SMB (2-20),1,2025-09,Too Expensive,8,Yes
+SAAS-2533,2025-08,5,Scale,199,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2534,2025-08,5,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2535,2025-08,5,Pro,79,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-2536,2025-08,5,Pro,79,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2537,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-2538,2025-08,5,Starter,29,Product-Led Referral,Freelancer,0,,,9,Yes
+SAAS-2539,2025-08,3,Pro,79,Partner Integration,Freelancer,1,2025-11,Too Expensive,3,Yes
+SAAS-2540,2025-08,5,Pro,79,Organic Search,Freelancer,0,,,8,Yes
+SAAS-2541,2025-08,5, starter ,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2542,2025-08,2,Starter,29,Organic Search,Freelancer,1,2025-10,,4,Yes
+SAAS-2543,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-2544,2025-08,5,Starter,29,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-2545,2025-08,5,Scale,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-2546,2025-08,5,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-2547,2025-08,2,Starter,29,Organic Search,Freelancer,1,2025-10,Too Expensive,1,No
+SAAS-2548,2025-09,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-11,,1,No
+SAAS-2549,2025-09,2,Pro,79,Organic Search,SMB (2-20),1,2025-11,Low Team Adoption,3,No
+SAAS-2550,2025-09,4,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-2551,2025-09,4,Scale,199,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-2552,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-2553,2025-09,2,Starter,29,Paid Search,SMB (2-20),1,2025-11,Low Team Adoption,2,No
+SAAS-2554,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-2555,2025-09,4,Scale,199,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-2556,2025-09,4,Pro,79,Paid Search,Freelancer,0,,,0,No
+SAAS-2557,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-2558,2025-09,4,Starter,29,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2559,2025-09,4,Pro,79,Organic Search,SMB (2-20),0,,,2,No
+SAAS-2560,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-2561,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2562,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-2563,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2563,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2564,2025-09,4,Scale,199,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-2565,2025-09,2,Pro,79,Organic Search,SMB (2-20),1,2025-11,Low Team Adoption,2,No
+SAAS-2566,2025-09,3,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-12,Too Expensive,4,Yes
+SAAS-2567,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,,Yes
+SAAS-2568,2025-09,4,Starter,29,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-2569,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-2570,2025-09,1,Pro,79,Organic Search,SMB (2-20),1,2025-10,Low Team Adoption,3,No
+SAAS-2571,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-2572,2025-09,3,Starter,29,Partner Integration,Freelancer,1,2025-12,Too Expensive,9,Yes
+SAAS-2573,2025-09,4,Pro,79,Organic Search,SMB (2-20),0,,,2,No
+SAAS-2574,2025-09,1,Pro,79,Organic Search,Mid-Market (21-100),1,2025-10,Low Team Adoption,5,Yes
+SAAS-2575,2025-09,4,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-2576,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-2577,2025-09,4,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-2578,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-2579,2025-09,4,Scale,199,Partner Integration,Mid-Market (21-100),0,,,4,Yes
+SAAS-2580,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2581,2025-09,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-10,,7,Yes
+SAAS-2582,2025-09,4,Starter,29,Paid Search,SMB (2-20),0,,,1,No
+SAAS-2583,2025-09,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,1,No
+SAAS-2584,2025-09,4,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-2585,2025-09,1,Pro,79,Paid Search,SMB (2-20),1,2025-10,Too Expensive,5,Yes
+SAAS-2586,2025-09,4,Pro,79,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-2587,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-2588,2025-09,4,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-2589,2025-09,2,Pro,79,Product-Led Referral,Freelancer,1,2025-11,Seasonal / Paused,6,Yes
+SAAS-2590,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2591,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-2592,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2593,2025-09,1,Starter,29,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,11,Yes
+SAAS-2594,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-2595,2025-09,4,Starter,29,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-2596,2025-09,2, pro ,79,Paid Search,SMB (2-20),1,2025-11,Too Expensive,7,Yes
+SAAS-2597,2025-09,4,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-2598,2025-09,4,Pro,79,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2599,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-2600,2025-09,1, pro ,79,Partner Integration,Freelancer,1,2025-10,Too Expensive,6,Yes
+SAAS-2601,2025-09,1,Scale,199,Paid Search,Mid-Market (21-100),1,2025-10,Missing Integration,4,Yes
+SAAS-2602,2025-09,4,Starter,29,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-2603,2025-09,4,Scale,199,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2604,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2605,2025-09,2,Pro,79,Paid Search,SMB (2-20),1,2025-11,Low Team Adoption,6,Yes
+SAAS-2606,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2607,2025-09,2, starter ,29,Product-Led Referral,SMB (2-20),1,2025-11,Low Team Adoption,2,No
+SAAS-2608,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2609,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-2610,2025-09,1,Starter,29,Organic Search,SMB (2-20),1,2025-10,Too Expensive,1,No
+SAAS-2611,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-2612,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-2613,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2614,2025-09,4,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,No
+SAAS-2615,2025-09,4,Scale,199,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-2616,2025-09,4, scale ,199,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2617,2025-09,4,Pro,79,Organic Search,Freelancer,0,,,10,Yes
+SAAS-2618,2025-09,4,Pro,79,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-2619,2025-09,4,Scale,199,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-2620,2025-09,4,Pro,79,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-2621,2025-09,4,Pro,79,Paid Search,Freelancer,0,,,11,Yes
+SAAS-2622,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-2623,2025-09,4,Pro,79,Product-Led Referral,Freelancer,0,,,4,Yes
+SAAS-2624,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2625,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-2626,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2627,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2628,2025-09,2,Starter,29,Paid Search,Freelancer,1,2025-11,Low Team Adoption,1,No
+SAAS-2629,2025-09,4,Pro,79,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-2630,2025-09,4,Starter,29,Paid Search,Freelancer,0,,,5,Yes
+SAAS-2631,2025-09,4,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2632,2025-09,1,Pro,79,Partner Integration,SMB (2-20),1,2025-10,Seasonal / Paused,5,Yes
+SAAS-2633,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2634,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2635,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-2636,2025-09,1,Starter,29,Paid Search,Freelancer,1,2025-10,Too Expensive,7,Yes
+SAAS-2637,2025-09,4,Pro,79,Organic Search,Freelancer,0,,,7,Yes
+SAAS-2638,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2639,2025-09,4,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-2640,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2641,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-2642,2025-09,4,Starter,29,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-2643,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-2644,2025-09,4,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-2645,2025-09,2,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-11,Low Team Adoption,1,No
+SAAS-2646,2025-09,4,Scale,199,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-2647,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2648,2025-09,1,Pro,79,Partner Integration,SMB (2-20),1,2025-10,,6,Yes
+SAAS-2649,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-2650,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-2651,2025-09,1,Starter,29,Organic Search,Freelancer,1,2025-10,Too Expensive,3,No
+SAAS-2652,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-2653,2025-09,4,Starter,29,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2654,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-2655,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2656,2025-09,4,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-2657,2025-09,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-10,Low Team Adoption,1,No
+SAAS-2658,2025-09,4,Scale,199,Partner Integration,Mid-Market (21-100),0,,,10,Yes
+SAAS-2659,2025-09,4,Scale,199,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-2660,2025-09,4,Pro,79,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2661,2025-09,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Low Team Adoption,2,No
+SAAS-2662,2025-09,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Too Expensive,9,Yes
+SAAS-2663,2025-09,4,Starter,29,Paid Search,Freelancer,0,,,1,No
+SAAS-2664,2025-09,4,Pro,79,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-2665,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-2666,2025-09,3,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Too Expensive,1,No
+SAAS-2667,2025-09,4,Pro,79,Partner Integration,Mid-Market (21-100),0,,,2,No
+SAAS-2668,2025-09,3,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,6,Yes
+SAAS-2669,2025-09,3,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Switched to Competitor,2,No
+SAAS-2670,2025-09,4,Scale,199,Partner Integration,Mid-Market (21-100),0,,,0,No
+SAAS-2671,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2672,2025-09,4,Scale,199,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-2673,2025-09,2,Pro,79,Organic Search,SMB (2-20),1,2025-11,Low Team Adoption,2,No
+SAAS-2674,2025-09,4,Starter,29,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-2675,2025-09,4, scale ,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-2676,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-2677,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2678,2025-09,4,Scale,199,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-2679,2025-09,4,Starter,29,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2680,2025-09,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Seasonal / Paused,7,Yes
+SAAS-2681,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-2682,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2683,2025-09,4,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2684,2025-09,4,Scale,199,Paid Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-2685,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2686,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2687,2025-09,4,Scale,199,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-2688,2025-09,1,Starter,29,Paid Search,Freelancer,1,2025-10,Missing Integration,2,No
+SAAS-2689,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-2690,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-2691,2025-09,4,Starter,29,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-2692,2025-09,4,Pro,79,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-2693,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-2694,2025-09,4,Starter,29,Paid Search,SMB (2-20),0,,,2,No
+SAAS-2695,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-2696,2025-09,3,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,,No
+SAAS-2697,2025-09,3,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,1,No
+SAAS-2698,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2699,2025-09,3,Scale,199,Product-Led Referral,SMB (2-20),1,2025-12,,9,Yes
+SAAS-2700,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-2701,2025-09,4,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,7,Yes
+SAAS-2702,2025-09,4,Scale,199,Partner Integration,Mid-Market (21-100),0,,,10,Yes
+SAAS-2703,2025-09,2,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Seasonal / Paused,6,Yes
+SAAS-2704,2025-09,4,Scale,199,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2705,2025-09,4,Starter,29,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2706,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-2707,2025-09,1,Starter,29,Paid Search,SMB (2-20),1,2025-10,Low Team Adoption,6,Yes
+SAAS-2708,2025-09,4,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,4,Yes
+SAAS-2709,2025-09,4,Scale,199,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-2710,2025-09,1,Pro,79,Organic Search,SMB (2-20),1,2025-10,Switched to Competitor,2,No
+SAAS-2711,2025-09,1,Starter,29,Paid Search,Freelancer,1,2025-10,Low Team Adoption,1,No
+SAAS-2712,2025-09,1,Starter,29,Paid Search,Freelancer,1,2025-10,Low Team Adoption,1,No
+SAAS-2713,2025-09,3,Pro,79,Product-Led Referral,Freelancer,1,2025-12,,6,Yes
+SAAS-2714,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-2715,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-2716,2025-09,1,Starter,29,Partner Integration,Freelancer,1,2025-10,Missing Integration,0,No
+SAAS-2717,2025-09,4,Pro,79,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-2718,2025-09,4,Starter,29,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2719,2025-09,4,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-2720,2025-09,4,Pro,79,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-2721,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-2722,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-2723,2025-09,4,Scale,199,Partner Integration,Mid-Market (21-100),0,,,2,No
+SAAS-2724,2025-09,4,Starter,29,Paid Search,Freelancer,0,,,7,Yes
+SAAS-2725,2025-09,4,Pro,79,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-2726,2025-09,4,Pro,79,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2727,2025-09,4,Starter,29,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-2728,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2729,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-2730,2025-09,4, starter ,29,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-2731,2025-09,1,Starter,29,Paid Search,Freelancer,1,2025-10,,0,No
+SAAS-2732,2025-09,4,Starter,29,Organic Search,SMB (2-20),0,,,,No
+SAAS-2733,2025-09,4,Starter,29,Paid Search,Freelancer,0,,,1,No
+SAAS-2734,2025-09,3,Starter,29,Paid Search,SMB (2-20),1,2025-12,Low Team Adoption,2,No
+SAAS-2735,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,8,Yes
+SAAS-2736,2025-09,4,Scale,199,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-2737,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-2738,2025-09,1,Pro,79,Paid Search,Freelancer,1,2025-10,Low Team Adoption,0,No
+SAAS-2739,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2740,2025-09,2,Starter,29,Organic Search,Freelancer,1,2025-11,Too Expensive,6,Yes
+SAAS-2741,2025-09,4,Pro,79,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-2742,2025-09,4,Pro,79,Organic Search,Freelancer,0,,,9,Yes
+SAAS-2743,2025-09,3,Starter,29,Partner Integration,Freelancer,1,2025-12,Too Expensive,2,No
+SAAS-2744,2025-09,4,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-2745,2025-09,2,Pro,79,Organic Search,SMB (2-20),1,2025-11,,2,No
+SAAS-2746,2025-09,4,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2747,2025-09,4,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2748,2025-09,4,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-2749,2025-09,2,Pro,79,Organic Search,SMB (2-20),1,2025-11,Seasonal / Paused,1,No
+SAAS-2750,2025-09,4,Scale,199,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-2751,2025-09,1,Starter,29,Partner Integration,SMB (2-20),1,2025-10,Too Expensive,,Yes
+SAAS-2752,2025-09,4,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-2753,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-2754,2025-09,4,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,0,No
+SAAS-2755,2025-09,2,Starter,29,Paid Search,SMB (2-20),1,2025-11,Too Expensive,4,Yes
+SAAS-2756,2025-09,1,Starter,29,Organic Search,Freelancer,1,2025-10,Low Team Adoption,3,No
+SAAS-2757,2025-09,4, scale ,199,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2758,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2759,2025-09,4,Scale,199,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-2760,2025-09,4, pro ,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2761,2025-09,4,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,5,Yes
+SAAS-2762,2025-09,4,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2763,2025-09,2,Starter,29,Product-Led Referral,Freelancer,1,2025-11,Too Expensive,10,Yes
+SAAS-2764,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2765,2025-09,3,Pro,79,Organic Search,SMB (2-20),1,2025-12,Low Team Adoption,1,No
+SAAS-2766,2025-09,4,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-2767,2025-09,4,Starter,29,Organic Search,Freelancer,0,,,6,Yes
+SAAS-2768,2025-09,4,Starter,29,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2769,2025-09,4,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2770,2025-09,4,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2771,2025-09,1,Scale,199,Paid Search,Mid-Market (21-100),1,2025-10,Too Expensive,3,Yes
+SAAS-2772,2025-10,3, scale ,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2773,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-2774,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-2774,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-2775,2025-10,3,Scale,199,Partner Integration,Mid-Market (21-100),0,,,5,Yes
+SAAS-2776,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,3,No
+SAAS-2777,2025-10,3,Pro,79,Partner Integration,Mid-Market (21-100),0,,,10,Yes
+SAAS-2778,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2779,2025-10,2,Starter,29,Paid Search,Freelancer,1,2025-12,Low Team Adoption,11,Yes
+SAAS-2780,2025-10,3,Starter,29,Product-Led Referral,Freelancer,0,,,11,Yes
+SAAS-2781,2025-10,2,Starter,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,10,Yes
+SAAS-2782,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2783,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2784,2025-10,2,Starter,29,Partner Integration,SMB (2-20),1,2025-12,Switched to Competitor,11,Yes
+SAAS-2785,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-2786,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-2787,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2788,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,2,No
+SAAS-2789,2025-10,3,Starter,29,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-2790,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-2791,2025-10,1,Starter,29,Paid Search,Freelancer,1,2025-11,,1,No
+SAAS-2792,2025-10,3,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,2,No
+SAAS-2793,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-2794,2025-10,1,Starter,29,Partner Integration,Freelancer,1,2025-11,Seasonal / Paused,3,No
+SAAS-2795,2025-10,3,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,1,No
+SAAS-2796,2025-10,3,Pro,79,Product-Led Referral,Freelancer,0,,,4,Yes
+SAAS-2797,2025-10,1,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-11,Low Team Adoption,3,No
+SAAS-2798,2025-10,3,Pro,79,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-2799,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,,No
+SAAS-2800,2025-10,3,Scale,199,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-2801,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-2802,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-2803,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-2804,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,3,No
+SAAS-2805,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,2,No
+SAAS-2806,2025-10,3,Starter,29,Product-Led Referral,Freelancer,0,,,,Yes
+SAAS-2807,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2808,2025-10,2,Pro,79,Paid Search,SMB (2-20),1,2025-12,Switched to Competitor,5,Yes
+SAAS-2809,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-2810,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2811,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2812,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-2813,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2814,2025-10,3,Pro,79,Paid Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-2815,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-2816,2025-10,1,Starter,29,Paid Search,SMB (2-20),1,2025-11,Too Expensive,6,Yes
+SAAS-2817,2025-10,3,Scale,199,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-2818,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2819,2025-10,3,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-2820,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-2821,2025-10,3,Starter,29,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2822,2025-10,3,Scale,199,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-2823,2025-10,1,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-11,Low Team Adoption,8,Yes
+SAAS-2824,2025-10,3,Pro,79,Paid Search,Freelancer,0,,,0,No
+SAAS-2825,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,,Yes
+SAAS-2826,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-2827,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-2828,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2829,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2830,2025-10,3,Scale,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-2831,2025-10,2,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Too Expensive,3,No
+SAAS-2832,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2833,2025-10,3,Pro,79,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2834,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-2835,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2836,2025-10,2,Pro,79,Partner Integration,SMB (2-20),1,2025-12,Low Team Adoption,0,No
+SAAS-2837,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2838,2025-10,3,Scale,199,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-2839,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-2840,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-2841,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2842,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2843,2025-10,1,Starter,29,Partner Integration,Freelancer,1,2025-11,Low Team Adoption,10,Yes
+SAAS-2844,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,1,No
+SAAS-2845,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-2846,2025-10,3,Starter,29,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2847,2025-10,3,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-2848,2025-10,3,Starter,29,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2849,2025-10,3,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-2850,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-2851,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-2852,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-2853,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-2854,2025-10,3,Scale,199,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-2855,2025-10,3,Starter,29,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-2856,2025-10,2,Scale,199,Product-Led Referral,SMB (2-20),1,2025-12,Too Expensive,6,Yes
+SAAS-2857,2025-10,3,Scale,199,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2858,2025-10,3,Starter,29,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2859,2025-10,3,Starter,29,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-2860,2025-10,1, starter ,29,Paid Search,Freelancer,1,2025-11,Low Team Adoption,0,No
+SAAS-2861,2025-10,3,Pro,79,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-2862,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-2863,2025-10,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Low Team Adoption,2,No
+SAAS-2864,2025-10,3,Pro,79,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-2865,2025-10,3, pro ,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-2866,2025-10,2,Pro,79,Paid Search,SMB (2-20),1,2025-12,,1,No
+SAAS-2867,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,,Yes
+SAAS-2868,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-2869,2025-10,1,Scale,199,Product-Led Referral,SMB (2-20),1,2025-11,Too Expensive,2,No
+SAAS-2870,2025-10,3,Starter,29,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-2871,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-2872,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2873,2025-10,2,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,,No
+SAAS-2874,2025-10,3,Starter,29,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2875,2025-10,3,Starter,29,Organic Search,SMB (2-20),0,,,3,No
+SAAS-2876,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-2877,2025-10,2,Pro,79,Organic Search,SMB (2-20),1,2025-12,Seasonal / Paused,5,Yes
+SAAS-2878,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-2879,2025-10,2,Starter,29,Paid Search,SMB (2-20),1,2025-12,Too Expensive,8,Yes
+SAAS-2880,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-2881,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-2882,2025-10,3,Scale,199,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-2883,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2884,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-2885,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-2886,2025-10,3,Scale,199,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-2887,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2888,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-2889,2025-10,2, pro ,79,Organic Search,SMB (2-20),1,2025-12,Seasonal / Paused,2,No
+SAAS-2890,2025-10,1,Starter,29,Partner Integration,SMB (2-20),1,2025-11,Too Expensive,4,Yes
+SAAS-2891,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,7,Yes
+SAAS-2892,2025-10,3,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-2893,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-2894,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-2895,2025-10,2,Pro,79,Organic Search,SMB (2-20),1,2025-12,Too Expensive,7,Yes
+SAAS-2896,2025-10,2,Pro,79,Organic Search,Mid-Market (21-100),1,2025-12,Too Expensive,5,Yes
+SAAS-2897,2025-10,3,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2898,2025-10,1,Starter,29,Product-Led Referral,Freelancer,1,2025-11,Too Expensive,9,Yes
+SAAS-2899,2025-10,2,Pro,79,Partner Integration,SMB (2-20),1,2025-12,Switched to Competitor,9,Yes
+SAAS-2900,2025-10,1,Pro,79,Partner Integration,SMB (2-20),1,2025-11,Missing Integration,6,Yes
+SAAS-2901,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2902,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2903,2025-10,3,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,1,No
+SAAS-2904,2025-10,3,Pro,79,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2905,2025-10,3,Pro,79,Paid Search,Freelancer,0,,,4,Yes
+SAAS-2906,2025-10,3,Pro,79,Partner Integration,Mid-Market (21-100),0,,,,Yes
+SAAS-2907,2025-10,3, starter ,29,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-2908,2025-10,3,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-2909,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-2910,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-2911,2025-10,3,Pro,79,Organic Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-2912,2025-10,3,Pro,79,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-2913,2025-10,2,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-12,Switched to Competitor,4,Yes
+SAAS-2914,2025-10,2,Starter,29,Partner Integration,SMB (2-20),1,2025-12,Low Team Adoption,10,Yes
+SAAS-2915,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-2915,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-2916,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2916,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-2917,2025-10,2,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-12,,0,No
+SAAS-2918,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-2919,2025-10,3,Pro,79,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-2920,2025-10,2,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Too Expensive,6,Yes
+SAAS-2921,2025-10,1,Scale,199,Partner Integration,Mid-Market (21-100),1,2025-11,Seasonal / Paused,5,Yes
+SAAS-2922,2025-10,3,Starter,29,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-2923,2025-10,3,Pro,79,Partner Integration,Mid-Market (21-100),0,,,1,No
+SAAS-2924,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-2925,2025-10,3,Scale,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-2926,2025-10,1,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-11,Seasonal / Paused,4,Yes
+SAAS-2927,2025-10,3, scale ,199,Partner Integration,Mid-Market (21-100),0,,,10,Yes
+SAAS-2928,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-2929,2025-10,3,Pro,79,Partner Integration,Mid-Market (21-100),0,,,3,No
+SAAS-2930,2025-10,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-11,Missing Integration,11,Yes
+SAAS-2931,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-2932,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-2933,2025-10,3,Starter,29,Organic Search,SMB (2-20),0,,,1,No
+SAAS-2934,2025-10,3,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-2935,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-2936,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,2,No
+SAAS-2937,2025-10,3,Starter,29,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2938,2025-10,3,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,2,No
+SAAS-2939,2025-10,3,Pro,79,Partner Integration,Freelancer,0,,,2,No
+SAAS-2940,2025-10,3,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,4,Yes
+SAAS-2941,2025-10,3,Starter,29,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2942,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-2943,2025-10,3,Starter,29,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-2944,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-2945,2025-10,3,Starter,29,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-2946,2025-10,2,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Missing Integration,1,No
+SAAS-2947,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2948,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-2949,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-2950,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,0,No
+SAAS-2951,2025-10,3,Pro,79,Paid Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-2952,2025-10,1,Pro,79,Product-Led Referral,Freelancer,1,2025-11,Low Team Adoption,2,No
+SAAS-2953,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-2954,2025-10,2,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Too Expensive,10,Yes
+SAAS-2955,2025-10,1,Pro,79,Paid Search,SMB (2-20),1,2025-11,Missing Integration,0,No
+SAAS-2956,2025-10,3,Pro,79,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-2957,2025-10,3,Starter,29,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2958,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2959,2025-10,3,Pro,79,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-2960,2025-10,3,Scale,199,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-2961,2025-10,1,Pro,79,Partner Integration,SMB (2-20),1,2025-11,Seasonal / Paused,3,Yes
+SAAS-2962,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,0,No
+SAAS-2963,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-2964,2025-10,3,Starter,29,Product-Led Referral,Freelancer,0,,,9,Yes
+SAAS-2965,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-2966,2025-10,1,Starter,29,Paid Search,SMB (2-20),1,2025-11,Seasonal / Paused,1,No
+SAAS-2967,2025-10,1,Starter,29,Paid Search,Freelancer,1,2025-11,Seasonal / Paused,9,Yes
+SAAS-2968,2025-10,2,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,7,Yes
+SAAS-2969,2025-10,2,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,0,No
+SAAS-2970,2025-10,3, pro ,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-2971,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,7,Yes
+SAAS-2972,2025-10,1,Starter,29,Partner Integration,Freelancer,1,2025-11,Low Team Adoption,1,No
+SAAS-2973,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-2974,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-2975,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,1,No
+SAAS-2976,2025-10,3,Pro,79,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-2977,2025-10,3,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,9,Yes
+SAAS-2978,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-2979,2025-10,3,Pro,79,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-2980,2025-10,2,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,1,No
+SAAS-2981,2025-10,3,Scale,199,Paid Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-2982,2025-10,3,Starter,29,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-2983,2025-10,2,Pro,79,Paid Search,SMB (2-20),1,2025-12,Low Team Adoption,1,No
+SAAS-2984,2025-10,3,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-2985,2025-10,3,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-2986,2025-10,2, pro ,79,Partner Integration,SMB (2-20),1,2025-12,Too Expensive,7,Yes
+SAAS-2987,2025-10,2,Pro,79,Product-Led Referral,Mid-Market (21-100),1,2025-12,Low Team Adoption,6,Yes
+SAAS-2988,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-2989,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,4,Yes
+SAAS-2990,2025-10,3,Pro,79,Partner Integration,Freelancer,0,,,0,No
+SAAS-2991,2025-10,3,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-2992,2025-10,3,Starter,29,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-2993,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-2994,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-2995,2025-10,2,Pro,79,Paid Search,Mid-Market (21-100),1,2025-12,Missing Integration,4,Yes
+SAAS-2996,2025-10,3, scale ,199,Organic Search,SMB (2-20),0,,,3,No
+SAAS-2997,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-2998,2025-10,1,Starter,29,Partner Integration,Freelancer,1,2025-11,Low Team Adoption,3,No
+SAAS-2999,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-3000,2025-10,3,Starter,29,Organic Search,Freelancer,0,,,3,Yes
+SAAS-3001,2025-10,2,Starter,29,Organic Search,Freelancer,1,2025-12,Switched to Competitor,0,No
+SAAS-3002,2025-10,3,Scale,199,Organic Search,Mid-Market (21-100),0,,,3,No
+SAAS-3003,2025-10,1,Starter,29,Paid Search,Freelancer,1,2025-11,Too Expensive,3,No
+SAAS-3004,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-3005,2025-10,3,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-3006,2025-11,1,Starter,29,Paid Search,Freelancer,1,2025-12,Seasonal / Paused,6,Yes
+SAAS-3007,2025-11,1,Starter,29,Paid Search,Freelancer,1,2025-12,Switched to Competitor,10,Yes
+SAAS-3008,2025-11,2,Pro,79,Product-Led Referral,Freelancer,0,,,10,Yes
+SAAS-3009,2025-11,1,Starter,29,Organic Search,SMB (2-20),1,2025-12,,3,Yes
+SAAS-3010,2025-11,2,Pro,79,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-3011,2025-11,2, scale ,199,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-3012,2025-11,2,Starter,29,Organic Search,SMB (2-20),0,,,1,No
+SAAS-3013,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-3014,2025-11,2,Pro,79,Paid Search,Freelancer,0,,,5,Yes
+SAAS-3015,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-3016,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-3017,2025-11,2,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-3018,2025-11,2,Pro,79,Paid Search,Freelancer,0,,,4,Yes
+SAAS-3019,2025-11,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Too Expensive,6,Yes
+SAAS-3020,2025-11,1,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,1,No
+SAAS-3021,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-3022,2025-11,2,Pro,79,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-3023,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-3024,2025-11,2, scale ,199,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-3025,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,11,Yes
+SAAS-3026,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-3027,2025-11,2,Pro,79,Partner Integration,Freelancer,0,,,0,No
+SAAS-3028,2025-11,1,Starter,29,Product-Led Referral,Freelancer,1,2025-12,,1,No
+SAAS-3029,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-3030,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-3031,2025-11,2,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-3032,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-3033,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-3034,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-3035,2025-11,2,Pro,79,Organic Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-3036,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-3037,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,9,Yes
+SAAS-3038,2025-11,2,Pro,79,Partner Integration,Mid-Market (21-100),0,,,5,Yes
+SAAS-3039,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-3040,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-3041,2025-11,1,Pro,79,Paid Search,SMB (2-20),1,2025-12,Missing Integration,1,No
+SAAS-3042,2025-11,2,Pro,79,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-3043,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-3044,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-3045,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3046,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-3047,2025-11,2,Starter,29,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-3048,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-3049,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-3050,2025-11,2,Pro,79,Partner Integration,Freelancer,0,,,5,Yes
+SAAS-3051,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-3052,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-3053,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-3054,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-3055,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,11,Yes
+SAAS-3056,2025-11,2,Scale,199,Paid Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-3057,2025-11,1, starter ,29,Paid Search,Freelancer,1,2025-12,Too Expensive,5,Yes
+SAAS-3058,2025-11,2,Scale,199,Organic Search,SMB (2-20),0,,,,Yes
+SAAS-3059,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-3060,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-3061,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-3062,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-3063,2025-11,2,Starter,29,Organic Search,SMB (2-20),0,,,0,No
+SAAS-3064,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-3065,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-3066,2025-11,2,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-3067,2025-11,2,Starter,29,Paid Search,SMB (2-20),0,,,2,No
+SAAS-3068,2025-11,1,Pro,79,Partner Integration,Mid-Market (21-100),1,2025-12,Switched to Competitor,1,No
+SAAS-3069,2025-11,1,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,1,No
+SAAS-3070,2025-11,2,Pro,79,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-3071,2025-11,2, scale ,199,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-3072,2025-11,2,Starter,29,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-3073,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,0,No
+SAAS-3074,2025-11,2, pro ,79,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-3075,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,,No
+SAAS-3076,2025-11,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Seasonal / Paused,5,Yes
+SAAS-3077,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-3078,2025-11,1,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,6,Yes
+SAAS-3078,2025-11,1,Starter,29,Product-Led Referral,Freelancer,1,2025-12,Low Team Adoption,6,Yes
+SAAS-3079,2025-11,2,Scale,199,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-3080,2025-11,2,Pro,79,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-3081,2025-11,2,Starter,29,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-3082,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,7,Yes
+SAAS-3083,2025-11,2,Pro,79,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-3084,2025-11,1,Starter,29,Paid Search,Freelancer,1,2025-12,Too Expensive,3,No
+SAAS-3085,2025-11,2,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3086,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,1,No
+SAAS-3087,2025-11,1,Starter,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,1,No
+SAAS-3088,2025-11,2,Pro,79,Organic Search,Freelancer,0,,,4,Yes
+SAAS-3089,2025-11,2,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-3090,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,10,Yes
+SAAS-3091,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,2,No
+SAAS-3092,2025-11,2,Pro,79,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-3092,2025-11,2,Pro,79,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-3093,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3094,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-3095,2025-11,2,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-3096,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-3097,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-3098,2025-11,2,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-3099,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-3100,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-3101,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-3102,2025-11,2,Pro,79,Paid Search,Freelancer,0,,,6,Yes
+SAAS-3103,2025-11,2,Pro,79,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-3104,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-3105,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-3106,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-3107,2025-11,2, pro ,79,Organic Search,SMB (2-20),0,,,1,No
+SAAS-3108,2025-11,2, pro ,79,Product-Led Referral,Mid-Market (21-100),0,,,7,Yes
+SAAS-3109,2025-11,2,Pro,79,Paid Search,Freelancer,0,,,7,Yes
+SAAS-3110,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-3111,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-3112,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-3113,2025-11,1,Pro,79,Product-Led Referral,SMB (2-20),1,2025-12,Low Team Adoption,5,Yes
+SAAS-3114,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-3115,2025-11,2,Pro,79,Partner Integration,Mid-Market (21-100),0,,,4,Yes
+SAAS-3116,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,2,No
+SAAS-3117,2025-11,2,Pro,79,Paid Search,Freelancer,0,,,9,Yes
+SAAS-3118,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-3119,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-3120,2025-11,2,Pro,79,Paid Search,SMB (2-20),0,,,,Yes
+SAAS-3121,2025-11,1,Scale,199,Paid Search,Mid-Market (21-100),1,2025-12,Seasonal / Paused,10,Yes
+SAAS-3122,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-3123,2025-11,2,Pro,79,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-3124,2025-11,2, scale ,199,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-3125,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,7,Yes
+SAAS-3126,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-3127,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,1,No
+SAAS-3128,2025-11,2,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-3129,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-3130,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-3131,2025-11,2,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,7,Yes
+SAAS-3132,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3132,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3133,2025-11,2,Pro,79,Paid Search,Freelancer,0,,,5,Yes
+SAAS-3134,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-3135,2025-11,2,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-3136,2025-11,2,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,7,Yes
+SAAS-3137,2025-11,2,Pro,79,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-3138,2025-11,2, starter ,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-3139,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-3140,2025-11,2,Pro,79,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-3141,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-3142,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-3143,2025-11,2,Starter,29,Paid Search,SMB (2-20),0,,,2,No
+SAAS-3144,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,3,No
+SAAS-3145,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-3146,2025-11,1,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,3,No
+SAAS-3147,2025-11,2,Pro,79,Paid Search,Mid-Market (21-100),0,,,2,No
+SAAS-3148,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,4,Yes
+SAAS-3149,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-3150,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,1,No
+SAAS-3151,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,7,Yes
+SAAS-3152,2025-11,2, pro ,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-3152,2025-11,2, pro ,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-3153,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,4,Yes
+SAAS-3154,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-3155,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-3156,2025-11,2,Starter,29,Paid Search,SMB (2-20),0,,,3,No
+SAAS-3157,2025-11,2,Scale,199,Partner Integration,Mid-Market (21-100),0,,,3,Yes
+SAAS-3158,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-3159,2025-11,1,Starter,29,Partner Integration,Freelancer,1,2025-12,Too Expensive,2,No
+SAAS-3160,2025-11,2,Starter,29,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-3161,2025-11,1,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,2,No
+SAAS-3161,2025-11,1,Starter,29,Organic Search,Freelancer,1,2025-12,Low Team Adoption,2,No
+SAAS-3162,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-3163,2025-11,2,Scale,199,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-3164,2025-11,2,Starter,29,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-3165,2025-11,1,Starter,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,3,No
+SAAS-3166,2025-11,1,Pro,79,Organic Search,Freelancer,1,2025-12,Switched to Competitor,2,No
+SAAS-3167,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-3168,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-3169,2025-11,2,Pro,79,Partner Integration,Freelancer,0,,,6,Yes
+SAAS-3170,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-3171,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-3172,2025-11,2,Pro,79,Paid Search,SMB (2-20),0,,,3,No
+SAAS-3173,2025-11,2,Pro,79,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3174,2025-11,2,Scale,199,Paid Search,Mid-Market (21-100),0,,,2,No
+SAAS-3175,2025-11,2,Pro,79,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-3176,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-3177,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3178,2025-11,2,Starter,29,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-3179,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-3180,2025-11,2,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,3,No
+SAAS-3181,2025-11,2,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-3182,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-3183,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-3184,2025-11,2,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-3185,2025-11,2,Starter,29,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3186,2025-11,2, pro ,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-3187,2025-11,2,Pro,79,Product-Led Referral,Freelancer,0,,,5,Yes
+SAAS-3188,2025-11,2,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-3189,2025-11,2, pro ,79,Organic Search,Freelancer,0,,,0,No
+SAAS-3190,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-3191,2025-11,1,Pro,79,Organic Search,SMB (2-20),1,2025-12,Low Team Adoption,4,Yes
+SAAS-3192,2025-11,2,Pro,79,Paid Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-3193,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-3194,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-3195,2025-11,2,Scale,199,Partner Integration,Mid-Market (21-100),0,,,9,Yes
+SAAS-3196,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-3197,2025-11,2,Scale,199,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-3198,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-3199,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3200,2025-11,2,Scale,199,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-3201,2025-11,2,Starter,29,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-3202,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,7,Yes
+SAAS-3203,2025-11,2,Pro,79,Organic Search,SMB (2-20),0,,,,Yes
+SAAS-3204,2025-11,2,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-3205,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-3206,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3207,2025-11,2, scale ,199,Partner Integration,SMB (2-20),0,,,3,Yes
+SAAS-3208,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-3209,2025-11,2,Scale,199,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-3210,2025-11,2,Pro,79,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3211,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-3212,2025-11,2,Pro,79,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-3213,2025-11,1,Starter,29,Partner Integration,Freelancer,1,2025-12,Low Team Adoption,2,No
+SAAS-3214,2025-11,2,Pro,79,Partner Integration,Mid-Market (21-100),0,,,2,No
+SAAS-3215,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-3216,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,10,Yes
+SAAS-3217,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-3218,2025-11,2,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-3219,2025-11,2,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,4,Yes
+SAAS-3220,2025-11,2,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-3221,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-3222,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-3223,2025-11,2,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-3224,2025-11,2,Pro,79,Organic Search,Freelancer,0,,,4,Yes
+SAAS-3225,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-3226,2025-11,2,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-3227,2025-11,2,Pro,79,Paid Search,Mid-Market (21-100),0,,,7,Yes
+SAAS-3228,2025-11,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,Low Team Adoption,2,No
+SAAS-3229,2025-11,2,Starter,29,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-3230,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-3231,2025-11,1,Starter,29,Product-Led Referral,SMB (2-20),1,2025-12,,,No
+SAAS-3232,2025-11,2,Scale,199,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-3233,2025-11,2,Scale,199,Organic Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-3234,2025-11,2,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3235,2025-11,2, starter ,29,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-3236,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-3237,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3238,2025-12,1,Pro,79,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-3239,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,6,Yes
+SAAS-3240,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-3241,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,0,No
+SAAS-3242,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-3243,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-3244,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-3245,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-3246,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-3247,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-3248,2025-12,1,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,2,No
+SAAS-3249,2025-12,1,Scale,199,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-3250,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-3251,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,9,Yes
+SAAS-3252,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-3253,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-3254,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,,Yes
+SAAS-3255,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-3256,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,,Yes
+SAAS-3257,2025-12,1,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-3258,2025-12,1,Pro,79,Paid Search,Freelancer,0,,,7,Yes
+SAAS-3259,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-3260,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-3261,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-3261,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-3262,2025-12,1,Pro,79,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-3263,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,1,No
+SAAS-3264,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-3265,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-3266,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,5,Yes
+SAAS-3267,2025-12,1,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,10,Yes
+SAAS-3268,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-3269,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-3270,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-3271,2025-12,1,Scale,199,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-3272,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-3273,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-3274,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,2,No
+SAAS-3275,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,8,Yes
+SAAS-3276,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-3277,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,1,No
+SAAS-3278,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,7,Yes
+SAAS-3279,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-3280,2025-12,1,Scale,199,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3281,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,2,No
+SAAS-3282,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-3282,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-3283,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,2,No
+SAAS-3284,2025-12,1,Scale,199,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-3285,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-3286,2025-12,1, pro ,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-3287,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,1,No
+SAAS-3288,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-3289,2025-12,1, starter ,29,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3290,2025-12,1,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,No
+SAAS-3291,2025-12,1,Pro,79,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-3292,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-3293,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-3294,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-3295,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-3296,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-3297,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-3298,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-3299,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3300,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3301,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-3302,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-3303,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,7,Yes
+SAAS-3304,2025-12,1,Pro,79,Product-Led Referral,Freelancer,0,,,8,Yes
+SAAS-3305,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,0,No
+SAAS-3306,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,0,No
+SAAS-3307,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-3308,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3309,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,11,Yes
+SAAS-3310,2025-12,1,Starter,29,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-3311,2025-12,1, starter ,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-3312,2025-12,1,Scale,199,Partner Integration,Mid-Market (21-100),0,,,,No
+SAAS-3313,2025-12,1,Pro,79,Organic Search,Freelancer,0,,,8,Yes
+SAAS-3314,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-3315,2025-12,1,Scale,199,Partner Integration,Mid-Market (21-100),0,,,7,Yes
+SAAS-3316,2025-12,1,Pro,79,Paid Search,Mid-Market (21-100),0,,,0,No
+SAAS-3317,2025-12,1,Pro,79,Organic Search,Freelancer,0,,,6,Yes
+SAAS-3318,2025-12,1,Scale,199,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-3319,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-3320,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-3321,2025-12,1,Scale,199,Paid Search,SMB (2-20),0,,,6,Yes
+SAAS-3322,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3323,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,,No
+SAAS-3324,2025-12,1,Scale,199,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-3325,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3326,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-3327,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-3328,2025-12,1,Pro,79,Partner Integration,Mid-Market (21-100),0,,,5,Yes
+SAAS-3329,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-3330,2025-12,1,Scale,199,Partner Integration,Mid-Market (21-100),0,,,,Yes
+SAAS-3331,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,0,No
+SAAS-3332,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,10,Yes
+SAAS-3333,2025-12,1,Pro,79,Organic Search,Mid-Market (21-100),0,,,2,No
+SAAS-3334,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,0,No
+SAAS-3335,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,11,Yes
+SAAS-3336,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-3337,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-3338,2025-12,1, starter ,29,Organic Search,Freelancer,0,,,3,Yes
+SAAS-3339,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,4,Yes
+SAAS-3340,2025-12,1, starter ,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-3341,2025-12,1,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,3,Yes
+SAAS-3342,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,1,No
+SAAS-3343,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,9,Yes
+SAAS-3344,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-3345,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-3346,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,8,Yes
+SAAS-3347,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,3,No
+SAAS-3348,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-3349,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,10,Yes
+SAAS-3350,2025-12,1,Starter,29,Paid Search,SMB (2-20),0,,,11,Yes
+SAAS-3351,2025-12,1, starter ,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-3352,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,8,Yes
+SAAS-3353,2025-12,1,Pro,79,Paid Search,Freelancer,0,,,4,Yes
+SAAS-3354,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,,Yes
+SAAS-3355,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,10,Yes
+SAAS-3356,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,9,Yes
+SAAS-3357,2025-12,1,Pro,79,Paid Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-3358,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,1,No
+SAAS-3359,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-3360,2025-12,1,Starter,29,Paid Search,SMB (2-20),0,,,0,No
+SAAS-3361,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,1,No
+SAAS-3362,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,4,Yes
+SAAS-3363,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3364,2025-12,1,Starter,29,Paid Search,SMB (2-20),0,,,1,No
+SAAS-3365,2025-12,1,Scale,199,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-3366,2025-12,1,Pro,79,Organic Search,Freelancer,0,,,,Yes
+SAAS-3367,2025-12,1,Scale,199,Organic Search,SMB (2-20),0,,,5,Yes
+SAAS-3368,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-3368,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-3369,2025-12,1, pro ,79,Product-Led Referral,SMB (2-20),0,,,6,Yes
+SAAS-3370,2025-12,1,Pro,79,Partner Integration,Mid-Market (21-100),0,,,5,Yes
+SAAS-3371,2025-12,1,Pro,79,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3372,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-3373,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-3374,2025-12,1,Scale,199,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-3375,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,6,Yes
+SAAS-3376,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-3377,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-3377,2025-12,1,Scale,199,Organic Search,Mid-Market (21-100),0,,,5,Yes
+SAAS-3378,2025-12,1,Scale,199,Partner Integration,Mid-Market (21-100),0,,,6,Yes
+SAAS-3379,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,11,Yes
+SAAS-3380,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-3381,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,10,Yes
+SAAS-3382,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-3383,2025-12,1,Scale,199,Partner Integration,SMB (2-20),0,,,8,Yes
+SAAS-3384,2025-12,1, starter ,29,Organic Search,SMB (2-20),0,,,3,No
+SAAS-3385,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,2,No
+SAAS-3386,2025-12,1,Pro,79,Partner Integration,Freelancer,0,,,5,Yes
+SAAS-3387,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,8,Yes
+SAAS-3388,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,1,No
+SAAS-3389,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,6,Yes
+SAAS-3390,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,3,No
+SAAS-3391,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-3392,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,11,Yes
+SAAS-3393,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,11,Yes
+SAAS-3394,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,10,Yes
+SAAS-3395,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,4,Yes
+SAAS-3396,2025-12,1,Scale,199,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-3396,2025-12,1,Scale,199,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-3397,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,8,Yes
+SAAS-3398,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-3399,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-3400,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,3,Yes
+SAAS-3401,2025-12,1,Scale,199,Organic Search,SMB (2-20),0,,,6,Yes
+SAAS-3402,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-3403,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,3,Yes
+SAAS-3404,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,3,Yes
+SAAS-3405,2025-12,1,Scale,199,Partner Integration,Mid-Market (21-100),0,,,11,Yes
+SAAS-3406,2025-12,1,Pro,79,Paid Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-3407,2025-12,1,Pro,79,Paid Search,Freelancer,0,,,1,No
+SAAS-3408,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,2,No
+SAAS-3409,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-3410,2025-12,1,Pro,79,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-3411,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,3,Yes
+SAAS-3412,2025-12,1,Scale,199,Organic Search,SMB (2-20),0,,,1,No
+SAAS-3413,2025-12,1, starter ,29,Product-Led Referral,Freelancer,0,,,3,Yes
+SAAS-3414,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-3415,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,5,Yes
+SAAS-3416,2025-12,1,Scale,199,Paid Search,Mid-Market (21-100),0,,,6,Yes
+SAAS-3417,2025-12,1,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,7,Yes
+SAAS-3418,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,4,Yes
+SAAS-3419,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,5,Yes
+SAAS-3420,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,11,Yes
+SAAS-3421,2025-12,1,Pro,79,Organic Search,Mid-Market (21-100),0,,,0,No
+SAAS-3422,2025-12,1,Pro,79,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-3423,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,0,No
+SAAS-3424,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-3425,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-3426,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,9,Yes
+SAAS-3427,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-3428,2025-12,1,Starter,29,Product-Led Referral,Freelancer,0,,,4,Yes
+SAAS-3429,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,3,No
+SAAS-3430,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,7,Yes
+SAAS-3431,2025-12,1, starter ,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-3431,2025-12,1, starter ,29,Partner Integration,Freelancer,0,,,10,Yes
+SAAS-3432,2025-12,1,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,1,No
+SAAS-3433,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-3434,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,3,No
+SAAS-3435,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-3436,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-3437,2025-12,1,Scale,199,Paid Search,SMB (2-20),0,,,5,Yes
+SAAS-3438,2025-12,1,Pro,79,Product-Led Referral,Freelancer,0,,,8,Yes
+SAAS-3439,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,3,Yes
+SAAS-3440,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,7,Yes
+SAAS-3441,2025-12,1,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,11,Yes
+SAAS-3442,2025-12,1,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,6,Yes
+SAAS-3443,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-3444,2025-12,1,Pro,79,Paid Search,Mid-Market (21-100),0,,,8,Yes
+SAAS-3445,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,9,Yes
+SAAS-3446,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,1,No
+SAAS-3447,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,11,Yes
+SAAS-3448,2025-12,1,Pro,79,Paid Search,Mid-Market (21-100),0,,,4,Yes
+SAAS-3449,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,3,No
+SAAS-3450,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,0,No
+SAAS-3451,2025-12,1, scale ,199,Product-Led Referral,Mid-Market (21-100),0,,,4,Yes
+SAAS-3452,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,4,Yes
+SAAS-3453,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,9,Yes
+SAAS-3454,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,2,No
+SAAS-3455,2025-12,1, scale ,199,Partner Integration,Mid-Market (21-100),0,,,4,Yes
+SAAS-3456,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,0,No
+SAAS-3457,2025-12,1,Starter,29,Partner Integration,SMB (2-20),0,,,10,Yes
+SAAS-3458,2025-12,1,Scale,199,Product-Led Referral,Mid-Market (21-100),0,,,0,No
+SAAS-3459,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,7,Yes
+SAAS-3460,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,3,No
+SAAS-3461,2025-12,1,Pro,79,Organic Search,SMB (2-20),0,,,1,No
+SAAS-3462,2025-12,1,Pro,79,Product-Led Referral,Mid-Market (21-100),0,,,1,No
+SAAS-3463,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-3464,2025-12,1,Scale,199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
+SAAS-3465,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,4,Yes
+SAAS-3466,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,2,No
+SAAS-3467,2025-12,1,Starter,29,Paid Search,Freelancer,0,,,0,No
+SAAS-3468,2025-12,1,Starter,29,Paid Search,SMB (2-20),0,,,9,Yes
+SAAS-3469,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,9,Yes
+SAAS-3470,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,9,Yes
+SAAS-3471,2025-12,1,Starter,29,Partner Integration,Freelancer,0,,,2,No
+SAAS-3472,2025-12,1,Starter,29,Paid Search,SMB (2-20),0,,,3,No
+SAAS-3473,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,8,Yes
+SAAS-3474,2025-12,1,Starter,29,Organic Search,SMB (2-20),0,,,2,No
+SAAS-3475,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,1,No
+SAAS-3476,2025-12,1,Starter,29,Paid Search,SMB (2-20),0,,,3,Yes
+SAAS-3477,2025-12,1,Pro,79,Product-Led Referral,SMB (2-20),0,,,10,Yes
+SAAS-3478,2025-12,1,Starter,29,Organic Search,Freelancer,0,,,0,No
+SAAS-3479,2025-12,1,Pro,79,Partner Integration,SMB (2-20),0,,,3,No
+SAAS-3480,2025-12,1,Starter,29,Product-Led Referral,SMB (2-20),0,,,2,No
+TEST-001,2025-03,1,Pro,-79,Organic Search,SMB (2-20),0,,,5,Yes
+TEST-002,2025-05,2,Starter,0,Paid Search,Freelancer,1,2025-07,Too Expensive,1,No
+QA-999,2025-08,1,Scale,-199,Partner Integration,Mid-Market (21-100),0,,,8,Yes
